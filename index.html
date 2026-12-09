@@ -1,41 +1,517 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Chuma Gebashe · Progress Updates</title>
-<meta name="description" content="Daily, weekly and monthly progress updates from Chuma Gebashe, Retention &amp; Renewals Intern at Sage.">
-<meta property="og:title" content="Chuma Gebashe · Progress Updates">
-<meta property="og:description" content="Daily, weekly and monthly progress updates from Chuma Gebashe, Retention &amp; Renewals Intern at Sage.">
+<title>Chuma Gebashe · Economist</title>
+<meta name="description" content="Chuma Gebashe is a South African economist working where data, inequality and policy meet.">
+<meta property="og:title" content="Chuma Gebashe · Economist">
+<meta property="og:description" content="Reading the economy below the headline.">
+<meta property="og:image" content="https://chuma.live/chuma.jpg">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://www.chuma.live/chuma.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.png">
 <meta name="theme-color" content="#050605">
-<link rel="manifest" href="/manifest.webmanifest">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Chuma">
-<link rel="stylesheet" href="style.css">
-<script src="progress.js"></script>
-<script src="app.js"></script>
+<style>
+:root{
+  --bg:#050605; --ink:#f4f7f4; --mute:#9aa59c; --dim:#5f6a61;
+  --green:#00d639; --green-2:#5cff85; --glass:rgba(255,255,255,.055);
+  --edge:rgba(255,255,255,.12); --r:26px;
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Display","Inter","Segoe UI",Roboto,sans-serif;
+  --mono:ui-monospace,"SF Mono","JetBrains Mono",Menlo,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.55;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+
+/* ambient glow that follows the pointer */
+.aura{position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:radial-gradient(600px circle at var(--mx,70%) var(--my,20%),rgba(0,214,57,.13),transparent 60%),
+             radial-gradient(900px circle at 10% 110%,rgba(0,214,57,.07),transparent 60%)}
+.grain{position:fixed;inset:-50%;pointer-events:none;z-index:1;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+main,nav,footer{position:relative;z-index:2}
+
+/* glass */
+.glass{background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.02));
+  border:1px solid var(--edge);border-radius:var(--r);
+  backdrop-filter:blur(22px) saturate(160%);-webkit-backdrop-filter:blur(22px) saturate(160%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 30px 60px -30px rgba(0,0,0,.8)}
+
+/* nav */
+nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:20;
+  display:flex;gap:4px;padding:6px;border-radius:999px;width:max-content;max-width:calc(100% - 24px)}
+nav a{font-size:13px;color:var(--mute);padding:8px 14px;border-radius:999px;transition:.25s;white-space:nowrap}
+nav a:hover,nav a.on{color:var(--bg);background:var(--green)}
+nav .dot{width:8px;height:8px;border-radius:50%;background:var(--green);align-self:center;margin:0 8px 0 10px;box-shadow:0 0 12px var(--green)}
+
+section{padding:120px 22px;max-width:1120px;margin:0 auto}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--green)}
+h2{font-size:clamp(34px,6vw,64px);line-height:1.02;letter-spacing:-.035em;font-weight:700;margin:14px 0 22px}
+.lead{color:var(--mute);font-size:clamp(17px,2vw,20px);max-width:640px}
+.g{color:var(--green)}
+
+/* words dropping in */
+.drop .w{display:inline-block;opacity:0;transform:translateY(-.7em) rotateX(70deg);filter:blur(6px);
+  transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.9,.2,1.2),filter .7s;
+  transition-delay:calc(var(--i)*55ms)}
+.drop.in .w{opacity:1;transform:none;filter:none}
+.rise{opacity:0;transform:translateY(28px);transition:1s cubic-bezier(.2,.8,.2,1)}
+.rise.in{opacity:1;transform:none}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;grid-template-columns:1.25fr .9fr;gap:48px;align-items:center;padding-top:110px}
+.hero h1{font-size:clamp(46px,8.4vw,104px);line-height:.95;letter-spacing:-.05em;font-weight:800}
+.hero h1 .g{background:linear-gradient(90deg,var(--green),var(--green-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{margin:26px 0 34px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:14px 22px;border-radius:999px;font-weight:600;font-size:15px;transition:.25s}
+.btn.p{background:var(--green);color:#03150a;box-shadow:0 10px 40px -10px var(--green)}
+.btn.p:hover{transform:translateY(-2px);box-shadow:0 18px 50px -12px var(--green)}
+.btn.s{border:1px solid var(--edge);background:var(--glass)}
+.btn.s:hover{border-color:var(--green)}
+
+.portrait{position:relative;aspect-ratio:4/5;padding:10px;transform-style:preserve-3d;transition:transform .2s}
+.portrait .ph{width:100%;height:100%;border-radius:20px;overflow:hidden;position:relative}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.badge{position:absolute;left:-18px;bottom:28px;padding:12px 16px;border-radius:18px;font-size:13px;display:flex;gap:10px;align-items:center}
+.badge b{display:block;font-size:14px}
+.pulse{width:10px;height:10px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(0,214,57,.7);animation:p 2s infinite}
+@keyframes p{70%{box-shadow:0 0 0 12px rgba(0,214,57,0)}100%{box-shadow:0 0 0 0 rgba(0,214,57,0)}}
+
+/* photo fallback */
+.ph.empty{background:
+  radial-gradient(circle at 30% 20%,rgba(0,214,57,.35),transparent 55%),
+  linear-gradient(160deg,#0d140f,#050605);display:grid;place-items:center}
+.ph.empty::after{content:attr(data-label);font-family:var(--mono);font-size:12px;color:var(--mute);letter-spacing:.12em;text-transform:uppercase}
+
+.scrollhint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);font-family:var(--mono);font-size:11px;color:var(--dim);letter-spacing:.2em}
+
+/* marquee */
+.marquee{overflow:hidden;border-block:1px solid var(--edge);padding:18px 0;position:relative;z-index:2;
+  mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.marquee div{display:flex;gap:46px;width:max-content;animation:m 38s linear infinite;font-size:clamp(20px,3vw,30px);font-weight:600;letter-spacing:-.02em;color:var(--dim)}
+.marquee span::before{content:"✦";color:var(--green);margin-right:46px;font-size:.6em;vertical-align:middle}
+@keyframes m{to{transform:translateX(-50%)}}
+
+/* lorenz */
+.lorenz{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.chart{padding:28px}
+.chart svg{width:100%;height:auto;overflow:visible}
+.chart .axis{stroke:var(--dim);stroke-width:1}
+.chart .eq{stroke:var(--mute);stroke-dasharray:4 6;stroke-width:1.4}
+.chart .curve{fill:none;stroke:var(--green);stroke-width:3;stroke-linecap:round;filter:drop-shadow(0 0 10px rgba(0,214,57,.6))}
+.chart .gap{fill:url(#gapfill)}
+.chart text{fill:var(--mute);font-size:11px;font-family:var(--mono)}
+.slider{margin-top:22px}
+.slider label{display:flex;justify-content:space-between;font-family:var(--mono);font-size:12px;color:var(--mute);margin-bottom:10px}
+.slider output{color:var(--green);font-size:14px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:6px;border-radius:9px;background:linear-gradient(90deg,var(--green) var(--v,60%),rgba(255,255,255,.12) var(--v,60%))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 0 0 6px rgba(0,214,57,.25),0 4px 14px rgba(0,0,0,.5);cursor:grab}
+input[type=range]::-moz-range-thumb{width:24px;height:24px;border:0;border-radius:50%;background:#fff;box-shadow:0 0 0 6px rgba(0,214,57,.25)}
+.note{font-size:12px;color:var(--dim);margin-top:14px}
+
+/* regression card */
+.reg{font-family:var(--mono);font-size:13.5px;padding:30px;overflow-x:auto}
+.reg .head{color:var(--mute);margin-bottom:16px}
+.reg table{border-collapse:collapse;width:100%;min-width:460px}
+.reg th,.reg td{padding:9px 10px;text-align:right;white-space:nowrap}
+.reg th:first-child,.reg td:first-child{text-align:left}
+.reg thead th{color:var(--dim);font-weight:500;border-bottom:1px solid var(--edge)}
+.reg tbody tr{border-bottom:1px dashed rgba(255,255,255,.06);transition:.2s}
+.reg tbody tr:hover{background:rgba(0,214,57,.06)}
+.reg .c{color:var(--green)}
+.reg .foot{color:var(--dim);margin-top:16px;line-height:1.8}
+.reg .bar{display:inline-block;height:6px;border-radius:9px;background:var(--green);vertical-align:middle;width:0;transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.reg.in .bar{width:var(--b)}
+
+/* timeline */
+.line{position:relative;margin-top:60px;padding-left:34px}
+.line::before{content:"";position:absolute;left:8px;top:0;bottom:0;width:2px;background:linear-gradient(var(--green),rgba(0,214,57,.05))}
+.stop{position:relative;padding:26px 28px;margin-bottom:22px}
+.stop::before{content:"";position:absolute;left:-32px;top:32px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--green);box-shadow:0 0 14px var(--green)}
+.stop .yr{font-family:var(--mono);font-size:12px;color:var(--green);letter-spacing:.1em}
+.stop h3{font-size:22px;letter-spacing:-.02em;margin:6px 0 6px}
+.stop p{color:var(--mute);font-size:15.5px}
+.stop.next{border-style:dashed}
+.stop.next::before{background:var(--green)}
+
+/* research */
+.paper{padding:clamp(26px,5vw,54px);margin-top:44px;position:relative;overflow:hidden}
+.paper::after{content:"";position:absolute;right:-120px;top:-120px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(0,214,57,.25),transparent 70%)}
+.paper h3{font-size:clamp(24px,3.4vw,38px);letter-spacing:-.03em;line-height:1.12;max-width:820px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+.fact{padding:18px;border-radius:18px;background:rgba(255,255,255,.035);border:1px solid var(--edge)}
+.fact small{font-family:var(--mono);font-size:11px;color:var(--dim);letter-spacing:.12em;text-transform:uppercase}
+.fact div{font-size:16px;margin-top:6px}
+
+/* toolkit */
+.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
+.tool{padding:26px}
+.tool h4{font-size:15px;color:var(--green);font-family:var(--mono);letter-spacing:.06em;margin-bottom:14px;font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:13.5px;padding:7px 12px;border-radius:999px;border:1px solid var(--edge);background:rgba(255,255,255,.03);transition:.2s}
+.chip:hover{border-color:var(--green);color:var(--green)}
+
+/* writing */
+.essay{display:block;padding:clamp(28px,5vw,56px);margin-top:44px;transition:.35s}
+.essay:hover{transform:translateY(-4px);border-color:rgba(0,214,57,.5)}
+.essay .k{font-family:var(--mono);font-size:12px;color:var(--green);letter-spacing:.14em;text-transform:uppercase}
+.essay blockquote{font-size:clamp(28px,4.6vw,52px);line-height:1.05;letter-spacing:-.035em;font-weight:700;margin:16px 0 18px}
+.essay p{color:var(--mute);max-width:640px}
+.essay .go{margin-top:22px;color:var(--green);font-weight:600}
+
+/* gallery */
+.gallery{columns:3;column-gap:14px;margin-top:44px}
+.gallery figure{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--edge);margin:0 0 14px;break-inside:avoid}
+.gallery img{width:100%;height:auto;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.gallery figure:hover img{transform:scale(1.05)}
+.gallery figcaption{position:absolute;left:12px;bottom:12px;font-size:12.5px;padding:7px 12px;border-radius:999px;
+  background:rgba(5,6,5,.55);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--edge)}
+
+/* pitch */
+.pitch{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center}
+.pitch .shot{padding:10px;transform:rotate(-2deg);transition:transform .5s}
+.pitch .shot:hover{transform:rotate(0) scale(1.02)}
+.pitch .shot img{border-radius:18px;width:100%}
+.stat{display:flex;gap:14px;margin-top:28px;flex-wrap:wrap}
+.stat div{padding:16px 18px;border-radius:18px;background:rgba(255,255,255,.035);border:1px solid var(--edge)}
+.stat small{display:block;font-family:var(--mono);font-size:11px;color:var(--dim);letter-spacing:.12em;text-transform:uppercase}
+.stat b{font-size:17px}
+
+/* contact */
+.contact{text-align:center;padding-bottom:80px}
+.contact h2{font-size:clamp(42px,9vw,120px);letter-spacing:-.055em}
+.contact .lead{margin:0 auto 34px}
+.contact .cta{justify-content:center}
+footer{text-align:center;color:var(--dim);font-size:12.5px;padding:30px 20px 50px;font-family:var(--mono)}
+
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;gap:34px;padding-top:100px}
+  .portrait{max-width:360px;width:100%;justify-self:center}
+  .badge{left:10px}
+  .lorenz,.tools{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr 1fr}
+  .gallery{columns:2;column-gap:10px}
+  .gallery figure{margin-bottom:10px;border-radius:16px}
+  .gallery figcaption{font-size:11px;left:8px;bottom:8px;padding:5px 9px}
+  .pitch{grid-template-columns:1fr;gap:30px}
+  .pitch .shot{max-width:380px;justify-self:center}
+  section{padding:90px 18px}
+  .reg{font-size:12px;padding:20px}
+  .reg table{min-width:0}
+  .reg th:nth-child(3),.reg td:nth-child(3){display:none}
+  .reg th,.reg td{padding:8px 6px;white-space:normal}
+  nav a{padding:8px 10px;font-size:12px}
+  nav .hide-sm{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .drop .w,.rise{opacity:1;transform:none;filter:none}
+}
+</style>
 </head>
-<body data-page="overview">
-<header id="site-header"></header>
-<main><div class="wrap">
-<div class="hero">
-  <p class="eyebrow">Internship progress · Sage</p>
-  <h1>Hi, I'm Chuma. <span class="accent">Here's where I'm at.</span></h1>
-  <p class="lede">This page lets my mentors and manager follow my internship: what I've completed and what's still to come, broken down by day, week and month.</p>
-  <div class="role"><span class="chip"><b>Role:</b> Retention &amp; Renewals Intern</span><span class="chip"><b>Currently on:</b> Sage 200 Evolution (Sales)</span></div>
-  <div class="status-line" id="status-line"></div>
-</div>
-<section><h2>At a glance</h2><div class="cards" id="cards"></div></section>
-<section><h2>Recently completed</h2><div class="panel" id="recent"></div></section>
-<section><h2>How to read this</h2><div class="panel"><p class="muted" style="margin-bottom:14px">Each item is a goal for a specific day, week or month, with one of four statuses:</p><ul class="legend" id="legend"></ul></div></section>
-</div></main>
-<footer id="site-footer"></footer>
+<body>
+<div class="aura"></div><div class="grain"></div>
+
+<nav class="glass">
+  <span class="dot"></span>
+  <a href="#about">About</a>
+  <a href="#journey">Journey</a>
+  <a href="#research">Research</a>
+  <a href="#writing" class="hide-sm">Writing</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div>
+      <div class="eyebrow rise">Economist · Johannesburg</div>
+      <h1 class="drop" style="margin-top:18px">I read the economy <span class="g">below the headline.</span></h1>
+      <p class="lead rise">I'm Chuma Gebashe. I use data and econometrics to ask who South Africa's economy actually works for, and I write about what I find in plain language.</p>
+      <div class="cta rise">
+        <a class="btn p" href="#research">See my research</a>
+        <a class="btn s" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="portrait glass rise" id="tilt">
+      <!-- PHOTO: main portrait. Put your photo in the same folder as this file and name it chuma.jpg -->
+      <div class="ph"><img src="chuma.jpg" alt="Portrait of Chuma Gebashe" data-label="Your portrait"></div>
+      <div class="badge glass">
+        <span class="pulse"></span>
+        <div><b>BCom Honours, Wits</b>Applied Development Economics</div>
+      </div>
+    </div>
+    <div class="scrollhint">SCROLL</div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div>
+    <span>Econometrics</span><span>Inequality</span><span>Public finance</span><span>Household data</span><span>Development</span><span>Forecasting</span><span>Policy</span><span>Plain-language economics</span><span>Varsity Football</span>
+    <span>Econometrics</span><span>Inequality</span><span>Public finance</span><span>Household data</span><span>Development</span><span>Forecasting</span><span>Policy</span><span>Plain-language economics</span><span>Varsity Football</span>
+  </div></div>
+
+  <!-- ABOUT / LORENZ -->
+  <section id="about">
+    <div class="lorenz">
+      <div>
+        <div class="eyebrow rise">The line I study</div>
+        <h2 class="drop">Every economy hides a curve.</h2>
+        <p class="lead rise">The Lorenz curve shows how income is shared. The further it bends away from the line of equality, the more unequal a country is. South Africa sits near the bottom of that list, and that gap is the question that drives my work.</p>
+        <p class="lead rise" style="margin-top:16px">Drag the slider and watch the gap grow.</p>
+      </div>
+      <div class="chart glass rise">
+        <svg viewBox="0 0 320 320" role="img" aria-label="Interactive Lorenz curve">
+          <defs>
+            <linearGradient id="gapfill" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#00d639" stop-opacity=".32"/>
+              <stop offset="1" stop-color="#00d639" stop-opacity=".02"/>
+            </linearGradient>
+          </defs>
+          <line class="axis" x1="20" y1="300" x2="300" y2="300"/>
+          <line class="axis" x1="20" y1="300" x2="20" y2="20"/>
+          <path class="gap" id="gap"/>
+          <line class="eq" x1="20" y1="300" x2="300" y2="20"/>
+          <path class="curve" id="curve"/>
+          <text x="300" y="318" text-anchor="end">share of people →</text>
+          <text x="14" y="16">share of income</text>
+          <text x="190" y="120" transform="rotate(-45 190 120)">equality</text>
+        </svg>
+        <div class="slider">
+          <label>Gini coefficient <output id="gout">0.63</output></label>
+          <input type="range" id="gini" min="0" max="0.85" step="0.01" value="0.63">
+        </div>
+        <p class="note" id="gnote">Around South Africa's level, among the highest measured anywhere. Illustrative curve.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- REGRESSION OF ME -->
+  <section>
+    <div class="eyebrow rise">A model of me</div>
+    <h2 class="drop">If I ran a regression on myself.</h2>
+    <p class="lead rise">Dependent variable: how I show up to work. Estimated on a lifetime of observations. Not peer reviewed.</p>
+    <div class="reg glass rise" style="margin-top:40px" id="reg">
+      <div class="head">lm(output ~ curiosity + rigour + clarity + grit, data = life)</div>
+      <table>
+        <thead><tr><th>Term</th><th>Estimate</th><th>Std. error</th><th>Effect</th></tr></thead>
+        <tbody>
+          <tr><td>(Intercept): Umzimkhulu roots</td><td class="c">1.000</td><td>(0.000)</td><td><span class="bar" style="--b:62px"></span></td></tr>
+          <tr><td>curiosity</td><td class="c">0.912***</td><td>(0.041)</td><td><span class="bar" style="--b:110px"></span></td></tr>
+          <tr><td>rigour (econometrics)</td><td class="c">0.874***</td><td>(0.052)</td><td><span class="bar" style="--b:102px"></span></td></tr>
+          <tr><td>clarity (plain writing)</td><td class="c">0.806***</td><td>(0.060)</td><td><span class="bar" style="--b:92px"></span></td></tr>
+          <tr><td>grit</td><td class="c">0.951***</td><td>(0.019)</td><td><span class="bar" style="--b:118px"></span></td></tr>
+        </tbody>
+      </table>
+      <div class="foot">R² = 0.97 &nbsp;·&nbsp; Residuals: mostly coffee<br>*** p &lt; 0.001 &nbsp;·&nbsp; Robust to setbacks</div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section id="journey">
+    <div class="eyebrow rise">The journey</div>
+    <h2 class="drop">From Umzimkhulu to the data.</h2>
+    <div class="line">
+      <div class="stop glass rise">
+        <div class="yr">2022 – 2025</div>
+        <h3>BCom Economic Sciences, Econometrics</h3>
+        <p>North-West University. Where I learned to make numbers answer questions, and where I joined the Golden Key International Honour Society.</p>
+      </div>
+      <div class="stop glass rise">
+        <div class="yr">2023</div>
+        <h3>First taste of data integrity</h3>
+        <p>Marking NSC exam scripts for the Eastern Cape Department of Education. Thousands of results, strict deadlines, no room for error.</p>
+      </div>
+      <div class="stop glass rise">
+        <div class="yr">2026</div>
+        <h3>BCom Honours, Applied Development Economics</h3>
+        <p>University of the Witwatersrand. Advanced econometrics, development theory, and an independent research paper on health, consumption and race.</p>
+      </div>
+      <div class="stop glass rise">
+        <div class="yr">2026 – now</div>
+        <h3>Into industry</h3>
+        <p>Retention &amp; Renewals Intern at Sage, learning how businesses keep their customers and how a technology company grows.</p>
+      </div>
+      <div class="stop glass next rise">
+        <div class="yr">Next</div>
+        <h3>Deeper research, sharper tools</h3>
+        <p>Working towards a Master's in Applied Development Economics, and building the data skills to match.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESEARCH -->
+  <section id="research">
+    <div class="eyebrow rise">Research</div>
+    <h2 class="drop">When illness hits, who pays most?</h2>
+    <p class="lead rise">My Honours paper asks how a health shock, like a death or serious illness in the family, changes what a household can afford, and whether that burden falls harder on some South Africans than others.</p>
+    <div class="paper glass rise">
+      <div class="eyebrow">Honours research paper · Wits</div>
+      <h3 style="margin-top:12px">The Heterogeneous Effects of Health Shocks on Household Consumption: Evidence of Racial Inequality in South Africa</h3>
+      <div class="facts">
+        <div class="fact"><small>Data</small><div>NIDS Wave 5 household survey</div></div>
+        <div class="fact"><small>Method</small><div>Nested sequential regressions in R</div></div>
+        <div class="fact"><small>Lens</small><div>Social determinants of health</div></div>
+        <div class="fact"><small>Policy</small><div>National Health Insurance</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLKIT -->
+  <section>
+    <div class="eyebrow rise">Toolkit</div>
+    <h2 class="drop">What I work with.</h2>
+    <div class="tools">
+      <div class="tool glass rise">
+        <h4>// methods</h4>
+        <div class="chips"><span class="chip">Regression</span><span class="chip">Panel data</span><span class="chip">VAR &amp; Granger</span><span class="chip">Cointegration</span><span class="chip">ECM</span><span class="chip">ARDL</span><span class="chip">ARIMA</span><span class="chip">Forecasting</span></div>
+      </div>
+      <div class="tool glass rise">
+        <h4>// tools</h4>
+        <div class="chips"><span class="chip">R</span><span class="chip">tidyverse</span><span class="chip">Quarto</span><span class="chip">modelsummary</span><span class="chip">EViews</span><span class="chip">Microsoft Office</span></div>
+      </div>
+      <div class="tool glass rise">
+        <h4>// data</h4>
+        <div class="chips"><span class="chip">NIDS</span><span class="chip">QLFS</span><span class="chip">GHS</span><span class="chip">GCRO Quality of Life</span><span class="chip">Stats SA CPI</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WRITING -->
+  <section id="writing">
+    <div class="eyebrow rise">Writing</div>
+    <h2 class="drop">Economics for everyone.</h2>
+    <p class="lead rise">Below The Headline is where I explain South African economic and social issues without the jargon. Short, honest pieces meant to make you think.</p>
+    <!-- LINK: replace # with your Below The Headline (Substack) URL -->
+    <a class="essay glass rise" href="#" target="_blank" rel="noopener">
+      <div class="k">Below The Headline · Featured</div>
+      <blockquote>We Are Not Angry Enough. And That Is The Real Crisis.</blockquote>
+      <p>On why a country with some of the world's deepest inequality has learned to live with it.</p>
+      <div class="go">Read on Below The Headline →</div>
+    </a>
+  </section>
+
+  <!-- ON THE PITCH -->
+  <section>
+    <div class="pitch">
+      <div class="shot glass rise"><img src="football.jpg" alt="Chuma in a Wits football kit" loading="lazy"></div>
+      <div>
+        <div class="eyebrow rise">On the pitch</div>
+        <h2 class="drop">Not every model runs on data.</h2>
+        <p class="lead rise">When I'm not in a regression, I'm in Wits colours. I play football for the university, and repping Wits is a privilege I don't take lightly. Football taught me what econometrics confirms: results come from consistency, not luck.</p>
+        <div class="stat rise">
+          <div><small>Team</small><b>Wits Football</b></div>
+          <div><small>Goal</small><b>Win Varsity Football</b></div>
+          <div><small>Hometown</small><b>Umzimkhulu</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section>
+    <div class="eyebrow rise">Moments</div>
+    <h2 class="drop">Off the spreadsheet.</h2>
+    <!-- Edit any caption below to say what you like -->
+    <div class="gallery">
+      <figure class="rise"><img src="photo-1.jpg" alt="Chuma in a teal suit" loading="lazy"><figcaption>Dressed for the occasion</figcaption></figure>
+      <figure class="rise"><img src="photo-4.jpg" alt="Chuma at his graduation with two others" loading="lazy"><figcaption>The people who got me here</figcaption></figure>
+      <figure class="rise"><img src="photo-5.jpg" alt="Chuma smiling in a denim jacket" loading="lazy"><figcaption>Off the clock</figcaption></figure>
+      <figure class="rise"><img src="photo-2.jpg" alt="Chuma in his graduation gown" loading="lazy"><figcaption>Graduation day</figcaption></figure>
+      <figure class="rise"><img src="photo-7.jpg" alt="Chuma seated on a couch" loading="lazy"><figcaption>Quiet evenings</figcaption></figure>
+      <figure class="rise"><img src="photo-3.jpg" alt="Chuma shaking hands at his graduation" loading="lazy"><figcaption>A proud moment</figcaption></figure>
+      <figure class="rise"><img src="photo-6.jpg" alt="Chuma at his desk" loading="lazy"><figcaption>At my desk</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="eyebrow rise">Contact</div>
+    <h2 class="drop">Let's talk <span class="g">numbers.</span></h2>
+    <p class="lead rise">Open to conversations about economic research, data analysis and policy work.</p>
+    <div class="cta rise">
+      <a class="btn p" href="mailto:gebashechuma@gmail.com">gebashechuma@gmail.com</a>
+      <!-- LINK: replace # with your LinkedIn profile URL -->
+      <a class="btn s" href="#" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </section>
+</main>
+
+<footer>© <span id="yr"></span> Chuma Gebashe · chuma.live</footer>
+
+<script>
+// split headings into words for the drop-in effect
+document.querySelectorAll('.drop').forEach(el=>{
+  let i=0;
+  const walk=n=>{
+    [...n.childNodes].forEach(c=>{
+      if(c.nodeType===3){
+        const frag=document.createDocumentFragment();
+        c.textContent.split(/(\s+)/).forEach(t=>{
+          if(!t) return;
+          if(/^\s+$/.test(t)){frag.appendChild(document.createTextNode(t));return;}
+          const s=document.createElement('span');s.className='w';s.style.setProperty('--i',i++);s.textContent=t;frag.appendChild(s);
+        });
+        c.replaceWith(frag);
+      } else if(c.nodeType===1) walk(c);
+    });
+  };
+  walk(el);
+});
+
+// reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.drop,.rise,.reg').forEach(el=>io.observe(el));
+
+// photo fallback: show a styled placeholder until a photo is added
+document.querySelectorAll('.ph img').forEach(img=>{
+  const fail=()=>{const p=img.parentElement;p.classList.add('empty');p.dataset.label=img.dataset.label||'';img.remove();};
+  if(img.complete && img.naturalWidth===0) fail(); else img.addEventListener('error',fail);
+});
+
+// pointer glow
+addEventListener('pointermove',e=>{
+  document.documentElement.style.setProperty('--mx',e.clientX+'px');
+  document.documentElement.style.setProperty('--my',e.clientY+'px');
+});
+
+// portrait tilt
+const t=document.getElementById('tilt');
+if(t && matchMedia('(hover:hover)').matches){
+  t.addEventListener('pointermove',e=>{const r=t.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;t.style.transform=`perspective(900px) rotateY(${x*10}deg) rotateX(${-y*10}deg)`;});
+  t.addEventListener('pointerleave',()=>t.style.transform='');
+}
+
+// interactive Lorenz curve: L(p) = p^k, with Gini G = (k-1)/(k+1)
+const X=p=>20+p*280, Y=v=>300-v*280;
+const g=document.getElementById('gini'), out=document.getElementById('gout'), note=document.getElementById('gnote');
+function draw(){
+  const G=+g.value, k=(1+G)/(1-G);
+  let d='', pts=[];
+  for(let i=0;i<=60;i++){const p=i/60;pts.push([X(p),Y(Math.pow(p,k))]);}
+  d='M'+pts.map(q=>q.join(',')).join(' L');
+  document.getElementById('curve').setAttribute('d',d);
+  document.getElementById('gap').setAttribute('d',d+` L${X(1)},${Y(1)} L${X(0)},${Y(0)} Z`);
+  out.textContent=G.toFixed(2);
+  g.style.setProperty('--v',(G/.85*100)+'%');
+  note.textContent = G<.05 ? 'Perfect equality: everyone earns the same share.'
+    : G<.30 ? 'Very equal, like the Nordic countries.'
+    : G<.45 ? 'Moderate inequality, common across much of the world.'
+    : G<.58 ? 'High inequality.'
+    : G<.70 ? "Around South Africa's level, among the highest measured anywhere."
+    : 'Extreme inequality. A few hold almost everything.';
+  note.textContent += ' Illustrative curve.';
+}
+g.addEventListener('input',draw); draw();
+
+// active nav link
+const links=[...document.querySelectorAll('nav a')];
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id));}}),{threshold:.4});
+['about','journey','research','writing','contact'].forEach(id=>{const s=document.getElementById(id);if(s)so.observe(s);});
+
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
 </body>
 </html>

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T11:47:40+00:00",
+ "updated_at": "2026-12-15T11:57:46+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -105,8 +105,8 @@
     "key": "usdzar",
     "label": "USD/ZAR",
     "unit": "",
-    "value": 17.5844,
-    "change_pct": 0.74,
+    "value": 17.5803,
+    "change_pct": 0.72,
     "spark": [
      16.9258,
      16.9621,
@@ -129,9 +129,9 @@
      17.3446,
      17.6436,
      17.4548,
-     17.5844
+     17.5803
     ],
-    "as_of": "2026-12-15T11:47:41+00:00",
+    "as_of": "2026-12-15T11:57:47+00:00",
     "source": "Yahoo Finance",
     "official": 17.5563
    },
@@ -139,8 +139,8 @@
     "key": "eurzar",
     "label": "EUR/ZAR",
     "unit": "",
-    "value": 18.8711,
-    "change_pct": 0.24,
+    "value": 18.8671,
+    "change_pct": 0.22,
     "spark": [
      18.6485,
      18.6546,
@@ -163,9 +163,9 @@
      18.8942,
      18.9767,
      18.825,
-     18.8711
+     18.8671
     ],
-    "as_of": "2026-12-15T11:47:40+00:00",
+    "as_of": "2026-12-15T11:57:47+00:00",
     "source": "Yahoo Finance",
     "official": 18.8564
    },
@@ -173,8 +173,8 @@
     "key": "gbpzar",
     "label": "GBP/ZAR",
     "unit": "",
-    "value": 22.5458,
-    "change_pct": 0.0,
+    "value": 22.5382,
+    "change_pct": -0.03,
     "spark": [
      22.3671,
      22.3625,
@@ -197,9 +197,9 @@
      22.6395,
      22.7753,
      22.5456,
-     22.5458
+     22.5382
     ],
-    "as_of": "2026-12-15T11:47:41+00:00",
+    "as_of": "2026-12-15T11:57:47+00:00",
     "source": "Yahoo Finance",
     "official": 22.5493
    },
@@ -207,8 +207,8 @@
     "key": "cnyzar",
     "label": "CNY/ZAR",
     "unit": "",
-    "value": 2.6255,
-    "change_pct": 0.46,
+    "value": 2.625,
+    "change_pct": 0.44,
     "spark": [
      2.5369,
      2.5448,
@@ -231,9 +231,9 @@
      2.5986,
      2.6418,
      2.6136,
-     2.6255
+     2.625
     ],
-    "as_of": "2026-12-15T11:45:43+00:00",
+    "as_of": "2026-12-15T11:57:43+00:00",
     "source": "Yahoo Finance"
    }
   ],
@@ -242,8 +242,8 @@
     "key": "gold",
     "label": "Gold",
     "unit": "$/oz",
-    "value": 3716.1,
-    "change_pct": 0.72,
+    "value": 3719.6,
+    "change_pct": 0.81,
     "spark": [
      3853.0,
      3864.2,
@@ -265,17 +265,17 @@
      3745.8,
      3743.7,
      3689.6,
-     3716.1
+     3719.6
     ],
-    "as_of": "2026-12-15T11:37:34+00:00",
+    "as_of": "2026-12-15T11:47:41+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "platinum",
     "label": "Platinum",
     "unit": "$/oz",
-    "value": 1286.2,
-    "change_pct": 1.7,
+    "value": 1286.7,
+    "change_pct": 1.74,
     "spark": [
      1448.0,
      1426.2,
@@ -297,17 +297,17 @@
      1303.2,
      1288.2,
      1264.7,
-     1286.2
+     1286.7
     ],
-    "as_of": "2026-12-15T11:37:32+00:00",
+    "as_of": "2026-12-15T11:47:12+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "palladium",
     "label": "Palladium",
     "unit": "$/oz",
-    "value": 891.0,
-    "change_pct": 2.38,
+    "value": 891.5,
+    "change_pct": 2.44,
     "spark": [
      971.8,
      974.6,
@@ -329,17 +329,17 @@
      900.7,
      898.8,
      870.3,
-     891.0
+     891.5
     ],
-    "as_of": "2026-12-15T11:36:19+00:00",
+    "as_of": "2026-12-15T11:47:40+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "brent",
     "label": "Brent crude",
     "unit": "$/bbl",
-    "value": 82.59,
-    "change_pct": -2.58,
+    "value": 82.56,
+    "change_pct": -2.62,
     "spark": [
      92.44,
      93.14,
@@ -361,17 +361,17 @@
      90.18,
      84.77,
      84.78,
-     82.59
+     82.56
     ],
-    "as_of": "2026-12-15T11:36:18+00:00",
+    "as_of": "2026-12-15T11:47:19+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "copper",
     "label": "Copper",
     "unit": "$/lb",
-    "value": 5.2965,
-    "change_pct": 1.17,
+    "value": 5.298,
+    "change_pct": 1.2,
     "spark": [
      5.9975,
      5.976,
@@ -393,9 +393,9 @@
      5.475,
      5.389,
      5.235,
-     5.2965
+     5.298
     ],
-    "as_of": "2026-12-15T11:37:25+00:00",
+    "as_of": "2026-12-15T11:47:29+00:00",
     "source": "Yahoo Finance"
    },
    {
@@ -414,8 +414,8 @@
     "key": "jse",
     "label": "JSE All Share",
     "unit": "",
-    "value": 107514.34,
-    "change_pct": -0.58,
+    "value": 107384.5,
+    "change_pct": -0.7,
     "spark": [
      111525.6,
      110616.4,
@@ -438,9 +438,9 @@
      109491.2,
      108683.7,
      108141.4,
-     107514.34
+     107384.5
     ],
-    "as_of": "2026-12-15T11:32:41+00:00",
+    "as_of": "2026-12-15T11:42:45+00:00",
     "source": "Yahoo Finance"
    },
    {
@@ -509,8 +509,8 @@
     "key": "dxy",
     "label": "Dollar index",
     "unit": "",
-    "value": 106.02,
-    "change_pct": 0.09,
+    "value": 106.043,
+    "change_pct": 0.12,
     "spark": [
      103.55,
      103.49,
@@ -532,9 +532,9 @@
      105.67,
      105.51,
      105.92,
-     106.02
+     106.043
     ],
-    "as_of": "2026-12-15T11:37:38+00:00",
+    "as_of": "2026-12-15T11:47:46+00:00",
     "source": "Yahoo Finance"
    },
    {
@@ -578,7 +578,7 @@
     "link": "https://www.moneyweb.co.za/news/economy/traders-trim-south-africa-rate-hike-bets-on-mixed-inflation-data/",
     "source": "Moneyweb",
     "published": "2026-12-15T09:08:08+00:00",
-    "score": 7.184,
+    "score": 7.113,
     "hot": true,
     "new": false
    },
@@ -588,7 +588,7 @@
     "link": "https://www.moneyweb.co.za/moneyweb-podcasts/moneyweb-midday/15-years-of-sewage-spills-expose-failures-in-municipal-accountability/",
     "source": "Moneyweb",
     "published": "2026-12-15T11:09:41+00:00",
-    "score": 6.937,
+    "score": 6.868,
     "hot": false,
     "new": false
    },
@@ -598,9 +598,9 @@
     "link": "https://iol.co.za/business-report/economy/2026-12-15-rand-remains-under-pressure-despite-hopes-that-south-african-inflation-has-peaked/",
     "source": "Business Report",
     "published": "2026-12-15T11:09:56+00:00",
-    "score": 5.782,
+    "score": 5.725,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "China’s slowdown spreads across economy as factory output cools",
@@ -608,7 +608,7 @@
     "link": "https://www.moneyweb.co.za/news/international/chinas-slowdown-spreads-across-economy-as-factory-output-cools/",
     "source": "Moneyweb",
     "published": "2026-12-15T08:30:35+00:00",
-    "score": 3.956,
+    "score": 3.918,
     "hot": false,
     "new": false
    },
@@ -618,7 +618,7 @@
     "link": "https://www.dailymaverick.co.za/article/2026-12-15-india-us-agree-to-trade-deal-targeting-500-bln-trade-by-2030/",
     "source": "Daily Maverick",
     "published": "2026-12-15T09:32:44+00:00",
-    "score": 3.504,
+    "score": 3.47,
     "hot": false,
     "new": false
    },
@@ -628,9 +628,9 @@
     "link": "https://www.citizen.co.za/business/inflation-climbs-to-5-4-as-transport-prices-rise-by-15-6-in-a-year/",
     "source": "The Citizen",
     "published": "2026-12-15T09:24:18+00:00",
-    "score": 3.475,
+    "score": 3.441,
     "hot": false,
-    "new": true
+    "new": false
    }
   ],
   "international": [
@@ -640,9 +640,9 @@
     "link": "https://www.ft.com/content/ed44fc87-7f44-49fb-ae80-bea4d91fd530?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-15T10:10:46+00:00",
-    "score": 12.003,
+    "score": 11.885,
     "hot": true,
-    "new": true
+    "new": false
    },
    {
     "title": "Chinese borrowing costs sink to record lows as investors bet on deflation",
@@ -650,9 +650,9 @@
     "link": "https://www.ft.com/content/9ec23ddf-39b0-4ed0-ae4c-31348ee693df?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-15T05:00:17+00:00",
-    "score": 4.829,
+    "score": 4.781,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "French business chief warns of worsening jobs market",
@@ -660,9 +660,9 @@
     "link": "https://www.ft.com/content/ed92223d-10d4-49c2-b15c-81d942bbe8e9?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-15T05:00:09+00:00",
-    "score": 4.828,
+    "score": 4.781,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "US signs trade deals with Vietnam and India at G20",
@@ -670,7 +670,7 @@
     "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-15T04:05:57+00:00",
-    "score": 4.579,
+    "score": 4.533,
     "hot": false,
     "new": false
    },
@@ -680,7 +680,7 @@
     "link": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-15T09:31:02+00:00",
-    "score": 4.198,
+    "score": 4.157,
     "hot": false,
     "new": false
    },
@@ -690,18 +690,13 @@
     "link": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-15T08:44:20+00:00",
-    "score": 4.01,
+    "score": 3.971,
     "hot": false,
     "new": false
    }
   ]
  },
  "sarb_news": [
-  {
-   "title": "List of descriptions of all available Quarterly Bulletin time series",
-   "link": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/quarterly-bulletins/QB-Time-Series-Descriptions/2026/list-of-descriptions-of-all-available-quarterly-bulletin-time-series",
-   "published": "2026-12-15T10:00:00+00:00"
-  },
   {
    "title": "Quarterly Bulletin – December 2026",
    "link": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/quarterly-bulletins/quarterly-bulletin-publications/2026/december",
@@ -711,11 +706,6 @@
    "title": "Annual review of the Management of Gold and Foreign Exchange Reserves 2025/26",
    "link": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/Financial-Markets/Reviews/2026/gold-forex-review-25-26",
    "published": "2026-12-09T14:37:00+00:00"
-  },
-  {
-   "title": "Statement of Assets and Liabilities November 2026",
-   "link": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/assets-and-liabilities/2026/statement-of-assets-and-liabilities-november-2026",
-   "published": "2026-12-07T08:00:00+00:00"
   }
  ],
  "writing": [],
@@ -754,6 +744,6 @@
   "news:Al Jazeera": "ok",
   "news:Financial Times": "ok",
   "sarb_news": "ok",
-  "substack": "not configured"
+  "substack": "error: 403 Client Error: Forbidden for url: https://chumagebashe.substack.com/feed"
  }
 }

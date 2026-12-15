@@ -1,6 +1,6 @@
 {
   "_readme": "Settings for the hourly Pulse updater. Edit this file to change sources. The quarterly block is filled in by hand after each Stats SA release.",
-  "substack_feed": "",
+  "substack_feed": "https://chumagebashe.substack.com/feed",
   "news": {
     "max_local": 6,
     "max_international": 6,

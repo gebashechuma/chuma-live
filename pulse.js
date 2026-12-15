@@ -137,15 +137,26 @@
       '<div><h4>The world</h4>' + stories(nw.international) + "</div>";
   }
 
+  /* Below The Headline: fills the site's own Writing section (outside #pulse).
+     Newest post becomes the big featured card; the static cards stay as a fallback. */
   function renderWriting(d) {
-    var posts = d.writing || [];
-    if (!posts.length) return '<div class="pulse-empty">New essays will appear here automatically.</div>';
-    return posts.slice(0, 3).map(function (p) {
-      return '<a class="pulse-post pulse-glass pulse-reveal" href="' + safeUrl(p.link) + '" target="_blank" rel="noopener">' +
-        (p.image ? '<div class="pulse-post-img" style="background-image:url(\'' + safeUrl(p.image) + '\')"></div>' : "") +
-        '<div class="pulse-post-body"><div class="pulse-post-date">' + esc(niceDate(p.published)) + "</div>" +
-        "<h5>" + esc(p.title) + "</h5>" + (p.subtitle ? "<p>" + esc(p.subtitle) + "</p>" : "") + "</div></a>";
+    var box = document.querySelector("[data-pulse='writing']");
+    var posts = (d.writing || []).filter(function (p) { return p.title && p.link; });
+    if (!box || !posts.length) return;
+    box.innerHTML = posts.slice(0, 4).map(function (p, i) {
+      var month = p.published ? new Date(p.published).toLocaleDateString("en-ZA", { month: "long", year: "numeric" }) : "";
+      return '<a class="essay ' + (i ? "sm " : "") + 'glass rise" href="' + safeUrl(p.link) + '" target="_blank" rel="noopener">' +
+        '<div class="k">Below The Headline · ' + (i ? esc(month) : "Latest") + "</div>" +
+        "<blockquote>" + esc(p.title) + "</blockquote>" +
+        (p.subtitle && p.title.toLowerCase().indexOf(p.subtitle.replace(/[.…]+$/, "").toLowerCase()) !== 0 ? "<p>" + esc(p.subtitle) + "</p>" : "") +
+        '<div class="go">Read on Below The Headline →</div></a>';
     }).join("");
+    var els = box.querySelectorAll(".rise");
+    if (!("IntersectionObserver" in window)) { Array.prototype.forEach.call(els, function (e) { e.classList.add("in"); }); return; }
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, { threshold: 0.15 });
+    Array.prototype.forEach.call(els, function (e) { io.observe(e); });
   }
 
   function renderTicker(d) {
@@ -181,7 +192,7 @@
     root.querySelector("[data-pulse='kpis']").innerHTML = renderIndicators(d);
     root.querySelector("[data-pulse='markets']").innerHTML = renderMarkets(d);
     root.querySelector("[data-pulse='news']").innerHTML = renderNews(d);
-    root.querySelector("[data-pulse='writing']").innerHTML = renderWriting(d);
+    renderWriting(d);
     renderTicker(d);
     setUpdated(d.updated_at);
     armReveal();

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T11:39:01+00:00",
+ "updated_at": "2026-12-15T11:42:04+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -105,47 +105,160 @@
     "key": "usdzar",
     "label": "USD/ZAR",
     "unit": "",
-    "value": 17.5563,
-    "change_pct": null,
-    "spark": [],
-    "as_of": "2026-12-15",
-    "source": "SARB (official daily)",
+    "value": 17.5861,
+    "change_pct": 0.62,
+    "spark": [
+     17.4079,
+     17.6026,
+     17.3692,
+     17.3339,
+     17.4512,
+     17.419,
+     17.4032,
+     17.4606,
+     17.4906,
+     17.4777,
+     17.5861
+    ],
+    "as_of": "2026-12-14",
+    "source": "Currency API (daily)",
     "official": 17.5563
    },
    {
     "key": "eurzar",
     "label": "EUR/ZAR",
     "unit": "",
-    "value": 18.8564,
-    "change_pct": null,
-    "spark": [],
-    "as_of": "2026-12-15",
-    "source": "SARB (official daily)",
+    "value": 18.9161,
+    "change_pct": 0.34,
+    "spark": [
+     19.15,
+     19.263,
+     19.06,
+     18.9771,
+     18.9535,
+     18.8601,
+     18.8494,
+     18.9752,
+     18.8944,
+     18.8519,
+     18.9161
+    ],
+    "as_of": "2026-12-14",
+    "source": "Currency API (daily)",
     "official": 18.8564
    },
    {
     "key": "gbpzar",
     "label": "GBP/ZAR",
     "unit": "",
-    "value": 22.5493,
-    "change_pct": null,
-    "spark": [],
-    "as_of": "2026-12-15",
-    "source": "SARB (official daily)",
+    "value": 22.6483,
+    "change_pct": 0.18,
+    "spark": [
+     22.8544,
+     23.0275,
+     22.7907,
+     22.7098,
+     22.7195,
+     22.6329,
+     22.6155,
+     22.7417,
+     22.6288,
+     22.6067,
+     22.6483
+    ],
+    "as_of": "2026-12-14",
+    "source": "Currency API (daily)",
     "official": 22.5493
+   },
+   {
+    "key": "cnyzar",
+    "label": "CNY/ZAR",
+    "unit": "",
+    "value": 2.6282,
+    "change_pct": 0.45,
+    "spark": [
+     2.6107,
+     2.6386,
+     2.6099,
+     2.6043,
+     2.6186,
+     2.6136,
+     2.6105,
+     2.616,
+     2.6176,
+     2.6164,
+     2.6282
+    ],
+    "as_of": "2026-12-14",
+    "source": "Currency API (daily)"
    }
   ],
   "commodities": [
    {
     "key": "gold",
     "label": "Gold",
-    "unit": "$/oz (London fix)",
-    "value": 3706.63,
-    "change_pct": null,
-    "spark": [],
-    "as_of": "2026-12-11",
-    "source": "SARB",
-    "stale": true
+    "unit": "$/oz",
+    "value": 3700.587,
+    "change_pct": -0.78,
+    "spark": [
+     3624.0209,
+     3525.0975,
+     3655.0843,
+     3654.5099,
+     3609.5623,
+     3790.4474,
+     3766.1237,
+     3780.9642,
+     3718.2766,
+     3729.7832,
+     3700.587
+    ],
+    "as_of": "2026-12-14",
+    "source": "Currency API (daily)"
+   },
+   {
+    "key": "platinum",
+    "label": "Platinum",
+    "unit": "$/oz",
+    "value": 1298.7995,
+    "change_pct": -1.04,
+    "spark": [
+     1317.2749,
+     1257.3878,
+     1360.4872,
+     1330.989,
+     1316.1514,
+     1380.9858,
+     1390.6386,
+     1356.1352,
+     1308.7412,
+     1312.4968,
+     1298.7995
+    ],
+    "as_of": "2026-12-14",
+    "source": "Currency API (daily)"
+   },
+   {
+    "key": "palladium",
+    "label": "Palladium",
+    "unit": "$/oz",
+    "value": 899.2326,
+    "change_pct": -2.31,
+    "spark": [
+     909.3263,
+     850.6096,
+     914.7412,
+     902.9972,
+     894.7288,
+     978.4965,
+     981.3563,
+     943.5842,
+     914.5663,
+     920.5009,
+     899.2326
+    ],
+    "as_of": "2026-12-14",
+    "source": "Currency API (daily)"
    }
   ],
   "equities": []
@@ -158,9 +271,9 @@
     "link": "https://www.moneyweb.co.za/news/economy/traders-trim-south-africa-rate-hike-bets-on-mixed-inflation-data/",
     "source": "Moneyweb",
     "published": "2026-12-15T09:08:08+00:00",
-    "score": 7.245,
+    "score": 7.209,
     "hot": true,
-    "new": true
+    "new": false
    },
    {
     "title": "15 years of sewage spills expose failures in municipal accountability",
@@ -168,9 +281,9 @@
     "link": "https://www.moneyweb.co.za/moneyweb-podcasts/moneyweb-midday/15-years-of-sewage-spills-expose-failures-in-municipal-accountability/",
     "source": "Moneyweb",
     "published": "2026-12-15T11:09:41+00:00",
-    "score": 6.995,
+    "score": 6.961,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "China’s slowdown spreads across economy as factory output cools",
@@ -178,9 +291,9 @@
     "link": "https://www.moneyweb.co.za/news/international/chinas-slowdown-spreads-across-economy-as-factory-output-cools/",
     "source": "Moneyweb",
     "published": "2026-12-15T08:30:35+00:00",
-    "score": 3.99,
+    "score": 3.97,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "India-US agree to trade deal, targeting $500 bln trade by 2030",
@@ -188,9 +301,9 @@
     "link": "https://www.dailymaverick.co.za/article/2026-12-15-india-us-agree-to-trade-deal-targeting-500-bln-trade-by-2030/",
     "source": "Daily Maverick",
     "published": "2026-12-15T09:32:44+00:00",
-    "score": 3.534,
+    "score": 3.517,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "Senegal’s president enacts 2027 budget by decree",
@@ -198,9 +311,9 @@
     "link": "https://www.dailymaverick.co.za/article/2026-12-15-senegals-president-enacts-2027-budget-by-decree/",
     "source": "Daily Maverick",
     "published": "2026-12-15T04:41:49+00:00",
-    "score": 1.993,
+    "score": 1.983,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "Imports destroying local production in SA’s renewable industry",
@@ -208,9 +321,9 @@
     "link": "https://www.dailymaverick.co.za/opinionista/2026-12-14-imports-destroying-local-production-in-sas-renewable-industry/",
     "source": "Daily Maverick",
     "published": "2026-12-14T21:33:31+00:00",
-    "score": 1.746,
+    "score": 1.737,
     "hot": false,
-    "new": true
+    "new": false
    }
   ],
   "international": [
@@ -220,9 +333,9 @@
     "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-15T04:05:57+00:00",
-    "score": 4.617,
+    "score": 4.595,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "UK electric vehicle sales target to be cut by government",
@@ -230,9 +343,9 @@
     "link": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-15T09:31:02+00:00",
-    "score": 4.234,
+    "score": 4.213,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "Pay growth fails to outstrip price rises for first time in more than three years",
@@ -240,7 +353,27 @@
     "link": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-15T08:44:20+00:00",
-    "score": 4.044,
+    "score": 4.024,
+    "hot": false,
+    "new": false
+   },
+   {
+    "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
+    "summary": "A sweeping study of nearly 10 million American founders suggests early-career experience may matter more than financing in determining who starts a successful business.",
+    "link": "https://www.npr.org/sections/planet-money/2026/12/15/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
+    "source": "NPR Economy",
+    "published": "2026-12-15T11:30:00+00:00",
+    "score": 2.959,
+    "hot": false,
+    "new": true
+   },
+   {
+    "title": "Crypto and private equity could come to your 401(k) under new Labor Department rule",
+    "summary": "The Department of Labor has lowered the guardrails that have kept riskier private assets out of employees' retirement accounts.",
+    "link": "https://www.npr.org/2026/12/13/nx-s1-6069511/crypto-and-private-equity-could-come-to-your-401k-under-new-labor-department-rule",
+    "source": "NPR Economy",
+    "published": "2026-12-13T12:15:50+00:00",
+    "score": 0.123,
     "hot": false,
     "new": true
    }
@@ -248,52 +381,57 @@
  },
  "sarb_news": [
   {
-   "title": "Notes to tables – Quarterly Bulletin – December 2026",
-   "link": "/en/home/publications/publication-detail-pages/quarterly-bulletins/notes-to-tables/2026/notes-to-tables-quarterly-bulletin-december-2026",
-   "published": "2026-12-15T10:00:00+00:00"
-  },
-  {
-   "title": "Secondary school assignments – Quarterly Bulletin – No 322 – December 2026",
-   "link": "/en/home/publications/publication-detail-pages/quarterly-bulletins/secondary-school-assignments/2026/secondary-school-assignments-quarterly-bulletin-no-322-december-2026",
-   "published": "2026-12-15T10:00:00+00:00"
-  },
-  {
    "title": "List of descriptions of all available Quarterly Bulletin time series",
-   "link": "/en/home/publications/publication-detail-pages/quarterly-bulletins/QB-Time-Series-Descriptions/2026/list-of-descriptions-of-all-available-quarterly-bulletin-time-series",
+   "link": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/quarterly-bulletins/QB-Time-Series-Descriptions/2026/list-of-descriptions-of-all-available-quarterly-bulletin-time-series",
    "published": "2026-12-15T10:00:00+00:00"
   },
   {
-   "title": "Changes to Quarterly Bulletin tables",
-   "link": "/en/home/publications/publication-detail-pages/quarterly-bulletins/table-changes/2026/changes-to-quarterly-bulletin-tables",
+   "title": "Quarterly Bulletin – December 2026",
+   "link": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/quarterly-bulletins/quarterly-bulletin-publications/2026/december",
    "published": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "title": "Annual review of the Management of Gold and Foreign Exchange Reserves 2025/26",
+   "link": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/Financial-Markets/Reviews/2026/gold-forex-review-25-26",
+   "published": "2026-12-09T14:37:00+00:00"
+  },
+  {
+   "title": "Statement of Assets and Liabilities November 2026",
+   "link": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/assets-and-liabilities/2026/statement-of-assets-and-liabilities-november-2026",
+   "published": "2026-12-07T08:00:00+00:00"
   }
  ],
  "writing": [],
  "highlights": [
+  "Palladium down 2.3%",
+  "Platinum down 1.0%",
+  "Gold down 0.8%",
+  "Rand weaker vs USD (0.6%)",
   "Breaking: Inflation hits 5.4%, but rate hike bets ease"
  ],
  "status": {
   "sarb": "ok",
-  "mkt:usdzar": "error: Yahoo USDZAR=X: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/USDZAR%3DX?range=1mo&interval=1d",
-  "mkt:eurzar": "error: Yahoo EURZAR=X: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/EURZAR%3DX?range=1mo&interval=1d",
-  "mkt:gbpzar": "error: Yahoo GBPZAR=X: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/GBPZAR%3DX?range=1mo&interval=1d",
-  "mkt:cnyzar": "error: Yahoo CNYZAR=X: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/CNYZAR%3DX?range=1mo&interval=1d",
-  "mkt:gold": "error: Yahoo GC=F: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/GC%3DF?range=1mo&interval=1d; Stooq xauusd: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=xauusd&f=sd2t2ohlc&h&e=csv",
-  "mkt:platinum": "error: Yahoo PL=F: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/PL%3DF?range=1mo&interval=1d; Stooq xptusd: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=xptusd&f=sd2t2ohlc&h&e=csv",
-  "mkt:palladium": "error: Yahoo PA=F: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/PA%3DF?range=1mo&interval=1d; Stooq xpdusd: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=xpdusd&f=sd2t2ohlc&h&e=csv",
-  "mkt:brent": "error: Yahoo BZ=F: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/BZ%3DF?range=1mo&interval=1d",
-  "mkt:copper": "error: Yahoo HG=F: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/HG%3DF?range=1mo&interval=1d",
-  "mkt:coal": "error: Yahoo MTF=F: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/MTF%3DF?range=1mo&interval=1d",
-  "mkt:jse": "error: Yahoo ^J203.JO: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/%5EJ203.JO?range=1mo&interval=1d; Yahoo STX40.JO: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/STX40.JO?range=1mo&interval=1d",
-  "mkt:sp500": "error: Yahoo ^GSPC: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1mo&interval=1d",
-  "mkt:msciem": "error: Yahoo EEM: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/EEM?range=1mo&interval=1d",
-  "mkt:dxy": "error: Yahoo DX-Y.NYB: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1mo&interval=1d",
-  "mkt:ust10": "error: Yahoo ^TNX: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/%5ETNX?range=1mo&interval=1d",
+  "mkt:usdzar": "ok",
+  "mkt:eurzar": "ok",
+  "mkt:gbpzar": "ok",
+  "mkt:cnyzar": "ok",
+  "mkt:gold": "ok",
+  "mkt:platinum": "ok",
+  "mkt:palladium": "ok",
+  "mkt:brent": "error: Yahoo skipped (rate-limited earlier this run); HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)",
+  "mkt:copper": "error: Yahoo skipped (rate-limited earlier this run); HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)",
+  "mkt:coal": "error: Yahoo skipped (rate-limited earlier this run); HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)",
+  "mkt:jse": "error: Yahoo skipped (rate-limited earlier this run); Yahoo skipped (rate-limited earlier this run)",
+  "mkt:sp500": "error: Yahoo skipped (rate-limited earlier this run); HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)",
+  "mkt:msciem": "error: Yahoo skipped (rate-limited earlier this run)",
+  "mkt:dxy": "error: Yahoo skipped (rate-limited earlier this run); HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)",
+  "mkt:ust10": "error: Yahoo skipped (rate-limited earlier this run); HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)",
   "news:Moneyweb": "ok",
   "news:BusinessTech": "error: 403 Client Error: Forbidden for url: https://businesstech.co.za/news/feed/",
   "news:Daily Maverick": "ok",
   "news:BBC Business": "ok",
   "news:The Guardian": "error: 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss",
+  "news:NPR Economy": "ok",
   "news:Al Jazeera": "ok",
   "sarb_news": "ok",
   "substack": "not configured"

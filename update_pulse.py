@@ -32,7 +32,7 @@ CONFIG_PATH = ROOT / "pulse.config.json"
 OUT_PATH = ROOT / "pulse.json"
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
                   "Chrome/131.0.0.0 Safari/537.36",
     "Accept": "application/rss+xml, application/xml;q=0.9, application/json;q=0.9, */*;q=0.8",
     "Accept-Language": "en-ZA,en;q=0.9",
@@ -159,47 +159,71 @@ def fetch_sarb() -> tuple[dict, dict]:
 
 
 # --------------------------------------------------------------------------- markets
-# Source chain for every market item:
-#   1. Yahoo Finance  - intraday, but often rate-limits GitHub's servers (HTTP 429)
-#   2. Currency CDN   - daily FX and precious metals (fawazahmed0/currency-api on jsDelivr)
-#   3. FRED           - St. Louis Fed daily/monthly series (Brent, copper, coal, S&P 500, US 10-yr...)
-#   4. last good value from the previous run, marked stale
-_YAHOO_BLOCKED = False
-_CDN_CACHE: dict | None = None
+# Source chain for every market item (tested from GitHub's runners, Dec 2026):
+#   1. Yahoo Finance, ONE batched "spark" request for all symbols (single calls get rate-limited)
+#   2. CNBC quote feed, also one batched request (live price + daily % change, no trend line)
+#   3. Currency CDN for rand crosses and precious metals (daily)
+#   4. US Treasury CSV for the US 10-year yield (daily)
+#   5. last good value from the previous run, marked stale
+_YAHOO: dict[str, dict] = {}
+_CNBC: dict[str, dict] = {}
+_CDN_CACHE: list | None = None
 
 
-def fetch_yahoo(symbol: str) -> dict:
-    global _YAHOO_BLOCKED
-    if _YAHOO_BLOCKED:
-        raise RuntimeError("Yahoo skipped (rate-limited earlier this run)")
-    last_err = None
-    for host in ("query1", "query2"):
+def _series_from_chart(res: dict) -> dict | None:
+    meta = res.get("meta", {})
+    closes = [c for c in (res.get("indicators", {}).get("quote") or [{}])[0].get("close", []) if c is not None]
+    price = meta.get("regularMarketPrice") or (closes[-1] if closes else None)
+    if price is None:
+        return None
+    prev = closes[-2] if len(closes) >= 2 else meta.get("chartPreviousClose")
+    ts = meta.get("regularMarketTime")
+    return {"value": rnd(price, 4), "change_pct": pct_change(price, prev),
+            "spark": [rnd(c, 4) for c in closes[-22:]],
+            "as_of": dt.datetime.fromtimestamp(ts, UTC).isoformat() if ts else None,
+            "source": "Yahoo Finance"}
+
+
+def prefetch_yahoo(symbols: list[str]) -> None:
+    for i in range(0, len(symbols), 10):
+        chunk = symbols[i:i + 10]
         try:
-            url = f"https://{host}.finance.yahoo.com/v8/finance/chart/{requests.utils.quote(symbol)}"
-            js = http_get(url, params={"range": "1mo", "interval": "1d"}).json()
-            res = js["chart"]["result"][0]
-            meta = res["meta"]
-            closes = [c for c in res["indicators"]["quote"][0].get("close", []) if c is not None]
-            price = meta.get("regularMarketPrice") or (closes[-1] if closes else None)
-            if price is None:
-                raise ValueError("no price")
-            prev = closes[-2] if len(closes) >= 2 else meta.get("chartPreviousClose")
-            ts = meta.get("regularMarketTime")
-            return {
-                "value": rnd(price, 4),
-                "change_pct": pct_change(price, prev),
-                "spark": [rnd(c, 4) for c in closes[-22:]],
-                "as_of": dt.datetime.fromtimestamp(ts, UTC).isoformat() if ts else None,
-                "source": "Yahoo Finance",
-            }
-        except requests.HTTPError as e:
-            last_err = e
-            if e.response is not None and e.response.status_code == 429:
-                _YAHOO_BLOCKED = True  # don't hammer it for the rest of this run
-                break
+            js = http_get("https://query1.finance.yahoo.com/v7/finance/spark",
+                          params={"symbols": ",".join(chunk), "range": "1mo", "interval": "1d"}).json()
+            for item in js.get("spark", {}).get("result", []) or []:
+                resp = (item.get("response") or [None])[0]
+                q = _series_from_chart(resp) if resp else None
+                if q:
+                    _YAHOO[item["symbol"]] = q
         except Exception as e:  # noqa: BLE001
-            last_err = e
-    raise RuntimeError(f"Yahoo {symbol}: {last_err}")
+            log(f"[market] Yahoo batch {chunk}: {e}")
+
+
+def _num(x):
+    try:
+        return float(str(x).replace(",", "").replace("%", "").replace("+", ""))
+    except (TypeError, ValueError):
+        return None
+
+
+def prefetch_cnbc(symbols: list[str]) -> None:
+    if not symbols:
+        return
+    try:
+        js = http_get("https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol",
+                      params={"symbols": "|".join(symbols), "requestMethod": "itv", "noform": 1,
+                              "partnerId": 2, "fund": 1, "exthrs": 1, "output": "json"}).json()
+        quotes = js.get("FormattedQuoteResult", {}).get("FormattedQuote", [])
+        if isinstance(quotes, dict):
+            quotes = [quotes]
+        for q in quotes:
+            last = _num(q.get("last"))
+            if last is None:
+                continue
+            _CNBC[q.get("symbol")] = {"value": rnd(last, 4), "change_pct": _num(q.get("change_pct")),
+                                      "spark": [], "as_of": q.get("last_time"), "source": "CNBC"}
+    except Exception as e:  # noqa: BLE001
+        log(f"[market] CNBC batch: {e}")
 
 
 def _cdn_day(day: str) -> dict:
@@ -214,14 +238,14 @@ def _cdn_day(day: str) -> dict:
     raise RuntimeError(f"currency CDN {day}: {last}")
 
 
-def cdn_series() -> list[tuple[str, dict]]:
+def cdn_series() -> list:
     """[(date, {code: units per USD}), ...] oldest -> newest, ~3 weeks of history."""
     global _CDN_CACHE
     if _CDN_CACHE is None:
         latest = _cdn_day("latest")
         series = {latest["date"]: latest["usd"]}
         end = dt.date.fromisoformat(latest["date"])
-        for back in range(1, 22, 2):  # every second day keeps it to ~11 requests
+        for back in range(1, 22, 2):
             day = (end - dt.timedelta(days=back)).isoformat()
             try:
                 series[day] = _cdn_day(day)["usd"]
@@ -232,12 +256,12 @@ def cdn_series() -> list[tuple[str, dict]]:
 
 
 def fetch_cdn(code: str, kind: str) -> dict:
-    """kind 'zar_cross': rand per 1 unit of `code`; kind 'usd_price': USD price of 1 unit (metals)."""
+    """kind 'zar_cross': rand per 1 unit of `code`; 'usd_price': USD price of 1 unit (metals)."""
     def value(rates):
         if kind == "zar_cross":
             return rates["zar"] if code == "usd" else rates["zar"] / rates[code]
         return 1 / rates[code]
-    series = [(d, value(r)) for d, r in cdn_series() if code in r or code == "usd"]
+    series = [(d, value(r)) for d, r in cdn_series() if code == "usd" or code in r]
     if not series:
         raise RuntimeError(f"currency CDN has no {code}")
     vals = [v for _, v in series]
@@ -245,48 +269,47 @@ def fetch_cdn(code: str, kind: str) -> dict:
             "spark": [rnd(v, 4) for v in vals], "as_of": series[-1][0], "source": "Currency API (daily)"}
 
 
-def fetch_fred(series_id: str) -> dict:
-    since = (dt.date.today() - dt.timedelta(days=430)).isoformat()
-    text = http_get("https://fred.stlouisfed.org/graph/fredgraph.csv",
-                    params={"id": series_id, "cosd": since}).text
+def fetch_treasury(column: str) -> dict:
+    year = dt.date.today().year
+    url = (f"https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/"
+           f"{year}/all?type=daily_treasury_yield_curve&field_tdr_date_value={year}&page&_format=csv")
+    lines = http_get(url).text.strip().splitlines()
+    head = [h.strip('"') for h in lines[0].split(",")]
+    idx = head.index(column)
     rows = []
-    for line in text.strip().splitlines()[1:]:
-        date, _, val = line.partition(",")
-        try:
-            rows.append((date, float(val)))
-        except ValueError:
-            continue  # FRED marks missing days with "."
-    if len(rows) < 2:
-        raise RuntimeError(f"FRED {series_id}: no data")
+    for line in lines[1:]:
+        cells = line.split(",")
+        v = _num(cells[idx]) if idx < len(cells) else None
+        if v is not None:
+            m, d, y = cells[0].split("/")
+            rows.append((f"{y}-{m}-{d}", v))
+    rows.sort()
     vals = [v for _, v in rows]
-    return {"value": rnd(vals[-1], 4), "change_pct": pct_change(vals[-1], vals[-2]),
-            "spark": [rnd(v, 4) for v in vals[-22:]], "as_of": rows[-1][0], "source": "FRED"}
+    return {"value": vals[-1], "change_pct": None, "spark": vals[-22:], "as_of": rows[-1][0],
+            "source": "US Treasury"}
 
 
 def fetch_market(spec: dict) -> dict:
     symbols = spec.get("yahoo") or []
     if isinstance(symbols, str):
         symbols = [symbols]
-    errors = []
     for sym in symbols:
-        try:
-            return fetch_yahoo(sym)
-        except Exception as e:  # noqa: BLE001
-            errors.append(str(e))
+        if sym in _YAHOO:
+            return _YAHOO[sym]
+    if spec.get("cnbc") in _CNBC:
+        return _CNBC[spec["cnbc"]]
+    errors = [f"Yahoo/CNBC had no data for {spec['key']}"]
     if spec.get("cdn"):
         try:
             return fetch_cdn(spec["cdn"], spec.get("cdn_kind", "zar_cross"))
         except Exception as e:  # noqa: BLE001
             errors.append(str(e))
-    if spec.get("fred"):
+    if spec.get("treasury"):
         try:
-            q = fetch_fred(spec["fred"])
-            if spec.get("fred_unit"):
-                q["unit"] = spec["fred_unit"]
-            return q
+            return fetch_treasury(spec["treasury"])
         except Exception as e:  # noqa: BLE001
-            errors.append(str(e))
-    raise RuntimeError("; ".join(errors) or "no source configured")
+            errors.append(f"Treasury: {e}")
+    raise RuntimeError("; ".join(errors))
 
 
 # --------------------------------------------------------------------------- news
@@ -479,7 +502,15 @@ def main() -> int:
             "stale": bool(ind["repo"].get("stale") or ind["cpi"].get("stale")),
         }
 
-    # Markets
+    # Markets: batch the quote requests first
+    specs = [sp for g in ("fx", "commodities", "equities") for sp in cfg.get(g, [])]
+    ysyms = []
+    for sp in specs:
+        ys = sp.get("yahoo") or []
+        ysyms += [ys] if isinstance(ys, str) else ys
+    prefetch_yahoo(ysyms)
+    prefetch_cnbc([sp["cnbc"] for sp in specs if sp.get("cnbc") and not any(
+        y in _YAHOO for y in ([sp["yahoo"]] if isinstance(sp.get("yahoo"), str) else sp.get("yahoo") or []))])
     old_markets = {m["key"]: m for g in old.get("markets", {}).values() for m in g}
     for group in ("fx", "commodities", "equities"):
         for spec in cfg.get(group, []):
@@ -488,8 +519,6 @@ def main() -> int:
                 q = fetch_market(spec)
                 status[f"mkt:{spec['key']}"] = "ok"
                 item = {**base, **q}
-                if q.get("unit"):
-                    item["unit"] = q["unit"]
             except Exception as e:  # noqa: BLE001
                 status[f"mkt:{spec['key']}"] = f"error: {e}"
                 log(f"[market] {spec['key']}: {e}")

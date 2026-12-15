@@ -15,9 +15,23 @@
         "business_only": true
       },
       {
-        "source": "BusinessTech",
+        "source": "News24 Business",
         "region": "local",
-        "url": "https://businesstech.co.za/news/feed/",
+        "url": "https://feeds.capi24.com/v1/Search/articles/news24/Business/rss",
+        "weight": 1.1,
+        "business_only": true
+      },
+      {
+        "source": "The Citizen",
+        "region": "local",
+        "url": "https://www.citizen.co.za/business/feed/",
+        "weight": 1.0,
+        "business_only": true
+      },
+      {
+        "source": "Business Report",
+        "region": "local",
+        "url": "https://iol.co.za/rss/iol/business-report/",
         "weight": 1.0,
         "business_only": true
       },
@@ -36,13 +50,6 @@
         "business_only": true
       },
       {
-        "source": "The Guardian",
-        "region": "international",
-        "url": "https://www.theguardian.com/business/economics/rss",
-        "weight": 1.1,
-        "business_only": true
-      },
-      {
         "source": "NPR Economy",
         "region": "international",
         "url": "https://feeds.npr.org/1017/rss.xml",
@@ -55,6 +62,13 @@
         "url": "https://www.aljazeera.com/xml/rss/all.xml",
         "weight": 0.9,
         "business_only": false
+      },
+      {
+        "source": "Financial Times",
+        "region": "international",
+        "url": "https://www.ft.com/global-economy?format=rss",
+        "weight": 1.2,
+        "business_only": true
       }
     ]
   },
@@ -95,7 +109,8 @@
       "unit": "$/oz",
       "yahoo": "GC=F",
       "cdn": "xau",
-      "cdn_kind": "usd_price"
+      "cdn_kind": "usd_price",
+      "cnbc": "@GC.1"
     },
     {
       "key": "platinum",
@@ -103,7 +118,8 @@
       "unit": "$/oz",
       "yahoo": "PL=F",
       "cdn": "xpt",
-      "cdn_kind": "usd_price"
+      "cdn_kind": "usd_price",
+      "cnbc": "@PL.1"
     },
     {
       "key": "palladium",
@@ -111,31 +127,28 @@
       "unit": "$/oz",
       "yahoo": "PA=F",
       "cdn": "xpd",
-      "cdn_kind": "usd_price"
+      "cdn_kind": "usd_price",
+      "cnbc": "@PA.1"
     },
     {
       "key": "brent",
       "label": "Brent crude",
       "unit": "$/bbl",
       "yahoo": "BZ=F",
-      "fred": "DCOILBRENTEU",
-      "fred_unit": "$/bbl · daily (FRED)"
+      "cnbc": "@LCO.1"
     },
     {
       "key": "copper",
       "label": "Copper",
       "unit": "$/lb",
       "yahoo": "HG=F",
-      "fred": "PCOPPUSDM",
-      "fred_unit": "$/t · monthly avg"
+      "cnbc": "@HG.1"
     },
     {
       "key": "coal",
       "label": "Coal",
       "unit": "$/t",
-      "yahoo": "MTF=F",
-      "fred": "PCOALAUUSDM",
-      "fred_unit": "$/t Newcastle · monthly"
+      "yahoo": "MTF=F"
     }
   ],
   "equities": [
@@ -145,7 +158,8 @@
       "yahoo": [
         "^J203.JO",
         "STX40.JO"
-      ]
+      ],
+      "cnbc": ".JALSH"
     },
     {
       "key": "sp500",
@@ -153,15 +167,15 @@
       "yahoo": [
         "^GSPC"
       ],
-      "fred": "SP500",
-      "fred_unit": "daily close"
+      "cnbc": ".SPX"
     },
     {
       "key": "msciem",
       "label": "EM stocks",
       "yahoo": [
         "EEM"
-      ]
+      ],
+      "cnbc": "EEM"
     },
     {
       "key": "dxy",
@@ -169,8 +183,7 @@
       "yahoo": [
         "DX-Y.NYB"
       ],
-      "fred": "DTWEXBGS",
-      "fred_unit": "broad, Fed"
+      "cnbc": ".DXY"
     },
     {
       "key": "ust10",
@@ -179,8 +192,8 @@
       "yahoo": [
         "^TNX"
       ],
-      "fred": "DGS10",
-      "fred_unit": "%"
+      "cnbc": "US10Y",
+      "treasury": "10 Yr"
     }
   ],
   "quarterly": [

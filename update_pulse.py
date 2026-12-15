@@ -33,8 +33,9 @@ OUT_PATH = ROOT / "pulse.json"
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
-                  "Chrome/126.0 Safari/537.36 chuma.live-pulse/1.0",
-    "Accept": "*/*",
+                  "Chrome/131.0.0.0 Safari/537.36",
+    "Accept": "application/rss+xml, application/xml;q=0.9, application/json;q=0.9, */*;q=0.8",
+    "Accept-Language": "en-ZA,en;q=0.9",
 }
 TIMEOUT = 20
 UTC = dt.timezone.utc
@@ -158,7 +159,19 @@ def fetch_sarb() -> tuple[dict, dict]:
 
 
 # --------------------------------------------------------------------------- markets
+# Source chain for every market item:
+#   1. Yahoo Finance  - intraday, but often rate-limits GitHub's servers (HTTP 429)
+#   2. Currency CDN   - daily FX and precious metals (fawazahmed0/currency-api on jsDelivr)
+#   3. FRED           - St. Louis Fed daily/monthly series (Brent, copper, coal, S&P 500, US 10-yr...)
+#   4. last good value from the previous run, marked stale
+_YAHOO_BLOCKED = False
+_CDN_CACHE: dict | None = None
+
+
 def fetch_yahoo(symbol: str) -> dict:
+    global _YAHOO_BLOCKED
+    if _YAHOO_BLOCKED:
+        raise RuntimeError("Yahoo skipped (rate-limited earlier this run)")
     last_err = None
     for host in ("query1", "query2"):
         try:
@@ -179,19 +192,75 @@ def fetch_yahoo(symbol: str) -> dict:
                 "as_of": dt.datetime.fromtimestamp(ts, UTC).isoformat() if ts else None,
                 "source": "Yahoo Finance",
             }
+        except requests.HTTPError as e:
+            last_err = e
+            if e.response is not None and e.response.status_code == 429:
+                _YAHOO_BLOCKED = True  # don't hammer it for the rest of this run
+                break
         except Exception as e:  # noqa: BLE001
             last_err = e
     raise RuntimeError(f"Yahoo {symbol}: {last_err}")
 
 
-def fetch_stooq(symbol: str) -> dict:
-    url = f"https://stooq.com/q/l/?s={symbol}&f=sd2t2ohlc&h&e=csv"
-    lines = http_get(url).text.strip().splitlines()
-    head, row = lines[0].split(","), lines[1].split(",")
-    rec = dict(zip(head, row))
-    close, open_ = float(rec["Close"]), float(rec["Open"])
-    return {"value": rnd(close, 4), "change_pct": pct_change(close, open_), "spark": [],
-            "as_of": f'{rec["Date"]}T{rec["Time"]}Z', "source": "Stooq"}
+def _cdn_day(day: str) -> dict:
+    urls = [f"https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@{day}/v1/currencies/usd.min.json",
+            f"https://{day}.currency-api.pages.dev/v1/currencies/usd.min.json"]
+    last = None
+    for u in urls:
+        try:
+            return http_get(u).json()
+        except Exception as e:  # noqa: BLE001
+            last = e
+    raise RuntimeError(f"currency CDN {day}: {last}")
+
+
+def cdn_series() -> list[tuple[str, dict]]:
+    """[(date, {code: units per USD}), ...] oldest -> newest, ~3 weeks of history."""
+    global _CDN_CACHE
+    if _CDN_CACHE is None:
+        latest = _cdn_day("latest")
+        series = {latest["date"]: latest["usd"]}
+        end = dt.date.fromisoformat(latest["date"])
+        for back in range(1, 22, 2):  # every second day keeps it to ~11 requests
+            day = (end - dt.timedelta(days=back)).isoformat()
+            try:
+                series[day] = _cdn_day(day)["usd"]
+            except Exception:  # noqa: BLE001
+                pass
+        _CDN_CACHE = sorted(series.items())
+    return _CDN_CACHE
+
+
+def fetch_cdn(code: str, kind: str) -> dict:
+    """kind 'zar_cross': rand per 1 unit of `code`; kind 'usd_price': USD price of 1 unit (metals)."""
+    def value(rates):
+        if kind == "zar_cross":
+            return rates["zar"] if code == "usd" else rates["zar"] / rates[code]
+        return 1 / rates[code]
+    series = [(d, value(r)) for d, r in cdn_series() if code in r or code == "usd"]
+    if not series:
+        raise RuntimeError(f"currency CDN has no {code}")
+    vals = [v for _, v in series]
+    return {"value": rnd(vals[-1], 4), "change_pct": pct_change(vals[-1], vals[-2]) if len(vals) > 1 else None,
+            "spark": [rnd(v, 4) for v in vals], "as_of": series[-1][0], "source": "Currency API (daily)"}
+
+
+def fetch_fred(series_id: str) -> dict:
+    since = (dt.date.today() - dt.timedelta(days=430)).isoformat()
+    text = http_get("https://fred.stlouisfed.org/graph/fredgraph.csv",
+                    params={"id": series_id, "cosd": since}).text
+    rows = []
+    for line in text.strip().splitlines()[1:]:
+        date, _, val = line.partition(",")
+        try:
+            rows.append((date, float(val)))
+        except ValueError:
+            continue  # FRED marks missing days with "."
+    if len(rows) < 2:
+        raise RuntimeError(f"FRED {series_id}: no data")
+    vals = [v for _, v in rows]
+    return {"value": rnd(vals[-1], 4), "change_pct": pct_change(vals[-1], vals[-2]),
+            "spark": [rnd(v, 4) for v in vals[-22:]], "as_of": rows[-1][0], "source": "FRED"}
 
 
 def fetch_market(spec: dict) -> dict:
@@ -204,11 +273,19 @@ def fetch_market(spec: dict) -> dict:
             return fetch_yahoo(sym)
         except Exception as e:  # noqa: BLE001
             errors.append(str(e))
-    if spec.get("stooq"):
+    if spec.get("cdn"):
         try:
-            return fetch_stooq(spec["stooq"])
+            return fetch_cdn(spec["cdn"], spec.get("cdn_kind", "zar_cross"))
         except Exception as e:  # noqa: BLE001
-            errors.append(f"Stooq {spec['stooq']}: {e}")
+            errors.append(str(e))
+    if spec.get("fred"):
+        try:
+            q = fetch_fred(spec["fred"])
+            if spec.get("fred_unit"):
+                q["unit"] = spec["fred_unit"]
+            return q
+        except Exception as e:  # noqa: BLE001
+            errors.append(str(e))
     raise RuntimeError("; ".join(errors) or "no source configured")
 
 
@@ -259,7 +336,7 @@ def fetch_news(cfg: dict, kw: dict, previous_links: set[str], status: dict) -> d
                 continue
             summary = clean_text(entry.get("summary", ""))
             raw = score_item(title, summary, kw)
-            min_score = 1 if feed.get("business_only") else 3
+            min_score = 2 if feed.get("business_only") else 3
             if raw < min_score:
                 continue
             # importance = relevance x source weight, decaying with age (half-life ~12h)
@@ -296,14 +373,21 @@ def fetch_news(cfg: dict, kw: dict, previous_links: set[str], status: dict) -> d
 def fetch_sarb_news(url: str) -> list:
     wanted = re.compile(r"monetary policy|mpc|statement|quarterly bulletin|review|speech|address|"
                         r"inflation|financial stability|governor", re.I)
+    junk = re.compile(r"notes to tables|assignment|statistical tables|tables|errata|corrigend", re.I)
     parsed = fetch_feed(url)
-    items = []
+    items, seen = [], set()
     for e in parsed.entries:
         title = clean_text(e.get("title", ""), 160)
-        if not title or not wanted.search(title):
+        if not title or not wanted.search(title) or junk.search(title):
             continue
+        link = e.get("link") or ""
+        if link.startswith("/"):
+            link = "https://www.resbank.co.za" + link
+        if title in seen:
+            continue
+        seen.add(title)
         t = entry_time(e)
-        items.append({"title": title, "link": e.get("link"), "published": t.isoformat() if t else None})
+        items.append({"title": title, "link": link, "published": t.isoformat() if t else None})
         if len(items) >= 4:
             break
     return items
@@ -404,6 +488,8 @@ def main() -> int:
                 q = fetch_market(spec)
                 status[f"mkt:{spec['key']}"] = "ok"
                 item = {**base, **q}
+                if q.get("unit"):
+                    item["unit"] = q["unit"]
             except Exception as e:  # noqa: BLE001
                 status[f"mkt:{spec['key']}"] = f"error: {e}"
                 log(f"[market] {spec['key']}: {e}")

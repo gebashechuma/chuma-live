@@ -43,6 +43,13 @@
         "business_only": true
       },
       {
+        "source": "NPR Economy",
+        "region": "international",
+        "url": "https://feeds.npr.org/1017/rss.xml",
+        "weight": 1.0,
+        "business_only": true
+      },
+      {
         "source": "Al Jazeera",
         "region": "international",
         "url": "https://www.aljazeera.com/xml/rss/all.xml",
@@ -57,24 +64,28 @@
       "key": "usdzar",
       "label": "USD/ZAR",
       "yahoo": "USDZAR=X",
+      "cdn": "usd",
       "sarb": "EXCX135D"
     },
     {
       "key": "eurzar",
       "label": "EUR/ZAR",
       "yahoo": "EURZAR=X",
+      "cdn": "eur",
       "sarb": "EXCZ002D"
     },
     {
       "key": "gbpzar",
       "label": "GBP/ZAR",
       "yahoo": "GBPZAR=X",
+      "cdn": "gbp",
       "sarb": "EXCZ001D"
     },
     {
       "key": "cnyzar",
       "label": "CNY/ZAR",
-      "yahoo": "CNYZAR=X"
+      "yahoo": "CNYZAR=X",
+      "cdn": "cny"
     }
   ],
   "commodities": [
@@ -83,39 +94,48 @@
       "label": "Gold",
       "unit": "$/oz",
       "yahoo": "GC=F",
-      "stooq": "xauusd"
+      "cdn": "xau",
+      "cdn_kind": "usd_price"
     },
     {
       "key": "platinum",
       "label": "Platinum",
       "unit": "$/oz",
       "yahoo": "PL=F",
-      "stooq": "xptusd"
+      "cdn": "xpt",
+      "cdn_kind": "usd_price"
     },
     {
       "key": "palladium",
       "label": "Palladium",
       "unit": "$/oz",
       "yahoo": "PA=F",
-      "stooq": "xpdusd"
+      "cdn": "xpd",
+      "cdn_kind": "usd_price"
     },
     {
       "key": "brent",
       "label": "Brent crude",
       "unit": "$/bbl",
-      "yahoo": "BZ=F"
+      "yahoo": "BZ=F",
+      "fred": "DCOILBRENTEU",
+      "fred_unit": "$/bbl · daily (FRED)"
     },
     {
       "key": "copper",
       "label": "Copper",
       "unit": "$/lb",
-      "yahoo": "HG=F"
+      "yahoo": "HG=F",
+      "fred": "PCOPPUSDM",
+      "fred_unit": "$/t · monthly avg"
     },
     {
       "key": "coal",
-      "label": "Coal (API2)",
+      "label": "Coal",
       "unit": "$/t",
-      "yahoo": "MTF=F"
+      "yahoo": "MTF=F",
+      "fred": "PCOALAUUSDM",
+      "fred_unit": "$/t Newcastle · monthly"
     }
   ],
   "equities": [
@@ -132,7 +152,9 @@
       "label": "S&P 500",
       "yahoo": [
         "^GSPC"
-      ]
+      ],
+      "fred": "SP500",
+      "fred_unit": "daily close"
     },
     {
       "key": "msciem",
@@ -146,7 +168,9 @@
       "label": "Dollar index",
       "yahoo": [
         "DX-Y.NYB"
-      ]
+      ],
+      "fred": "DTWEXBGS",
+      "fred_unit": "broad, Fed"
     },
     {
       "key": "ust10",
@@ -154,7 +178,9 @@
       "unit": "%",
       "yahoo": [
         "^TNX"
-      ]
+      ],
+      "fred": "DGS10",
+      "fred_unit": "%"
     }
   ],
   "quarterly": [

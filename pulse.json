@@ -1,24 +1,6 @@
 {
- "updated_at": "2026-12-15T09:40:00+00:00",
+ "updated_at": "2026-12-15T11:39:01+00:00",
  "indicators": {
-  "repo": {
-   "key": "repo",
-   "label": "SARB policy (repo) rate",
-   "unit": "%",
-   "value": 7.25,
-   "date": "2026-12-14",
-   "direction": 0,
-   "source": "SARB"
-  },
-  "prime": {
-   "key": "prime",
-   "label": "Prime lending rate",
-   "unit": "%",
-   "value": 10.75,
-   "date": "2026-12-14",
-   "direction": 0,
-   "source": "SARB"
-  },
   "cpi": {
    "key": "cpi",
    "label": "CPI inflation (y/y)",
@@ -37,12 +19,30 @@
    "direction": 1,
    "source": "SARB"
   },
+  "repo": {
+   "key": "repo",
+   "label": "SARB policy (repo) rate",
+   "unit": "%",
+   "value": 7.25,
+   "date": "2026-12-15",
+   "direction": 0,
+   "source": "SARB"
+  },
+  "prime": {
+   "key": "prime",
+   "label": "Prime lending rate",
+   "unit": "%",
+   "value": 10.75,
+   "date": "2026-12-15",
+   "direction": 0,
+   "source": "SARB"
+  },
   "bond10": {
    "key": "bond10",
    "label": "10-yr govt bond (R209)",
    "unit": "%",
-   "value": 8.67,
-   "date": "2026-12-11",
+   "value": 8.59,
+   "date": "2026-12-14",
    "direction": -1,
    "source": "SARB"
   },
@@ -50,9 +50,9 @@
    "key": "zaronia",
    "label": "ZARONIA",
    "unit": "%",
-   "value": 7.114,
-   "date": "2026-12-11",
-   "direction": 1,
+   "value": 7.108,
+   "date": "2026-12-14",
+   "direction": -1,
    "source": "SARB"
   },
   "neer": {
@@ -70,8 +70,8 @@
    "unit": "%",
    "value": 1.85,
    "date": "2026-11-30",
-   "direction": null,
    "source": "Calculated",
+   "direction": null,
    "stale": false
   }
  },
@@ -144,19 +144,158 @@
     "change_pct": null,
     "spark": [],
     "as_of": "2026-12-11",
-    "source": "SARB"
+    "source": "SARB",
+    "stale": true
    }
   ],
   "equities": []
  },
  "news": {
-  "local": [],
-  "international": []
+  "local": [
+   {
+    "title": "Inflation hits 5.4%, but rate hike bets ease",
+    "summary": "Longer-term inflation expectations soften despite mounting near-term price pressures, with markets still anticipating a likely January rate hike.",
+    "link": "https://www.moneyweb.co.za/news/economy/traders-trim-south-africa-rate-hike-bets-on-mixed-inflation-data/",
+    "source": "Moneyweb",
+    "published": "2026-12-15T09:08:08+00:00",
+    "score": 7.245,
+    "hot": true,
+    "new": true
+   },
+   {
+    "title": "15 years of sewage spills expose failures in municipal accountability",
+    "summary": "Logistics reforms face the ultimate test in 2027. Fuel price relief may not translate into increased consumer spending. And South Africans pile on personal loans as household budgets remain under pressure.",
+    "link": "https://www.moneyweb.co.za/moneyweb-podcasts/moneyweb-midday/15-years-of-sewage-spills-expose-failures-in-municipal-accountability/",
+    "source": "Moneyweb",
+    "published": "2026-12-15T11:09:41+00:00",
+    "score": 6.995,
+    "hot": false,
+    "new": true
+   },
+   {
+    "title": "China’s slowdown spreads across economy as factory output cools",
+    "summary": "Fixed-asset investment contracted 8.9% in the first 11 months of the year, while retail sales rose just 0.5%.",
+    "link": "https://www.moneyweb.co.za/news/international/chinas-slowdown-spreads-across-economy-as-factory-output-cools/",
+    "source": "Moneyweb",
+    "published": "2026-12-15T08:30:35+00:00",
+    "score": 3.99,
+    "hot": false,
+    "new": true
+   },
+   {
+    "title": "India-US agree to trade deal, targeting $500 bln trade by 2030",
+    "summary": "India and the United States finalised an interim trade agreement on Monday, marking a reset in relations after months of tariff tensions and setting their sights on doubling annual bilateral trade to $500 billion by 2030.",
+    "link": "https://www.dailymaverick.co.za/article/2026-12-15-india-us-agree-to-trade-deal-targeting-500-bln-trade-by-2030/",
+    "source": "Daily Maverick",
+    "published": "2026-12-15T09:32:44+00:00",
+    "score": 3.534,
+    "hot": false,
+    "new": true
+   },
+   {
+    "title": "Senegal’s president enacts 2027 budget by decree",
+    "summary": "DAKAR, Dec 14 (Reuters) - Senegalese President Bassirou Diomaye Faye enacted the 2027 budget by decree on Monday, the presidency said in a statement, an important step towards securing a new lending programme with the…",
+    "link": "https://www.dailymaverick.co.za/article/2026-12-15-senegals-president-enacts-2027-budget-by-decree/",
+    "source": "Daily Maverick",
+    "published": "2026-12-15T04:41:49+00:00",
+    "score": 1.993,
+    "hot": false,
+    "new": true
+   },
+   {
+    "title": "Imports destroying local production in SA’s renewable industry",
+    "summary": "South Africa’s energy system is slipping away from sovereign and democratic political institutions. Electricity provision is ever more reliant on private international finance and imported technologies. These actors have no…",
+    "link": "https://www.dailymaverick.co.za/opinionista/2026-12-14-imports-destroying-local-production-in-sas-renewable-industry/",
+    "source": "Daily Maverick",
+    "published": "2026-12-14T21:33:31+00:00",
+    "score": 1.746,
+    "hot": false,
+    "new": true
+   }
+  ],
+  "international": [
+   {
+    "title": "US signs trade deals with Vietnam and India at G20",
+    "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+    "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-15T04:05:57+00:00",
+    "score": 4.617,
+    "hot": false,
+    "new": true
+   },
+   {
+    "title": "UK electric vehicle sales target to be cut by government",
+    "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
+    "link": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-15T09:31:02+00:00",
+    "score": 4.234,
+    "hot": false,
+    "new": true
+   },
+   {
+    "title": "Pay growth fails to outstrip price rises for first time in more than three years",
+    "summary": "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.",
+    "link": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-15T08:44:20+00:00",
+    "score": 4.044,
+    "hot": false,
+    "new": true
+   }
+  ]
  },
- "sarb_news": [],
+ "sarb_news": [
+  {
+   "title": "Notes to tables – Quarterly Bulletin – December 2026",
+   "link": "/en/home/publications/publication-detail-pages/quarterly-bulletins/notes-to-tables/2026/notes-to-tables-quarterly-bulletin-december-2026",
+   "published": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "title": "Secondary school assignments – Quarterly Bulletin – No 322 – December 2026",
+   "link": "/en/home/publications/publication-detail-pages/quarterly-bulletins/secondary-school-assignments/2026/secondary-school-assignments-quarterly-bulletin-no-322-december-2026",
+   "published": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "title": "List of descriptions of all available Quarterly Bulletin time series",
+   "link": "/en/home/publications/publication-detail-pages/quarterly-bulletins/QB-Time-Series-Descriptions/2026/list-of-descriptions-of-all-available-quarterly-bulletin-time-series",
+   "published": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "title": "Changes to Quarterly Bulletin tables",
+   "link": "/en/home/publications/publication-detail-pages/quarterly-bulletins/table-changes/2026/changes-to-quarterly-bulletin-tables",
+   "published": "2026-12-15T10:00:00+00:00"
+  }
+ ],
  "writing": [],
- "highlights": [],
+ "highlights": [
+  "Breaking: Inflation hits 5.4%, but rate hike bets ease"
+ ],
  "status": {
-  "seed": "Initial values from SARB on 15 Dec 2026; replaced on the first hourly run"
+  "sarb": "ok",
+  "mkt:usdzar": "error: Yahoo USDZAR=X: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/USDZAR%3DX?range=1mo&interval=1d",
+  "mkt:eurzar": "error: Yahoo EURZAR=X: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/EURZAR%3DX?range=1mo&interval=1d",
+  "mkt:gbpzar": "error: Yahoo GBPZAR=X: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/GBPZAR%3DX?range=1mo&interval=1d",
+  "mkt:cnyzar": "error: Yahoo CNYZAR=X: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/CNYZAR%3DX?range=1mo&interval=1d",
+  "mkt:gold": "error: Yahoo GC=F: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/GC%3DF?range=1mo&interval=1d; Stooq xauusd: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=xauusd&f=sd2t2ohlc&h&e=csv",
+  "mkt:platinum": "error: Yahoo PL=F: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/PL%3DF?range=1mo&interval=1d; Stooq xptusd: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=xptusd&f=sd2t2ohlc&h&e=csv",
+  "mkt:palladium": "error: Yahoo PA=F: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/PA%3DF?range=1mo&interval=1d; Stooq xpdusd: 404 Client Error: Not Found for url: https://stooq.com/q/l/?s=xpdusd&f=sd2t2ohlc&h&e=csv",
+  "mkt:brent": "error: Yahoo BZ=F: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/BZ%3DF?range=1mo&interval=1d",
+  "mkt:copper": "error: Yahoo HG=F: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/HG%3DF?range=1mo&interval=1d",
+  "mkt:coal": "error: Yahoo MTF=F: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/MTF%3DF?range=1mo&interval=1d",
+  "mkt:jse": "error: Yahoo ^J203.JO: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/%5EJ203.JO?range=1mo&interval=1d; Yahoo STX40.JO: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/STX40.JO?range=1mo&interval=1d",
+  "mkt:sp500": "error: Yahoo ^GSPC: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1mo&interval=1d",
+  "mkt:msciem": "error: Yahoo EEM: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/EEM?range=1mo&interval=1d",
+  "mkt:dxy": "error: Yahoo DX-Y.NYB: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1mo&interval=1d",
+  "mkt:ust10": "error: Yahoo ^TNX: 429 Client Error: Too Many Requests for url: https://query2.finance.yahoo.com/v8/finance/chart/%5ETNX?range=1mo&interval=1d",
+  "news:Moneyweb": "ok",
+  "news:BusinessTech": "error: 403 Client Error: Forbidden for url: https://businesstech.co.za/news/feed/",
+  "news:Daily Maverick": "ok",
+  "news:BBC Business": "ok",
+  "news:The Guardian": "error: 403 Client Error: Forbidden for url: https://www.theguardian.com/business/economics/rss",
+  "news:Al Jazeera": "ok",
+  "sarb_news": "ok",
+  "substack": "not configured"
  }
 }

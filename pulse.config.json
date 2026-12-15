@@ -1,0 +1,282 @@
+{
+  "_readme": "Settings for the hourly Pulse updater. Edit this file to change sources. The quarterly block is filled in by hand after each Stats SA release.",
+  "substack_feed": "",
+  "news": {
+    "max_local": 6,
+    "max_international": 6,
+    "max_per_source": 3,
+    "max_age_hours": 72,
+    "feeds": [
+      {
+        "source": "Moneyweb",
+        "region": "local",
+        "url": "https://www.moneyweb.co.za/feed/",
+        "weight": 1.2,
+        "business_only": true
+      },
+      {
+        "source": "BusinessTech",
+        "region": "local",
+        "url": "https://businesstech.co.za/news/feed/",
+        "weight": 1.0,
+        "business_only": true
+      },
+      {
+        "source": "Daily Maverick",
+        "region": "local",
+        "url": "https://www.dailymaverick.co.za/dmrss/",
+        "weight": 1.0,
+        "business_only": false
+      },
+      {
+        "source": "BBC Business",
+        "region": "international",
+        "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+        "weight": 1.2,
+        "business_only": true
+      },
+      {
+        "source": "The Guardian",
+        "region": "international",
+        "url": "https://www.theguardian.com/business/economics/rss",
+        "weight": 1.1,
+        "business_only": true
+      },
+      {
+        "source": "Al Jazeera",
+        "region": "international",
+        "url": "https://www.aljazeera.com/xml/rss/all.xml",
+        "weight": 0.9,
+        "business_only": false
+      }
+    ]
+  },
+  "sarb_news_feed": "https://www.resbank.co.za/bin/sarb/solr/publications/rss",
+  "fx": [
+    {
+      "key": "usdzar",
+      "label": "USD/ZAR",
+      "yahoo": "USDZAR=X",
+      "sarb": "EXCX135D"
+    },
+    {
+      "key": "eurzar",
+      "label": "EUR/ZAR",
+      "yahoo": "EURZAR=X",
+      "sarb": "EXCZ002D"
+    },
+    {
+      "key": "gbpzar",
+      "label": "GBP/ZAR",
+      "yahoo": "GBPZAR=X",
+      "sarb": "EXCZ001D"
+    },
+    {
+      "key": "cnyzar",
+      "label": "CNY/ZAR",
+      "yahoo": "CNYZAR=X"
+    }
+  ],
+  "commodities": [
+    {
+      "key": "gold",
+      "label": "Gold",
+      "unit": "$/oz",
+      "yahoo": "GC=F",
+      "stooq": "xauusd"
+    },
+    {
+      "key": "platinum",
+      "label": "Platinum",
+      "unit": "$/oz",
+      "yahoo": "PL=F",
+      "stooq": "xptusd"
+    },
+    {
+      "key": "palladium",
+      "label": "Palladium",
+      "unit": "$/oz",
+      "yahoo": "PA=F",
+      "stooq": "xpdusd"
+    },
+    {
+      "key": "brent",
+      "label": "Brent crude",
+      "unit": "$/bbl",
+      "yahoo": "BZ=F"
+    },
+    {
+      "key": "copper",
+      "label": "Copper",
+      "unit": "$/lb",
+      "yahoo": "HG=F"
+    },
+    {
+      "key": "coal",
+      "label": "Coal (API2)",
+      "unit": "$/t",
+      "yahoo": "MTF=F"
+    }
+  ],
+  "equities": [
+    {
+      "key": "jse",
+      "label": "JSE All Share",
+      "yahoo": [
+        "^J203.JO",
+        "STX40.JO"
+      ]
+    },
+    {
+      "key": "sp500",
+      "label": "S&P 500",
+      "yahoo": [
+        "^GSPC"
+      ]
+    },
+    {
+      "key": "msciem",
+      "label": "Emerging markets (EEM)",
+      "yahoo": [
+        "EEM"
+      ]
+    },
+    {
+      "key": "dxy",
+      "label": "US dollar index",
+      "yahoo": [
+        "DX-Y.NYB"
+      ]
+    },
+    {
+      "key": "ust10",
+      "label": "US 10-yr Treasury",
+      "unit": "%",
+      "yahoo": [
+        "^TNX"
+      ]
+    }
+  ],
+  "quarterly": [
+    {
+      "key": "gdp",
+      "label": "GDP growth (q/q)",
+      "value": 0.4,
+      "unit": "%",
+      "period": "Q3 2026",
+      "previous": -0.1,
+      "released": "2026-12-01",
+      "source": "Stats SA",
+      "link": "https://www.statssa.gov.za/"
+    },
+    {
+      "key": "unemployment",
+      "label": "Unemployment rate",
+      "value": 33.7,
+      "unit": "%",
+      "period": "Q3 2026",
+      "previous": 33.6,
+      "released": "2026-11-10",
+      "source": "Stats SA QLFS",
+      "link": "https://www.statssa.gov.za/"
+    }
+  ],
+  "keywords": {
+    "high": [
+      "repo rate",
+      "interest rate",
+      "rate cut",
+      "rate hike",
+      "inflation",
+      "cpi",
+      "sarb",
+      "reserve bank",
+      "kganyago",
+      "mpc",
+      "monetary policy",
+      "gdp",
+      "recession",
+      "unemployment",
+      "jobless",
+      "budget",
+      "treasury",
+      "godongwana",
+      "rand",
+      "federal reserve",
+      "the fed",
+      "powell",
+      "tariff",
+      "oil price",
+      "gold price",
+      "credit rating"
+    ],
+    "medium": [
+      "eskom",
+      "load shedding",
+      "loadshedding",
+      "jse",
+      "bond",
+      "yield",
+      "exports",
+      "imports",
+      "mining",
+      "transnet",
+      "fuel price",
+      "petrol",
+      "diesel",
+      "ecb",
+      "bank of england",
+      "china",
+      "imf",
+      "world bank",
+      "debt",
+      "moody",
+      "fitch",
+      "s&p",
+      "platinum",
+      "commodity",
+      "wages",
+      "poverty",
+      "inequality",
+      "grant",
+      "vat",
+      "sars"
+    ],
+    "low": [
+      "economy",
+      "economic",
+      "business",
+      "market",
+      "markets",
+      "investment",
+      "investor",
+      "jobs",
+      "trade",
+      "bank",
+      "tax",
+      "prices",
+      "consumer",
+      "growth",
+      "stocks",
+      "shares",
+      "currency"
+    ],
+    "exclude": [
+      "rugby",
+      "soccer",
+      "cricket",
+      "football",
+      "premier league",
+      "springbok",
+      "bafana",
+      "celebrity",
+      "horoscope",
+      "recipe",
+      "lotto",
+      "powerball",
+      "obituary",
+      "dating",
+      "fashion"
+    ]
+  }
+}

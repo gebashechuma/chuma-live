@@ -1,0 +1,162 @@
+{
+ "updated_at": "2026-12-15T09:40:00+00:00",
+ "indicators": {
+  "repo": {
+   "key": "repo",
+   "label": "SARB policy (repo) rate",
+   "unit": "%",
+   "value": 7.25,
+   "date": "2026-12-14",
+   "direction": 0,
+   "source": "SARB"
+  },
+  "prime": {
+   "key": "prime",
+   "label": "Prime lending rate",
+   "unit": "%",
+   "value": 10.75,
+   "date": "2026-12-14",
+   "direction": 0,
+   "source": "SARB"
+  },
+  "cpi": {
+   "key": "cpi",
+   "label": "CPI inflation (y/y)",
+   "unit": "%",
+   "value": 5.4,
+   "date": "2026-11-30",
+   "direction": 1,
+   "source": "SARB"
+  },
+  "ppi": {
+   "key": "ppi",
+   "label": "PPI inflation (y/y)",
+   "unit": "%",
+   "value": 8.1238,
+   "date": "2026-10-31",
+   "direction": 1,
+   "source": "SARB"
+  },
+  "bond10": {
+   "key": "bond10",
+   "label": "10-yr govt bond (R209)",
+   "unit": "%",
+   "value": 8.67,
+   "date": "2026-12-11",
+   "direction": -1,
+   "source": "SARB"
+  },
+  "zaronia": {
+   "key": "zaronia",
+   "label": "ZARONIA",
+   "unit": "%",
+   "value": 7.114,
+   "date": "2026-12-11",
+   "direction": 1,
+   "source": "SARB"
+  },
+  "neer": {
+   "key": "neer",
+   "label": "Rand trade-weighted index",
+   "unit": "",
+   "value": 95.9401,
+   "date": "2026-12-15",
+   "direction": 1,
+   "source": "SARB"
+  },
+  "real_repo": {
+   "key": "real_repo",
+   "label": "Real repo rate (repo − CPI)",
+   "unit": "%",
+   "value": 1.85,
+   "date": "2026-11-30",
+   "direction": null,
+   "source": "Calculated",
+   "stale": false
+  }
+ },
+ "quarterly": [
+  {
+   "key": "gdp",
+   "label": "GDP growth (q/q)",
+   "value": 0.4,
+   "unit": "%",
+   "period": "Q3 2026",
+   "previous": -0.1,
+   "released": "2026-12-01",
+   "source": "Stats SA",
+   "link": "https://www.statssa.gov.za/"
+  },
+  {
+   "key": "unemployment",
+   "label": "Unemployment rate",
+   "value": 33.7,
+   "unit": "%",
+   "period": "Q3 2026",
+   "previous": 33.6,
+   "released": "2026-11-10",
+   "source": "Stats SA QLFS",
+   "link": "https://www.statssa.gov.za/"
+  }
+ ],
+ "markets": {
+  "fx": [
+   {
+    "key": "usdzar",
+    "label": "USD/ZAR",
+    "unit": "",
+    "value": 17.5563,
+    "change_pct": null,
+    "spark": [],
+    "as_of": "2026-12-15",
+    "source": "SARB (official daily)",
+    "official": 17.5563
+   },
+   {
+    "key": "eurzar",
+    "label": "EUR/ZAR",
+    "unit": "",
+    "value": 18.8564,
+    "change_pct": null,
+    "spark": [],
+    "as_of": "2026-12-15",
+    "source": "SARB (official daily)",
+    "official": 18.8564
+   },
+   {
+    "key": "gbpzar",
+    "label": "GBP/ZAR",
+    "unit": "",
+    "value": 22.5493,
+    "change_pct": null,
+    "spark": [],
+    "as_of": "2026-12-15",
+    "source": "SARB (official daily)",
+    "official": 22.5493
+   }
+  ],
+  "commodities": [
+   {
+    "key": "gold",
+    "label": "Gold",
+    "unit": "$/oz (London fix)",
+    "value": 3706.63,
+    "change_pct": null,
+    "spark": [],
+    "as_of": "2026-12-11",
+    "source": "SARB"
+   }
+  ],
+  "equities": []
+ },
+ "news": {
+  "local": [],
+  "international": []
+ },
+ "sarb_news": [],
+ "writing": [],
+ "highlights": [],
+ "status": {
+  "seed": "Initial values from SARB on 15 Dec 2026; replaced on the first hourly run"
+ }
+}

@@ -396,7 +396,7 @@ def fetch_news(cfg: dict, kw: dict, previous_links: set[str], status: dict) -> d
 def fetch_sarb_news(url: str) -> list:
     wanted = re.compile(r"monetary policy|mpc|statement|quarterly bulletin|review|speech|address|"
                         r"inflation|financial stability|governor", re.I)
-    junk = re.compile(r"notes to tables|assignment|statistical tables|tables|errata|corrigend", re.I)
+    junk = re.compile(r"notes to tables|assignment|tables|errata|corrigend|descriptions|time series|assets and liabilities", re.I)
     parsed = fetch_feed(url)
     items, seen = [], set()
     for e in parsed.entries:

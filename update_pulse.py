@@ -9,7 +9,7 @@ Runs every hour on GitHub Actions. Collects:
   * SARB announcements
   * The latest Below The Headline posts from Substack
 
-Writes everything to data/pulse.json, which the website reads.
+Writes everything to pulse.json, which the website reads.
 
 Golden rule: if a source fails, keep the last good value from the previous run (marked stale)
 instead of blanking that part of the site.
@@ -27,9 +27,9 @@ from pathlib import Path
 import feedparser
 import requests
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent   # files live in the repo root
 CONFIG_PATH = ROOT / "pulse.config.json"
-OUT_PATH = ROOT / "data" / "pulse.json"
+OUT_PATH = ROOT / "pulse.json"
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "

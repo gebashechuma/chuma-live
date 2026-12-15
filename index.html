@@ -212,6 +212,8 @@ footer{text-align:center;color:var(--dim);font-size:12.5px;padding:30px 20px 50p
   .drop .w,.rise{opacity:1;transform:none;filter:none}
 }
 </style>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="pulse.css">
 </head>
 <body>
 <div class="aura"></div><div class="grain"></div>
@@ -221,6 +223,7 @@ footer{text-align:center;color:var(--dim);font-size:12.5px;padding:30px 20px 50p
   <a href="#about">About</a>
   <a href="#journey">Journey</a>
   <a href="#research">Research</a>
+  <a href="#pulse">Pulse</a>
   <a href="#writing" class="hide-sm">Writing</a>
   <a href="#contact">Contact</a>
 </nav>
@@ -379,6 +382,50 @@ footer{text-align:center;color:var(--dim);font-size:12.5px;padding:30px 20px 50p
     </div>
   </section>
 
+  <!-- THE PULSE: live data, updated hourly -->
+<section id="pulse" data-src="pulse.json" aria-label="Live South African economic data">
+  <div class="pulse-inner">
+
+    <div class="pulse-headrow pulse-reveal is-in">
+      <div>
+        <span class="pulse-eyebrow"><span class="pulse-dot"></span>Live · refreshed hourly</span>
+        <h2>The <em>Pulse</em></h2>
+        <p class="pulse-sub">South Africa's economy as it moves: rates, prices, the rand and the stories behind them, updated every hour.</p>
+      </div>
+      <div class="pulse-updated" data-pulse="updated">Loading live data…</div>
+    </div>
+
+    <div class="pulse-ticker" data-pulse="ticker" hidden aria-label="This hour's highlights"></div>
+
+    <div class="pulse-block">
+      <div class="pulse-block-title"><h3>Key indicators</h3><small>SARB · Stats SA</small></div>
+      <div class="pulse-kpis" data-pulse="kpis"></div>
+    </div>
+
+    <div class="pulse-block">
+      <div class="pulse-block-title"><h3>Markets</h3><small>Daily change · 1-month trend</small></div>
+      <div class="pulse-markets" data-pulse="markets"></div>
+    </div>
+
+    <div class="pulse-block">
+      <div class="pulse-block-title"><h3>Headlines that matter</h3><small>Ranked by economic relevance, refreshed hourly</small></div>
+      <div class="pulse-news" data-pulse="news"></div>
+    </div>
+
+    <div class="pulse-block">
+      <div class="pulse-block-title"><h3>Latest from Below The Headline</h3><small><a href="#writing">All writing →</a></small></div>
+      <div class="pulse-writing" data-pulse="writing"></div>
+    </div>
+
+    <p class="pulse-foot">
+      Data: South African Reserve Bank, Statistics South Africa, Yahoo Finance. Market prices may be delayed.
+      Headlines and summaries come from each publisher's own feed and link to the original article.
+      Nothing here is financial advice.
+    </p>
+  </div>
+</section>
+<!-- ===================== /THE PULSE ===================== -->
+
   <!-- WRITING -->
   <section id="writing">
     <div class="eyebrow rise">Writing</div>
@@ -513,5 +560,6 @@ const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.
 
 document.getElementById('yr').textContent=new Date().getFullYear();
 </script>
+<script src="pulse.js" defer></script>
 </body>
 </html>

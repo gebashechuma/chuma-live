@@ -136,21 +136,21 @@
     },
     {
       "key": "msciem",
-      "label": "Emerging markets (EEM)",
+      "label": "EM stocks",
       "yahoo": [
         "EEM"
       ]
     },
     {
       "key": "dxy",
-      "label": "US dollar index",
+      "label": "Dollar index",
       "yahoo": [
         "DX-Y.NYB"
       ]
     },
     {
       "key": "ust10",
-      "label": "US 10-yr Treasury",
+      "label": "US 10-yr",
       "unit": "%",
       "yahoo": [
         "^TNX"

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T17:03:48+00:00",
+ "updated_at": "2026-12-16T23:25:56+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -105,8 +105,8 @@
     "key": "usdzar",
     "label": "USD/ZAR",
     "unit": "",
-    "value": 17.7567,
-    "change_pct": 0.8,
+    "value": 17.7056,
+    "change_pct": 0.51,
     "spark": [
      16.9621,
      16.9101,
@@ -129,9 +129,9 @@
      17.6436,
      17.4548,
      17.6152,
-     17.7567
+     17.7056
     ],
-    "as_of": "2026-12-16T17:03:49+00:00",
+    "as_of": "2026-12-16T23:25:56+00:00",
     "source": "Yahoo Finance",
     "official": 17.5563
    },
@@ -139,8 +139,8 @@
     "key": "eurzar",
     "label": "EUR/ZAR",
     "unit": "",
-    "value": 18.9547,
-    "change_pct": 0.13,
+    "value": 18.8941,
+    "change_pct": -0.19,
     "spark": [
      18.6546,
      18.5814,
@@ -163,9 +163,9 @@
      18.9767,
      18.825,
      18.9295,
-     18.9547
+     18.8941
     ],
-    "as_of": "2026-12-16T17:03:49+00:00",
+    "as_of": "2026-12-16T23:25:55+00:00",
     "source": "Yahoo Finance",
     "official": 18.8564
    },
@@ -173,8 +173,8 @@
     "key": "gbpzar",
     "label": "GBP/ZAR",
     "unit": "",
-    "value": 22.6302,
-    "change_pct": -0.04,
+    "value": 22.5886,
+    "change_pct": -0.22,
     "spark": [
      22.3625,
      22.3342,
@@ -197,9 +197,9 @@
      22.7753,
      22.5456,
      22.6382,
-     22.6302
+     22.5886
     ],
-    "as_of": "2026-12-16T17:03:49+00:00",
+    "as_of": "2026-12-16T23:25:55+00:00",
     "source": "Yahoo Finance",
     "official": 22.5493
    },
@@ -207,8 +207,8 @@
     "key": "cnyzar",
     "label": "CNY/ZAR",
     "unit": "",
-    "value": 2.6449,
-    "change_pct": 0.25,
+    "value": 2.6392,
+    "change_pct": 0.03,
     "spark": [
      2.5448,
      2.5367,
@@ -231,9 +231,9 @@
      2.6418,
      2.6136,
      2.6383,
-     2.6449
+     2.6392
     ],
-    "as_of": "2026-12-16T17:03:45+00:00",
+    "as_of": "2026-12-16T23:25:42+00:00",
     "source": "Yahoo Finance"
    }
   ],
@@ -242,8 +242,8 @@
     "key": "gold",
     "label": "Gold",
     "unit": "$/oz",
-    "value": 3644.9,
-    "change_pct": -2.49,
+    "value": 3683.9,
+    "change_pct": -1.45,
     "spark": [
      3853.0,
      3864.2,
@@ -266,17 +266,17 @@
      3743.7,
      3689.6,
      3738.1,
-     3644.9
+     3683.9
     ],
-    "as_of": "2026-12-16T16:53:47+00:00",
+    "as_of": "2026-12-16T23:15:53+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "platinum",
     "label": "Platinum",
     "unit": "$/oz",
-    "value": 1262.4,
-    "change_pct": -3.31,
+    "value": 1284.3,
+    "change_pct": -1.63,
     "spark": [
      1448.0,
      1426.2,
@@ -299,17 +299,17 @@
      1288.2,
      1264.7,
      1305.6,
-     1262.4
+     1284.3
     ],
-    "as_of": "2026-12-16T16:52:57+00:00",
+    "as_of": "2026-12-16T23:14:52+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "palladium",
     "label": "Palladium",
     "unit": "$/oz",
-    "value": 868.0,
-    "change_pct": -2.1,
+    "value": 881.5,
+    "change_pct": -0.58,
     "spark": [
      971.8,
      974.6,
@@ -332,17 +332,17 @@
      898.8,
      870.3,
      886.6,
-     868.0
+     881.5
     ],
-    "as_of": "2026-12-16T16:53:35+00:00",
+    "as_of": "2026-12-16T23:13:02+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "brent",
     "label": "Brent crude",
     "unit": "$/bbl",
-    "value": 84.14,
-    "change_pct": 1.17,
+    "value": 84.94,
+    "change_pct": 2.13,
     "spark": [
      92.44,
      93.14,
@@ -365,26 +365,26 @@
      84.77,
      84.78,
      83.17,
-     84.14
+     84.94
     ],
-    "as_of": "2026-12-16T16:53:41+00:00",
+    "as_of": "2026-12-16T23:15:17+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "copper",
     "label": "Copper",
     "unit": "$/lb",
-    "value": 5.3025,
-    "change_pct": 1.13,
+    "value": 5.346,
+    "change_pct": 1.95,
     "spark": [
-     5.9975,
+     5.997,
      5.976,
-     5.6595,
+     5.66,
      5.625,
      5.477,
      5.627,
-     5.3625,
-     5.3325,
+     5.363,
+     5.332,
      5.517,
      5.462,
      5.504,
@@ -392,15 +392,15 @@
      5.618,
      5.578,
      5.469,
-     5.5025,
-     5.5785,
+     5.503,
+     5.578,
      5.475,
      5.389,
      5.235,
-     5.2435,
-     5.3025
+     5.244,
+     5.346
     ],
-    "as_of": "2026-12-16T16:53:44+00:00",
+    "as_of": "2026-12-16T23:14:13+00:00",
     "source": "Yahoo Finance"
    },
    {
@@ -452,10 +452,9 @@
     "key": "sp500",
     "label": "S&P 500",
     "unit": "",
-    "value": 6932.65,
-    "change_pct": 0.57,
+    "value": 6974.08,
+    "change_pct": 1.17,
     "spark": [
-     7416.59,
      7340.53,
      7323.63,
      7175.83,
@@ -476,19 +475,18 @@
      7066.17,
      6984.58,
      6893.46,
-     6932.65
+     6974.08
     ],
-    "as_of": "2026-12-16T17:03:49+00:00",
+    "as_of": "2026-12-16T21:36:38+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "msciem",
     "label": "EM stocks",
     "unit": "",
-    "value": 55.295,
-    "change_pct": 0.92,
+    "value": 55.85,
+    "change_pct": 1.93,
     "spark": [
-     58.89,
      58.27,
      57.88,
      56.75,
@@ -509,17 +507,17 @@
      57.3,
      56.46,
      54.79,
-     55.295
+     55.85
     ],
-    "as_of": "2026-12-16T17:03:26+00:00",
+    "as_of": "2026-12-16T21:00:00+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "dxy",
     "label": "Dollar index",
     "unit": "",
-    "value": 106.563,
-    "change_pct": 0.8,
+    "value": 106.586,
+    "change_pct": 0.82,
     "spark": [
      103.55,
      103.49,
@@ -542,17 +540,17 @@
      105.51,
      105.92,
      105.72,
-     106.563
+     106.586
     ],
-    "as_of": "2026-12-16T16:53:48+00:00",
+    "as_of": "2026-12-16T23:04:58+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "ust10",
     "label": "US 10-yr",
     "unit": "%",
-    "value": 4.883,
-    "change_pct": 0.91,
+    "value": 4.895,
+    "change_pct": 1.16,
     "spark": [
      5.121,
      5.103,
@@ -575,9 +573,9 @@
      4.883,
      4.859,
      4.839,
-     4.883
+     4.895
     ],
-    "as_of": "2026-12-16T16:48:45+00:00",
+    "as_of": "2026-12-16T19:59:55+00:00",
     "source": "Yahoo Finance"
    }
   ]
@@ -585,12 +583,42 @@
  "news": {
   "local": [
    {
-    "title": "COLLECTION DRIVE: Joburg’s Eskom debt jumps from R5bn to R7.3bn as Mashaba scrambles to steady finances",
-    "summary": "After Joburg’s Eskom debt climbed past R7-billion, Mayor Herman Mashaba paid R1-billion and struck a deal with Minister Kgosientsho Ramokgopa to park the remaining R6-billion-plus arrears until end-January – while ramping up…",
-    "link": "https://www.dailymaverick.co.za/article/2026-12-16-joburgs-eskom-debt-jumps-from-r5bn-to-r73bn-as-mashaba-scrambles-to-steady-finances/",
+    "title": "NERSA STALEMATE: A R50m electricity tariff delay puts Transalloys jobs on the line",
+    "summary": "While Nersa delays approving an Eskom tariff deal, South Africa’s last manganese smelter is losing R1.2m a day, putting hundreds of jobs at risk as it struggles to stay afloat.",
+    "link": "https://www.dailymaverick.co.za/article/2026-12-16-a-r50m-electricity-tariff-delay-puts-transalloys-jobs-on-the-line/",
     "source": "Daily Maverick",
-    "published": "2026-12-16T14:58:31+00:00",
-    "score": 3.538,
+    "published": "2026-12-16T20:31:36+00:00",
+    "score": 5.057,
+    "hot": false,
+    "new": true
+   },
+   {
+    "title": "Brand partnerships: Where lifestyle, luxury and sport converge",
+    "summary": "Glenfiddich brand ambassador Gift Makoti examines the link between luxury sport and brand identity, consumer engagement and the power of storytelling.",
+    "link": "https://www.moneyweb.co.za/moneyweb-radio/safm-market-update/brand-partnerships-where-lifestyle-luxury-and-sport-converge/",
+    "source": "Moneyweb",
+    "published": "2026-12-16T18:40:35+00:00",
+    "score": 3.629,
+    "hot": false,
+    "new": true
+   },
+   {
+    "title": "Identifying the value of brands",
+    "summary": "Khensani Nobanda, group CMO of Nedbank, shares her journey into marketing, passion for brand philosophy and competitive drive.",
+    "link": "https://www.moneyweb.co.za/moneyweb-radio/safm-market-update/identifying-the-value-of-brands/",
+    "source": "Moneyweb",
+    "published": "2026-12-16T18:30:36+00:00",
+    "score": 3.593,
+    "hot": false,
+    "new": true
+   },
+   {
+    "title": "FARE DEALS: From 7 colours to pudding — what SA’s Christmas feast will cost this year",
+    "summary": "While meat inflation has cooled this Christmas, higher egg, sugar and dairy prices have pushed up the cost of making Peppermint Crisp tart and Malva pudding. Here is how Shoprite, Checkers, Pick n Pay and Woolworths stack up on…",
+    "link": "https://www.dailymaverick.co.za/article/2026-12-16-from-7-colours-to-pudding-what-sas-christmas-feast-will-cost-this-year/",
+    "source": "Daily Maverick",
+    "published": "2026-12-16T20:52:34+00:00",
+    "score": 3.441,
     "hot": false,
     "new": true
    },
@@ -599,48 +627,18 @@
     "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
     "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
     "source": "News24 Business",
-    "published": "2026-12-16T17:03:50.310455+00:00",
+    "published": "2026-12-16T23:25:57.966942+00:00",
     "score": 3.3,
     "hot": false,
     "new": false
    },
    {
-    "title": "News24 | Araxi cuts dividend and jobs as bank clients eye payments shakeup",
-    "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
-    "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
-    "source": "News24 Business",
-    "published": "2026-12-16T17:03:50.310455+00:00",
-    "score": 2.2,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "News24 | Global chaos puts Glencore on track for one of its best years ever",
-    "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
-    "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
-    "source": "News24 Business",
-    "published": "2026-12-16T17:03:50.310455+00:00",
-    "score": 2.2,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "Muted market sentiment as G20 summit unfolds",
-    "summary": "Kea Nonyana of PrimeXBT unpacks the slowdown in markets, the performance of resources and financial stocks on the JSE, geopolitical tensions and steady Brent crude prices, as well as comments by Vladimir Putin at the G20 summit.…",
-    "link": "https://www.moneyweb.co.za/moneyweb-radio/safm-market-update/muted-market-sentiment-as-g20-summit-unfolds/",
-    "source": "Moneyweb",
-    "published": "2026-12-15T17:35:58+00:00",
-    "score": 1.811,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "RED MEAT MARKET: SA’s beef export ambitions hinge on closing biosecurity gap",
-    "summary": "Foot-and-mouth disease has sliced South Africa’s beef exports by roughly a quarter just as exporters pivot toward China and the Gulf. With state vaccine labs still sidelined, a R67-million grassroots drive is tagging and…",
-    "link": "https://www.dailymaverick.co.za/article/2026-12-15-sas-beef-export-ambitions-hinge-on-closing-biosecurity-gap/",
+    "title": "COLLECTION DRIVE: Joburg’s Eskom debt jumps from R5bn to R7.3bn as Mashaba scrambles to steady finances",
+    "summary": "After Joburg’s Eskom debt climbed past R7-billion, Mayor Herman Mashaba paid R1-billion and struck a deal with Minister Kgosientsho Ramokgopa to park the remaining R6-billion-plus arrears until end-January – while ramping up…",
+    "link": "https://www.dailymaverick.co.za/article/2026-12-16-joburgs-eskom-debt-jumps-from-r5bn-to-r73bn-as-mashaba-scrambles-to-steady-finances/",
     "source": "Daily Maverick",
-    "published": "2026-12-15T19:30:00+00:00",
-    "score": 1.406,
+    "published": "2026-12-16T14:58:31+00:00",
+    "score": 2.432,
     "hot": false,
     "new": false
    }
@@ -652,9 +650,9 @@
     "link": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-16T07:21:57+00:00",
-    "score": 7.461,
+    "score": 5.13,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "What is happening to UK prices?",
@@ -662,19 +660,19 @@
     "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-16T12:28:25+00:00",
-    "score": 7.328,
+    "score": 5.038,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "Pound sinks after inflation data casts doubt on extent of rate rises",
     "summary": "Figure of 3.6% for November comes ahead of Bank of England decision this week",
     "link": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1",
     "source": "Financial Times",
-    "published": "2026-12-16T16:19:10+00:00",
-    "score": 6.891,
+    "published": "2026-12-16T17:12:06+00:00",
+    "score": 4.991,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "Corporate America to boost prices sharply again in 2027",
@@ -682,9 +680,9 @@
     "link": "https://www.ft.com/content/7d6e8cc1-1af4-4a09-92fc-2bf763587b83?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-16T12:30:09+00:00",
-    "score": 6.423,
+    "score": 4.416,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
@@ -692,9 +690,9 @@
     "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-16T09:11:30+00:00",
-    "score": 6.042,
+    "score": 4.154,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "Travelodge criticised for ending bookings for rough sleepers",
@@ -702,9 +700,9 @@
     "link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-16T14:12:01+00:00",
-    "score": 3.042,
+    "score": 2.091,
     "hot": false,
-    "new": true
+    "new": false
    }
   ]
  },
@@ -723,9 +721,9 @@
  "writing": [],
  "highlights": [
   "Coal up 8.3%",
-  "Platinum down 3.3%",
-  "Gold down 2.5%",
-  "Palladium down 2.1%"
+  "Brent crude up 2.1%",
+  "Copper up 1.9%",
+  "EM stocks up 1.9%"
  ],
  "status": {
   "sarb": "ok",

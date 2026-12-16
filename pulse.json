@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T11:57:46+00:00",
+ "updated_at": "2026-12-16T05:53:19+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -105,10 +105,9 @@
     "key": "usdzar",
     "label": "USD/ZAR",
     "unit": "",
-    "value": 17.5803,
-    "change_pct": 0.72,
+    "value": 17.6645,
+    "change_pct": 0.28,
     "spark": [
-     16.9258,
      16.9621,
      16.9101,
      17.2698,
@@ -129,9 +128,10 @@
      17.3446,
      17.6436,
      17.4548,
-     17.5803
+     17.6152,
+     17.6645
     ],
-    "as_of": "2026-12-15T11:57:47+00:00",
+    "as_of": "2026-12-16T05:53:20+00:00",
     "source": "Yahoo Finance",
     "official": 17.5563
    },
@@ -139,10 +139,9 @@
     "key": "eurzar",
     "label": "EUR/ZAR",
     "unit": "",
-    "value": 18.8671,
-    "change_pct": 0.22,
+    "value": 18.9723,
+    "change_pct": 0.23,
     "spark": [
-     18.6485,
      18.6546,
      18.5814,
      18.9399,
@@ -163,9 +162,10 @@
      18.8942,
      18.9767,
      18.825,
-     18.8671
+     18.9295,
+     18.9723
     ],
-    "as_of": "2026-12-15T11:57:47+00:00",
+    "as_of": "2026-12-16T05:53:19+00:00",
     "source": "Yahoo Finance",
     "official": 18.8564
    },
@@ -173,10 +173,9 @@
     "key": "gbpzar",
     "label": "GBP/ZAR",
     "unit": "",
-    "value": 22.5382,
+    "value": 22.6313,
     "change_pct": -0.03,
     "spark": [
-     22.3671,
      22.3625,
      22.3342,
      22.7007,
@@ -197,9 +196,10 @@
      22.6395,
      22.7753,
      22.5456,
-     22.5382
+     22.6382,
+     22.6313
     ],
-    "as_of": "2026-12-15T11:57:47+00:00",
+    "as_of": "2026-12-16T05:53:19+00:00",
     "source": "Yahoo Finance",
     "official": 22.5493
    },
@@ -207,10 +207,9 @@
     "key": "cnyzar",
     "label": "CNY/ZAR",
     "unit": "",
-    "value": 2.625,
-    "change_pct": 0.44,
+    "value": 2.6327,
+    "change_pct": -0.21,
     "spark": [
-     2.5369,
      2.5448,
      2.5367,
      2.5889,
@@ -231,9 +230,10 @@
      2.5986,
      2.6418,
      2.6136,
-     2.625
+     2.6383,
+     2.6327
     ],
-    "as_of": "2026-12-15T11:57:43+00:00",
+    "as_of": "2026-12-16T05:51:45+00:00",
     "source": "Yahoo Finance"
    }
   ],
@@ -242,8 +242,8 @@
     "key": "gold",
     "label": "Gold",
     "unit": "$/oz",
-    "value": 3719.6,
-    "change_pct": 0.81,
+    "value": 3706.3,
+    "change_pct": -0.85,
     "spark": [
      3853.0,
      3864.2,
@@ -265,17 +265,18 @@
      3745.8,
      3743.7,
      3689.6,
-     3719.6
+     3738.1,
+     3706.3
     ],
-    "as_of": "2026-12-15T11:47:41+00:00",
+    "as_of": "2026-12-16T05:43:19+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "platinum",
     "label": "Platinum",
     "unit": "$/oz",
-    "value": 1286.7,
-    "change_pct": 1.74,
+    "value": 1284.6,
+    "change_pct": -1.61,
     "spark": [
      1448.0,
      1426.2,
@@ -297,17 +298,18 @@
      1303.2,
      1288.2,
      1264.7,
-     1286.7
+     1305.6,
+     1284.6
     ],
-    "as_of": "2026-12-15T11:47:12+00:00",
+    "as_of": "2026-12-16T05:42:34+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "palladium",
     "label": "Palladium",
     "unit": "$/oz",
-    "value": 891.5,
-    "change_pct": 2.44,
+    "value": 887.0,
+    "change_pct": 0.05,
     "spark": [
      971.8,
      974.6,
@@ -329,17 +331,18 @@
      900.7,
      898.8,
      870.3,
-     891.5
+     886.6,
+     887.0
     ],
-    "as_of": "2026-12-15T11:47:40+00:00",
+    "as_of": "2026-12-16T05:39:01+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "brent",
     "label": "Brent crude",
     "unit": "$/bbl",
-    "value": 82.56,
-    "change_pct": -2.62,
+    "value": 82.31,
+    "change_pct": -1.03,
     "spark": [
      92.44,
      93.14,
@@ -361,17 +364,18 @@
      90.18,
      84.77,
      84.78,
-     82.56
+     83.17,
+     82.31
     ],
-    "as_of": "2026-12-15T11:47:19+00:00",
+    "as_of": "2026-12-16T05:38:31+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "copper",
     "label": "Copper",
     "unit": "$/lb",
-    "value": 5.298,
-    "change_pct": 1.2,
+    "value": 5.344,
+    "change_pct": 1.92,
     "spark": [
      5.9975,
      5.976,
@@ -393,9 +397,10 @@
      5.475,
      5.389,
      5.235,
-     5.298
+     5.2435,
+     5.344
     ],
-    "as_of": "2026-12-15T11:47:29+00:00",
+    "as_of": "2026-12-16T05:43:08+00:00",
     "source": "Yahoo Finance"
    },
    {
@@ -414,8 +419,8 @@
     "key": "jse",
     "label": "JSE All Share",
     "unit": "",
-    "value": 107384.5,
-    "change_pct": -0.7,
+    "value": 107533.82,
+    "change_pct": -1.06,
     "spark": [
      111525.6,
      110616.4,
@@ -437,18 +442,17 @@
      111170.0,
      109491.2,
      108683.7,
-     108141.4,
-     107384.5
+     108141.4
     ],
-    "as_of": "2026-12-15T11:42:45+00:00",
+    "as_of": "2026-12-15T15:05:34+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "sp500",
     "label": "S&P 500",
     "unit": "",
-    "value": 6984.58,
-    "change_pct": -1.15,
+    "value": 6893.46,
+    "change_pct": -2.44,
     "spark": [
      7416.59,
      7340.53,
@@ -471,15 +475,15 @@
      7066.17,
      6984.58
     ],
-    "as_of": "2026-12-14T21:53:31+00:00",
+    "as_of": "2026-12-15T21:34:59+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "msciem",
     "label": "EM stocks",
     "unit": "",
-    "value": 56.46,
-    "change_pct": -1.47,
+    "value": 54.79,
+    "change_pct": -4.38,
     "spark": [
      58.89,
      58.27,
@@ -502,15 +506,15 @@
      57.3,
      56.46
     ],
-    "as_of": "2026-12-14T21:00:00+00:00",
+    "as_of": "2026-12-15T21:00:00+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "dxy",
     "label": "Dollar index",
     "unit": "",
-    "value": 106.043,
-    "change_pct": 0.12,
+    "value": 106.015,
+    "change_pct": 0.09,
     "spark": [
      103.55,
      103.49,
@@ -532,17 +536,17 @@
      105.67,
      105.51,
      105.92,
-     106.043
+     106.015
     ],
-    "as_of": "2026-12-15T11:47:46+00:00",
+    "as_of": "2026-12-16T05:43:18+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "ust10",
     "label": "US 10-yr",
     "unit": "%",
-    "value": 4.859,
-    "change_pct": -0.49,
+    "value": 4.839,
+    "change_pct": -0.41,
     "spark": [
      5.121,
      5.103,
@@ -563,9 +567,10 @@
      4.937,
      4.929,
      4.883,
-     4.859
+     4.859,
+     4.839
     ],
-    "as_of": "2026-12-14T19:59:52+00:00",
+    "as_of": "2026-12-15T19:59:54+00:00",
     "source": "Yahoo Finance"
    }
   ]
@@ -573,94 +578,114 @@
  "news": {
   "local": [
    {
-    "title": "Inflation hits 5.4%, but rate hike bets ease",
-    "summary": "Longer-term inflation expectations soften despite mounting near-term price pressures, with markets still anticipating a likely January rate hike.",
-    "link": "https://www.moneyweb.co.za/news/economy/traders-trim-south-africa-rate-hike-bets-on-mixed-inflation-data/",
+    "title": "Muted market sentiment as G20 summit unfolds",
+    "summary": "Kea Nonyana of PrimeXBT unpacks the slowdown in markets, the performance of resources and financial stocks on the JSE, geopolitical tensions and steady Brent crude prices, as well as comments by Vladimir Putin at the G20 summit.…",
+    "link": "https://www.moneyweb.co.za/moneyweb-radio/safm-market-update/muted-market-sentiment-as-g20-summit-unfolds/",
     "source": "Moneyweb",
-    "published": "2026-12-15T09:08:08+00:00",
-    "score": 7.113,
-    "hot": true,
-    "new": false
-   },
-   {
-    "title": "15 years of sewage spills expose failures in municipal accountability",
-    "summary": "Logistics reforms face the ultimate test in 2027. Fuel price relief may not translate into increased consumer spending. And South Africans pile on personal loans as household budgets remain under pressure.",
-    "link": "https://www.moneyweb.co.za/moneyweb-podcasts/moneyweb-midday/15-years-of-sewage-spills-expose-failures-in-municipal-accountability/",
-    "source": "Moneyweb",
-    "published": "2026-12-15T11:09:41+00:00",
-    "score": 6.868,
+    "published": "2026-12-15T17:35:58+00:00",
+    "score": 3.494,
     "hot": false,
-    "new": false
+    "new": true
    },
    {
-    "title": "Rand remains under pressure despite hopes that South African inflation has peaked",
-    "summary": "The rand remains vulnerable to US dollar strength despite expectations that South African inflation could have peaked.",
-    "link": "https://iol.co.za/business-report/economy/2026-12-15-rand-remains-under-pressure-despite-hopes-that-south-african-inflation-has-peaked/",
-    "source": "Business Report",
-    "published": "2026-12-15T11:09:56+00:00",
-    "score": 5.725,
+    "title": "News24 | Greylisting review: Treasury gives grim rating of SA crime fighters",
+    "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
+    "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
+    "source": "News24 Business",
+    "published": "2026-12-16T05:53:20.812277+00:00",
+    "score": 3.3,
     "hot": false,
-    "new": false
+    "new": true
    },
    {
-    "title": "China’s slowdown spreads across economy as factory output cools",
-    "summary": "Fixed-asset investment contracted 8.9% in the first 11 months of the year, while retail sales rose just 0.5%.",
-    "link": "https://www.moneyweb.co.za/news/international/chinas-slowdown-spreads-across-economy-as-factory-output-cools/",
-    "source": "Moneyweb",
-    "published": "2026-12-15T08:30:35+00:00",
-    "score": 3.918,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "India-US agree to trade deal, targeting $500 bln trade by 2030",
-    "summary": "India and the United States finalised an interim trade agreement on Monday, marking a reset in relations after months of tariff tensions and setting their sights on doubling annual bilateral trade to $500 billion by 2030.",
-    "link": "https://www.dailymaverick.co.za/article/2026-12-15-india-us-agree-to-trade-deal-targeting-500-bln-trade-by-2030/",
+    "title": "RED MEAT MARKET: SA’s beef export ambitions hinge on closing biosecurity gap",
+    "summary": "Foot-and-mouth disease has sliced South Africa’s beef exports by roughly a quarter just as exporters pivot toward China and the Gulf. With state vaccine labs still sidelined, a R67-million grassroots drive is tagging and…",
+    "link": "https://www.dailymaverick.co.za/article/2026-12-15-sas-beef-export-ambitions-hinge-on-closing-biosecurity-gap/",
     "source": "Daily Maverick",
-    "published": "2026-12-15T09:32:44+00:00",
-    "score": 3.47,
+    "published": "2026-12-15T19:30:00+00:00",
+    "score": 2.714,
     "hot": false,
-    "new": false
+    "new": true
    },
    {
-    "title": "Inflation climbs to 5.4% as transport prices rise by 15.6% in a year",
-    "summary": "Transport prices increased by an average of 15.6% over the past year and contributed 2.1 percentage points to the annual inflation rate.",
-    "link": "https://www.citizen.co.za/business/inflation-climbs-to-5-4-as-transport-prices-rise-by-15-6-in-a-year/",
-    "source": "The Citizen",
-    "published": "2026-12-15T09:24:18+00:00",
-    "score": 3.441,
+    "title": "News24 | Araxi cuts dividend and jobs as bank clients eye payments shakeup",
+    "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
+    "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
+    "source": "News24 Business",
+    "published": "2026-12-16T05:53:20.812277+00:00",
+    "score": 2.2,
     "hot": false,
-    "new": false
+    "new": true
+   },
+   {
+    "title": "News24 | Global chaos puts Glencore on track for one of its best years ever",
+    "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
+    "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
+    "source": "News24 Business",
+    "published": "2026-12-16T05:53:20.812277+00:00",
+    "score": 2.2,
+    "hot": false,
+    "new": true
+   },
+   {
+    "title": "SKY HIGH: The business of airport infrastructure — brands that keep you flying",
+    "summary": "There is a whole world behind the airport curtain – specifically, a world of rather valuable companies that keep profits up by keeping us in the air. Come fly with us, and explore the corporate empire that props up festive season…",
+    "link": "https://www.dailymaverick.co.za/article/2026-12-15-the-business-of-airport-infrastructure-brands-that-keep-you-flying/",
+    "source": "Daily Maverick",
+    "published": "2026-12-15T19:30:00+00:00",
+    "score": 2.171,
+    "hot": false,
+    "new": true
    }
   ],
   "international": [
+   {
+    "title": "EU and UK close to steel tariffs deal, says Brussels trade negotiator",
+    "summary": "Maroš Šefčovič indicates agreement needs to be found on reciprocal exports in ‘mutual adjustment’",
+    "link": "https://www.ft.com/content/eda016ec-f37c-49dc-9dff-201f8d81d844?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-16T05:00:15+00:00",
+    "score": 6.835,
+    "hot": false,
+    "new": true
+   },
+   {
+    "title": "Investors hunt for bonds poised to benefit from 2027 rate cuts",
+    "summary": "Australian and Norwegian bonds rally as traders look for economies under strain from this year’s rise in borrowing costs",
+    "link": "https://www.ft.com/content/0f3f155a-5055-476a-a3db-350149d33a6c?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-16T05:00:14+00:00",
+    "score": 5.696,
+    "hot": false,
+    "new": true
+   },
    {
     "title": "UK wage growth fails to keep up with inflation for the first time since 2023",
     "summary": "Labour market snapshot comes ahead of Bank of England interest rate decision this week",
     "link": "https://www.ft.com/content/ed44fc87-7f44-49fb-ae80-bea4d91fd530?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-15T10:10:46+00:00",
-    "score": 11.885,
-    "hot": true,
-    "new": false
-   },
-   {
-    "title": "Chinese borrowing costs sink to record lows as investors bet on deflation",
-    "summary": "Ten-year yields have hit 1.5% as China defies global bond sell-off",
-    "link": "https://www.ft.com/content/9ec23ddf-39b0-4ed0-ae4c-31348ee693df?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-15T05:00:17+00:00",
-    "score": 4.781,
+    "score": 4.141,
     "hot": false,
     "new": false
    },
    {
-    "title": "French business chief warns of worsening jobs market",
-    "summary": "Medef boss says rising unemployment could inject some ‘realism’ into 2027 presidential election campaign",
-    "link": "https://www.ft.com/content/ed92223d-10d4-49c2-b15c-81d942bbe8e9?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-15T05:00:09+00:00",
-    "score": 4.781,
+    "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+    "summary": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
+    "link": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-16T03:00:46+00:00",
+    "score": 3.04,
+    "hot": false,
+    "new": true
+   },
+   {
+    "title": "UK electric vehicle sales target to be cut by government",
+    "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
+    "link": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-15T13:31:51+00:00",
+    "score": 1.834,
     "hot": false,
     "new": false
    },
@@ -670,27 +695,7 @@
     "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-15T04:05:57+00:00",
-    "score": 4.533,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "UK electric vehicle sales target to be cut by government",
-    "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
-    "link": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "published": "2026-12-15T09:31:02+00:00",
-    "score": 4.157,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "Pay growth fails to outstrip price rises for first time in more than three years",
-    "summary": "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.",
-    "link": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "published": "2026-12-15T08:44:20+00:00",
-    "score": 3.971,
+    "score": 1.579,
     "hot": false,
     "new": false
    }
@@ -711,11 +716,9 @@
  "writing": [],
  "highlights": [
   "Coal up 8.3%",
-  "Brent crude down 2.6%",
-  "Palladium up 2.4%",
-  "Platinum up 1.7%",
-  "Breaking: Inflation hits 5.4%, but rate hike bets ease",
-  "Breaking: UK wage growth fails to keep up with inflation for the first time since 2023"
+  "EM stocks down 4.4%",
+  "S&P 500 down 2.4%",
+  "Copper up 1.9%"
  ],
  "status": {
   "sarb": "ok",

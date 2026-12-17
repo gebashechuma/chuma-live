@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T12:52:33+00:00",
+ "updated_at": "2026-12-17T18:21:44+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -105,8 +105,8 @@
     "key": "usdzar",
     "label": "USD/ZAR",
     "unit": "",
-    "value": 17.6899,
-    "change_pct": 0.37,
+    "value": 17.6927,
+    "change_pct": 0.39,
     "spark": [
      16.9101,
      17.2698,
@@ -129,9 +129,9 @@
      17.4548,
      17.6152,
      17.6245,
-     17.6899
+     17.6927
     ],
-    "as_of": "2026-12-17T12:52:33+00:00",
+    "as_of": "2026-12-17T18:21:44+00:00",
     "source": "Yahoo Finance",
     "official": 17.6844
    },
@@ -139,8 +139,8 @@
     "key": "eurzar",
     "label": "EUR/ZAR",
     "unit": "",
-    "value": 18.9449,
-    "change_pct": -0.05,
+    "value": 18.9542,
+    "change_pct": -0.0,
     "spark": [
      18.5814,
      18.9399,
@@ -163,9 +163,9 @@
      18.825,
      18.9295,
      18.9543,
-     18.9449
+     18.9542
     ],
-    "as_of": "2026-12-17T12:52:33+00:00",
+    "as_of": "2026-12-17T18:21:44+00:00",
     "source": "Yahoo Finance",
     "official": 18.9029
    },
@@ -173,8 +173,8 @@
     "key": "gbpzar",
     "label": "GBP/ZAR",
     "unit": "",
-    "value": 22.5679,
-    "change_pct": -0.24,
+    "value": 22.5963,
+    "change_pct": -0.11,
     "spark": [
      22.3342,
      22.7007,
@@ -197,9 +197,9 @@
      22.5456,
      22.6382,
      22.6218,
-     22.5679
+     22.5963
     ],
-    "as_of": "2026-12-17T12:52:33+00:00",
+    "as_of": "2026-12-17T18:21:44+00:00",
     "source": "Yahoo Finance",
     "official": 22.5777
    },
@@ -207,8 +207,8 @@
     "key": "cnyzar",
     "label": "CNY/ZAR",
     "unit": "",
-    "value": 2.634,
-    "change_pct": 0.15,
+    "value": 2.6369,
+    "change_pct": 0.26,
     "spark": [
      2.5367,
      2.5889,
@@ -231,9 +231,9 @@
      2.6136,
      2.6383,
      2.6301,
-     2.634
+     2.6369
     ],
-    "as_of": "2026-12-17T12:51:43+00:00",
+    "as_of": "2026-12-17T18:19:45+00:00",
     "source": "Yahoo Finance"
    }
   ],
@@ -242,8 +242,8 @@
     "key": "gold",
     "label": "Gold",
     "unit": "$/oz",
-    "value": 3700.8,
-    "change_pct": 1.7,
+    "value": 3733.5,
+    "change_pct": 2.6,
     "spark": [
      3864.2,
      3741.9,
@@ -266,17 +266,17 @@
      3689.6,
      3738.1,
      3638.8,
-     3700.8
+     3733.5
     ],
-    "as_of": "2026-12-17T12:42:28+00:00",
+    "as_of": "2026-12-17T18:11:42+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "platinum",
     "label": "Platinum",
     "unit": "$/oz",
-    "value": 1313.1,
-    "change_pct": 4.31,
+    "value": 1319.0,
+    "change_pct": 4.78,
     "spark": [
      1426.2,
      1360.1,
@@ -299,17 +299,17 @@
      1264.7,
      1305.6,
      1258.8,
-     1313.1
+     1319.0
     ],
-    "as_of": "2026-12-17T12:42:25+00:00",
+    "as_of": "2026-12-17T18:10:43+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "palladium",
     "label": "Palladium",
     "unit": "$/oz",
-    "value": 913.5,
-    "change_pct": 6.75,
+    "value": 924.0,
+    "change_pct": 7.98,
     "spark": [
      974.6,
      950.1,
@@ -332,17 +332,17 @@
      870.3,
      886.6,
      855.7,
-     913.5
+     924.0
     ],
-    "as_of": "2026-12-17T12:42:17+00:00",
+    "as_of": "2026-12-17T18:11:12+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "brent",
     "label": "Brent crude",
     "unit": "$/bbl",
-    "value": 86.57,
-    "change_pct": 0.45,
+    "value": 87.36,
+    "change_pct": 1.37,
     "spark": [
      93.14,
      91.95,
@@ -365,17 +365,17 @@
      84.78,
      83.17,
      86.18,
-     86.57
+     87.36
     ],
-    "as_of": "2026-12-17T12:42:17+00:00",
+    "as_of": "2026-12-17T18:11:22+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "copper",
     "label": "Copper",
     "unit": "$/lb",
-    "value": 5.459,
-    "change_pct": 4.54,
+    "value": 5.483,
+    "change_pct": 5.0,
     "spark": [
      5.976,
      5.66,
@@ -398,9 +398,9 @@
      5.235,
      5.244,
      5.222,
-     5.459
+     5.483
     ],
-    "as_of": "2026-12-17T12:42:21+00:00",
+    "as_of": "2026-12-17T18:11:08+00:00",
     "source": "Yahoo Finance"
    },
    {
@@ -419,8 +419,8 @@
     "key": "jse",
     "label": "JSE All Share",
     "unit": "",
-    "value": 107395.76,
-    "change_pct": -0.13,
+    "value": 107358.11,
+    "change_pct": -0.16,
     "spark": [
      110616.4,
      106571.7,
@@ -443,17 +443,17 @@
      108683.7,
      108141.4,
      107533.8,
-     107395.76
+     107358.11
     ],
-    "as_of": "2026-12-17T12:37:33+00:00",
+    "as_of": "2026-12-17T15:00:58+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "sp500",
     "label": "S&P 500",
     "unit": "",
-    "value": 6974.08,
-    "change_pct": 1.17,
+    "value": 7180.02,
+    "change_pct": 2.95,
     "spark": [
      7340.53,
      7323.63,
@@ -475,17 +475,18 @@
      7066.17,
      6984.58,
      6893.46,
-     6974.08
+     6974.08,
+     7180.02
     ],
-    "as_of": "2026-12-16T21:36:38+00:00",
+    "as_of": "2026-12-17T18:21:45+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "msciem",
     "label": "EM stocks",
     "unit": "",
-    "value": 55.85,
-    "change_pct": 1.93,
+    "value": 57.415,
+    "change_pct": 2.8,
     "spark": [
      58.27,
      57.88,
@@ -507,17 +508,18 @@
      57.3,
      56.46,
      54.79,
-     55.85
+     55.85,
+     57.415
     ],
-    "as_of": "2026-12-16T21:00:00+00:00",
+    "as_of": "2026-12-17T18:21:26+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "dxy",
     "label": "Dollar index",
     "unit": "",
-    "value": 106.268,
-    "change_pct": -0.33,
+    "value": 106.185,
+    "change_pct": -0.41,
     "spark": [
      103.49,
      103.86,
@@ -540,19 +542,18 @@
      105.92,
      105.72,
      106.62,
-     106.268
+     106.185
     ],
-    "as_of": "2026-12-17T12:42:32+00:00",
+    "as_of": "2026-12-17T18:11:43+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "ust10",
     "label": "US 10-yr",
     "unit": "%",
-    "value": 4.895,
-    "change_pct": 1.16,
+    "value": 4.979,
+    "change_pct": 1.72,
     "spark": [
-     5.121,
      5.103,
      5.066,
      5.052,
@@ -573,9 +574,10 @@
      4.883,
      4.859,
      4.839,
-     4.895
+     4.895,
+     4.979
     ],
-    "as_of": "2026-12-16T19:59:55+00:00",
+    "as_of": "2026-12-17T18:06:35+00:00",
     "source": "Yahoo Finance"
    }
   ]
@@ -588,7 +590,27 @@
     "link": "https://iol.co.za/business-report/economy/2026-12-17-sarb-research-links-rising-public-debt-to-weaker-private-investment/",
     "source": "Business Report",
     "published": "2026-12-17T08:58:51+00:00",
-    "score": 11.928,
+    "score": 8.638,
+    "hot": false,
+    "new": false
+   },
+   {
+    "title": "2026 market disruptions, investment insights, and festive consumer tips",
+    "summary": "Market movements with Acumen Media, passive income with Fiscal Private Client Services, rental property investments with PayProp, fraud prevention with Standard Bank, and e-hailing with Bro Cabs.",
+    "link": "https://www.moneyweb.co.za/moneyweb-radio/safm-market-update/2026-market-disruptions-investment-insights-and-festive-consumer-tips/",
+    "source": "Moneyweb",
+    "published": "2026-12-17T17:30:48+00:00",
+    "score": 6.849,
+    "hot": false,
+    "new": true
+   },
+   {
+    "title": "How to protect yourself against sophisticated scams",
+    "summary": "Thembelihle Mafuya, chief risk officer for personal and private banking at Standard Bank, shares advice on avoiding scams, protecting personal data and safeguarding finances this festive season.",
+    "link": "https://www.moneyweb.co.za/moneyweb-radio/safm-market-update/how-to-protect-yourself-against-sophisticated-scams/",
+    "source": "Moneyweb",
+    "published": "2026-12-17T17:40:34+00:00",
+    "score": 4.61,
     "hot": false,
     "new": true
    },
@@ -598,9 +620,9 @@
     "link": "https://www.moneyweb.co.za/moneyweb-podcasts/moneyweb-now/private-equity-exits-jse-liquidity-and-capital-allocation/",
     "source": "Moneyweb",
     "published": "2026-12-17T09:06:24+00:00",
-    "score": 5.768,
+    "score": 4.177,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "Eskom's Diesel Expenditure: Selective outrage, political grandstanding, and facts they are leaving out",
@@ -608,50 +630,50 @@
     "link": "https://iol.co.za/business-report/opinion/2026-12-17-eskoms-diesel-expenditure-selective-outrage-political-grandstanding-and-facts-they-are-leaving-out/",
     "source": "Business Report",
     "published": "2026-12-17T09:25:54+00:00",
-    "score": 5.716,
+    "score": 4.139,
     "hot": false,
-    "new": true
-   },
-   {
-    "title": "Barclays to buy Investec’s UK corporate broking business",
-    "summary": "The acquisition will expand Barclays’ UK equity research coverage to more than 300 stocks, while allowing Investec to focus on private M&A advisory, financing and banking.",
-    "link": "https://www.moneyweb.co.za/news/companies-and-deals/barclays-to-buy-investecs-uk-corporate-broking-business/",
-    "source": "Moneyweb",
-    "published": "2026-12-17T07:51:16+00:00",
-    "score": 3.572,
-    "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "News24 | Greylisting review: Treasury gives grim rating of SA crime fighters",
     "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
     "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
     "source": "News24 Business",
-    "published": "2026-12-17T12:52:34.606191+00:00",
+    "published": "2026-12-17T18:21:46.335055+00:00",
     "score": 3.3,
     "hot": false,
     "new": false
-   },
-   {
-    "title": "BUDGET GAP: NSFAS cannot fund every eligible student in 2027 as funding crisis deepens",
-    "summary": "NSFAS says its money will not stretch to every eligible student in 2027. The board calls the funding model “simply unsustainable” and warns that students who miss out may protest. Student organisation Saus says a protest will…",
-    "link": "https://www.dailymaverick.co.za/article/2026-12-17-nsfas-cannot-fund-every-eligible-student-in-2027-as-funding-crisis-deepens/",
-    "source": "Daily Maverick",
-    "published": "2026-12-17T13:02:23+00:00",
-    "score": 3.0,
-    "hot": false,
-    "new": true
    }
   ],
   "international": [
+   {
+    "title": "ECB raises interest rates a quarter point to 2.75%",
+    "summary": "Central bank revises up inflation forecasts despite sharp fall in energy prices",
+    "link": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-17T16:47:17+00:00",
+    "score": 10.938,
+    "hot": true,
+    "new": true
+   },
    {
     "title": "Bank of England holds rates steady at 4%",
     "summary": "Monetary Policy Committee votes five to four to keep borrowing costs unchanged following a recent drop in oil prices",
     "link": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
     "source": "Financial Times",
-    "published": "2026-12-17T12:40:36+00:00",
-    "score": 11.86,
+    "published": "2026-12-17T16:30:36+00:00",
+    "score": 10.761,
     "hot": true,
+    "new": false
+   },
+   {
+    "title": "Global inflation and interest rates tracker",
+    "summary": "Explore the latest data on consumer price inflation (CPI) and central bank policy rates across major economies",
+    "link": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-17T13:31:05+00:00",
+    "score": 9.927,
+    "hot": false,
     "new": true
    },
    {
@@ -659,48 +681,28 @@
     "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
     "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
-    "published": "2026-12-17T12:20:07+00:00",
-    "score": 6.974,
-    "hot": false,
-    "new": true
-   },
-   {
-    "title": "Interest rates held at 4% in knife-edge vote but February rise 'possible'",
-    "summary": "The decision to hold was against the expectations of most analysts, who had predicted a rate rise to try to curb rising prices.",
-    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "published": "2026-12-17T12:18:37+00:00",
-    "score": 4.643,
+    "published": "2026-12-17T13:43:08+00:00",
+    "score": 5.479,
     "hot": false,
     "new": false
    },
    {
-    "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-    "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-    "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+    "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+    "summary": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
+    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
-    "published": "2026-12-17T06:22:05+00:00",
-    "score": 4.092,
+    "published": "2026-12-17T15:34:08+00:00",
+    "score": 4.073,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
-    "title": "Chinese non-exceptionalism",
-    "summary": "Beijing’s turn from capitalism to statism has not brought greater economic benefits to China’s citizens, says Yasheng Huang",
-    "link": "https://www.ft.com/content/ee0138ed-5246-4cab-9e71-d727df3e227b?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-17T11:00:07+00:00",
-    "score": 3.224,
-    "hot": false,
-    "new": true
-   },
-   {
-    "title": "FirstFT: Trump vetoes bill to release more Epstein files",
-    "summary": "Also in today’s newsletter: China confirms trade truce and Burnham’s 10-year plan for Britain",
-    "link": "https://www.ft.com/content/a1fa2f3b-dd2b-4669-ba9f-aa8534237dc4?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-17T10:51:44+00:00",
-    "score": 3.198,
+    "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+    "summary": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
+    "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-17T16:30:26+00:00",
+    "score": 3.228,
     "hot": false,
     "new": true
    }
@@ -721,9 +723,10 @@
  "writing": [],
  "highlights": [
   "Coal up 8.3%",
-  "Palladium up 6.8%",
-  "Copper up 4.5%",
-  "Platinum up 4.3%",
+  "Palladium up 8.0%",
+  "Copper up 5.0%",
+  "Platinum up 4.8%",
+  "Breaking: ECB raises interest rates a quarter point to 2.75%",
   "Breaking: Bank of England holds rates steady at 4%"
  ],
  "status": {

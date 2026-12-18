@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T09:26:55+00:00",
+ "updated_at": "2026-12-18T16:11:58+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -105,8 +105,8 @@
     "key": "usdzar",
     "label": "USD/ZAR",
     "unit": "",
-    "value": 17.6985,
-    "change_pct": -0.04,
+    "value": 17.7824,
+    "change_pct": 0.43,
     "spark": [
      17.2698,
      17.4946,
@@ -129,9 +129,9 @@
      17.6152,
      17.6245,
      17.7055,
-     17.6985
+     17.7824
     ],
-    "as_of": "2026-12-18T09:26:55+00:00",
+    "as_of": "2026-12-18T16:11:59+00:00",
     "source": "Yahoo Finance",
     "official": 17.7141
    },
@@ -139,8 +139,8 @@
     "key": "eurzar",
     "label": "EUR/ZAR",
     "unit": "",
-    "value": 18.9719,
-    "change_pct": 0.45,
+    "value": 18.9895,
+    "change_pct": 0.54,
     "spark": [
      18.9399,
      19.186,
@@ -163,9 +163,9 @@
      18.9295,
      18.9543,
      18.8878,
-     18.9719
+     18.9895
     ],
-    "as_of": "2026-12-18T09:26:55+00:00",
+    "as_of": "2026-12-18T16:11:58+00:00",
     "source": "Yahoo Finance",
     "official": 18.9957
    },
@@ -173,8 +173,8 @@
     "key": "gbpzar",
     "label": "GBP/ZAR",
     "unit": "",
-    "value": 22.6288,
-    "change_pct": 0.19,
+    "value": 22.7102,
+    "change_pct": 0.55,
     "spark": [
      22.7007,
      22.8895,
@@ -197,9 +197,9 @@
      22.6382,
      22.6218,
      22.5855,
-     22.6288
+     22.7102
     ],
-    "as_of": "2026-12-18T09:26:55+00:00",
+    "as_of": "2026-12-18T16:11:58+00:00",
     "source": "Yahoo Finance",
     "official": 22.6608
    },
@@ -207,8 +207,8 @@
     "key": "cnyzar",
     "label": "CNY/ZAR",
     "unit": "",
-    "value": 2.6406,
-    "change_pct": 0.14,
+    "value": 2.6505,
+    "change_pct": 0.52,
     "spark": [
      2.5889,
      2.6242,
@@ -231,9 +231,9 @@
      2.6383,
      2.6301,
      2.6369,
-     2.6406
+     2.6505
     ],
-    "as_of": "2026-12-18T09:25:43+00:00",
+    "as_of": "2026-12-18T16:11:42+00:00",
     "source": "Yahoo Finance"
    }
   ],
@@ -242,8 +242,8 @@
     "key": "gold",
     "label": "Gold",
     "unit": "$/oz",
-    "value": 3670.8,
-    "change_pct": -1.71,
+    "value": 3656.8,
+    "change_pct": -2.08,
     "spark": [
      3741.9,
      3685.5,
@@ -266,17 +266,17 @@
      3738.1,
      3638.8,
      3734.6,
-     3670.8
+     3656.8
     ],
-    "as_of": "2026-12-18T09:16:51+00:00",
+    "as_of": "2026-12-18T16:01:50+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "platinum",
     "label": "Platinum",
     "unit": "$/oz",
-    "value": 1298.3,
-    "change_pct": -1.63,
+    "value": 1315.5,
+    "change_pct": -0.33,
     "spark": [
      1360.1,
      1347.6,
@@ -299,17 +299,17 @@
      1305.6,
      1258.8,
      1319.8,
-     1298.3
+     1315.5
     ],
-    "as_of": "2026-12-18T09:16:03+00:00",
+    "as_of": "2026-12-18T16:01:57+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "palladium",
     "label": "Palladium",
     "unit": "$/oz",
-    "value": 908.0,
-    "change_pct": -0.57,
+    "value": 914.5,
+    "change_pct": 0.14,
     "spark": [
      950.1,
      916.7,
@@ -332,17 +332,17 @@
      886.6,
      855.7,
      913.2,
-     908.0
+     914.5
     ],
-    "as_of": "2026-12-18T09:14:33+00:00",
+    "as_of": "2026-12-18T16:01:45+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "brent",
     "label": "Brent crude",
     "unit": "$/bbl",
-    "value": 86.75,
-    "change_pct": -3.25,
+    "value": 88.21,
+    "change_pct": -1.62,
     "spark": [
      91.95,
      91.98,
@@ -365,17 +365,17 @@
      83.17,
      86.18,
      89.66,
-     86.75
+     88.21
     ],
-    "as_of": "2026-12-18T09:16:29+00:00",
+    "as_of": "2026-12-18T16:01:53+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "copper",
     "label": "Copper",
     "unit": "$/lb",
-    "value": 5.448,
-    "change_pct": 0.68,
+    "value": 5.446,
+    "change_pct": 0.65,
     "spark": [
      5.66,
      5.625,
@@ -398,9 +398,9 @@
      5.244,
      5.222,
      5.411,
-     5.448
+     5.446
     ],
-    "as_of": "2026-12-18T09:16:50+00:00",
+    "as_of": "2026-12-18T16:01:11+00:00",
     "source": "Yahoo Finance"
    },
    {
@@ -419,8 +419,8 @@
     "key": "jse",
     "label": "JSE All Share",
     "unit": "",
-    "value": 107641.6,
-    "change_pct": 0.26,
+    "value": 107358.0,
+    "change_pct": -0.16,
     "spark": [
      106571.7,
      106216.5,
@@ -442,18 +442,17 @@
      108683.7,
      108141.4,
      107533.8,
-     107358.1,
-     107641.6
+     107358.1
     ],
-    "as_of": "2026-12-18T09:11:55+00:00",
+    "as_of": "2026-12-17T15:00:00+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "sp500",
     "label": "S&P 500",
     "unit": "",
-    "value": 7196.6,
-    "change_pct": 3.19,
+    "value": 7291.29,
+    "change_pct": 1.32,
     "spark": [
      7323.63,
      7175.83,
@@ -475,17 +474,18 @@
      6984.58,
      6893.46,
      6974.08,
-     7196.6
+     7196.6,
+     7291.29
     ],
-    "as_of": "2026-12-17T22:04:54+00:00",
+    "as_of": "2026-12-18T16:11:58+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "msciem",
     "label": "EM stocks",
     "unit": "",
-    "value": 57.53,
-    "change_pct": 3.01,
+    "value": 57.02,
+    "change_pct": -0.89,
     "spark": [
      57.88,
      56.75,
@@ -507,17 +507,18 @@
      56.46,
      54.79,
      55.85,
-     57.53
+     57.53,
+     57.02
     ],
-    "as_of": "2026-12-17T21:00:00+00:00",
+    "as_of": "2026-12-18T16:11:58+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "dxy",
     "label": "Dollar index",
     "unit": "",
-    "value": 106.101,
-    "change_pct": 0.05,
+    "value": 106.333,
+    "change_pct": 0.27,
     "spark": [
      103.86,
      103.9,
@@ -540,19 +541,18 @@
      105.72,
      106.62,
      106.05,
-     106.101
+     106.333
     ],
-    "as_of": "2026-12-18T09:16:54+00:00",
+    "as_of": "2026-12-18T16:01:57+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "ust10",
     "label": "US 10-yr",
     "unit": "%",
-    "value": 4.971,
-    "change_pct": 1.55,
+    "value": 4.985,
+    "change_pct": 0.28,
     "spark": [
-     5.103,
      5.066,
      5.052,
      4.912,
@@ -573,9 +573,10 @@
      4.859,
      4.839,
      4.895,
-     4.971
+     4.971,
+     4.985
     ],
-    "as_of": "2026-12-17T19:59:55+00:00",
+    "as_of": "2026-12-18T15:56:54+00:00",
     "source": "Yahoo Finance"
    }
   ]
@@ -583,12 +584,42 @@
  "news": {
   "local": [
    {
+    "title": "Mining investment slows despite a commodity price boom",
+    "summary": "AI’s uncomfortable truths. The hidden costs of higher education are putting degrees out of reach. And zero-alcohol driving laws mean little without enforcement.",
+    "link": "https://www.moneyweb.co.za/moneyweb-podcasts/moneyweb-midday/mining-investment-slows-despite-a-commodity-price-boom/",
+    "source": "Moneyweb",
+    "published": "2026-12-18T11:16:56+00:00",
+    "score": 4.493,
+    "hot": false,
+    "new": true
+   },
+   {
     "title": "Transnet lifts ‘force majeure’ at ports and opens up new opportunities for private sector",
     "summary": "The state-owned logistics operator says its container terminals are fully operational following a cyberattack earlier this month, while inviting private investment in 18 rail-linked properties and facilities.",
     "link": "https://www.citizen.co.za/business/transnet-lifts-force-majeure-at-ports-and-opens-up-new-opportunities-for-private-sector/",
     "source": "The Citizen",
     "published": "2026-12-18T09:23:02+00:00",
-    "score": 4.981,
+    "score": 3.348,
+    "hot": false,
+    "new": false
+   },
+   {
+    "title": "News24 | Greylisting review: Treasury gives grim rating of SA crime fighters",
+    "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
+    "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
+    "source": "News24 Business",
+    "published": "2026-12-18T16:11:59.580998+00:00",
+    "score": 3.3,
+    "hot": false,
+    "new": false
+   },
+   {
+    "title": "Implats takes full ownership of Zimbabwe’s Mimosa mine in $220m deal",
+    "summary": "Sibanye-Stillwater is selling its stake to free up capital for debt reduction, shareholder returns and growth opportunities elsewhere in its portfolio.",
+    "link": "https://www.moneyweb.co.za/news/companies-and-deals/implats-takes-full-ownership-of-zimbabwes-mimosa-mine-in-220m-deal/",
+    "source": "Moneyweb",
+    "published": "2026-12-18T12:40:28+00:00",
+    "score": 2.926,
     "hot": false,
     "new": true
    },
@@ -598,17 +629,7 @@
     "link": "https://iol.co.za/business-report/economy/2026-12-17-sarb-research-links-rising-public-debt-to-weaker-private-investment/",
     "source": "Business Report",
     "published": "2026-12-17T08:58:51+00:00",
-    "score": 3.556,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "News24 | Greylisting review: Treasury gives grim rating of SA crime fighters",
-    "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
-    "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
-    "source": "News24 Business",
-    "published": "2026-12-18T09:26:56.293140+00:00",
-    "score": 3.3,
+    "score": 2.391,
     "hot": false,
     "new": false
    },
@@ -617,42 +638,42 @@
     "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
     "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
     "source": "News24 Business",
-    "published": "2026-12-18T09:26:56.293140+00:00",
+    "published": "2026-12-18T16:11:59.580998+00:00",
     "score": 2.2,
     "hot": false,
-    "new": true
-   },
-   {
-    "title": "News24 | Global chaos puts Glencore on track for one of its best years ever",
-    "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
-    "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
-    "source": "News24 Business",
-    "published": "2026-12-18T09:26:56.293140+00:00",
-    "score": 2.2,
-    "hot": false,
-    "new": true
-   },
-   {
-    "title": "Bitcoin’s world of peril deepens as safe bonds offer nearly 5%",
-    "summary": "Investors can now earn substantial returns from Treasuries without taking on the volatility of Bitcoin, while a stronger dollar is adding pressure to the cryptocurrency.",
-    "link": "https://www.moneyweb.co.za/news-fast-news/bitcoins-world-of-peril-deepens-as-safe-bonds-offer-nearly-5/",
-    "source": "Moneyweb",
-    "published": "2026-12-18T07:48:17+00:00",
-    "score": 2.179,
-    "hot": false,
-    "new": true
+    "new": false
    }
   ],
   "international": [
+   {
+    "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+    "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+    "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-18T08:12:12+00:00",
+    "score": 4.498,
+    "hot": false,
+    "new": true
+   },
+   {
+    "title": "Bank of Japan raises rates amid inflation pressure and yen weakness",
+    "summary": "Policy rates at 1.5% mark a 31-year high following Friday’s move",
+    "link": "https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b",
+    "source": "Financial Times",
+    "published": "2026-12-18T09:38:35+00:00",
+    "score": 3.264,
+    "hot": false,
+    "new": true
+   },
    {
     "title": "Bank of Japan raises rates to 31-year high",
     "summary": "Quarter-point increase comes as Japanese inflation accelerates to its quickest pace in a year",
     "link": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-18T09:03:51+00:00",
-    "score": 4.693,
+    "score": 3.155,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "ECB raises interest rates a quarter point to 2.75%",
@@ -660,47 +681,27 @@
     "link": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-17T16:47:17+00:00",
-    "score": 4.503,
+    "score": 3.028,
     "hot": false,
     "new": false
    },
    {
-    "title": "Bank of England holds rates steady at 4%",
-    "summary": "Monetary Policy Committee votes five to four to keep borrowing costs unchanged following a recent drop in oil prices",
-    "link": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-17T16:30:36+00:00",
-    "score": 4.43,
+    "title": "We have never seen this many cyber-attacks. This is why they're happening",
+    "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+    "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-18T11:56:13+00:00",
+    "score": 2.802,
     "hot": false,
-    "new": false
+    "new": true
    },
    {
-    "title": "Grand Theft Auto VI release boosts UK retail sales",
+    "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
     "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
     "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
-    "published": "2026-12-18T08:45:54+00:00",
-    "score": 3.458,
-    "hot": false,
-    "new": true
-   },
-   {
-    "title": "Japan hikes interest rates to highest level since 1995",
-    "summary": "Bank of Japan lifts key rate to 1.5 percent amid AI boom and higher energy costs.",
-    "link": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-18T08:44:43+00:00",
-    "score": 3.454,
-    "hot": false,
-    "new": true
-   },
-   {
-    "title": "What's happening to UK interest rates and what does it mean for mortgages?",
-    "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
-    "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "published": "2026-12-17T13:43:08+00:00",
-    "score": 2.256,
+    "published": "2026-12-18T10:28:56+00:00",
+    "score": 2.572,
     "hot": false,
     "new": false
    }
@@ -713,6 +714,11 @@
    "published": "2026-12-15T10:00:00+00:00"
   },
   {
+   "title": "December 2026 – The 2026 medium-term budget policy statement",
+   "link": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/quarterly-bulletins/boxes/2026/box2-the-2026-medium-term-budget-policy-statement",
+   "published": "2026-12-15T10:00:00+00:00"
+  },
+  {
    "title": "Annual review of the Management of Gold and Foreign Exchange Reserves 2025/26",
    "link": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/Financial-Markets/Reviews/2026/gold-forex-review-25-26",
    "published": "2026-12-09T14:37:00+00:00"
@@ -721,9 +727,9 @@
  "writing": [],
  "highlights": [
   "Coal up 8.3%",
-  "Brent crude down 3.2%",
-  "S&P 500 up 3.2%",
-  "EM stocks up 3.0%"
+  "Gold down 2.1%",
+  "Brent crude down 1.6%",
+  "S&P 500 up 1.3%"
  ],
  "status": {
   "sarb": "ok",

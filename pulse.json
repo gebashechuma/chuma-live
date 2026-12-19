@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T16:11:58+00:00",
+ "updated_at": "2026-12-19T00:26:49+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -105,10 +105,9 @@
     "key": "usdzar",
     "label": "USD/ZAR",
     "unit": "",
-    "value": 17.7824,
-    "change_pct": 0.43,
+    "value": 17.7238,
+    "change_pct": 0.35,
     "spark": [
-     17.2698,
      17.4946,
      17.494,
      17.4044,
@@ -129,9 +128,10 @@
      17.6152,
      17.6245,
      17.7055,
-     17.7824
+     17.6622,
+     17.7238
     ],
-    "as_of": "2026-12-18T16:11:59+00:00",
+    "as_of": "2026-12-19T00:00:01+00:00",
     "source": "Yahoo Finance",
     "official": 17.7141
    },
@@ -139,8 +139,8 @@
     "key": "eurzar",
     "label": "EUR/ZAR",
     "unit": "",
-    "value": 18.9895,
-    "change_pct": 0.54,
+    "value": 18.9054,
+    "change_pct": 0.09,
     "spark": [
      18.9399,
      19.186,
@@ -163,9 +163,9 @@
      18.9295,
      18.9543,
      18.8878,
-     18.9895
+     18.9412
     ],
-    "as_of": "2026-12-18T16:11:58+00:00",
+    "as_of": "2026-12-18T22:29:45+00:00",
     "source": "Yahoo Finance",
     "official": 18.9957
    },
@@ -173,10 +173,9 @@
     "key": "gbpzar",
     "label": "GBP/ZAR",
     "unit": "",
-    "value": 22.7102,
-    "change_pct": 0.55,
+    "value": 22.6048,
+    "change_pct": 0.03,
     "spark": [
-     22.7007,
      22.8895,
      22.9082,
      22.6816,
@@ -197,9 +196,10 @@
      22.6382,
      22.6218,
      22.5855,
-     22.7102
+     22.5969,
+     22.6048
     ],
-    "as_of": "2026-12-18T16:11:58+00:00",
+    "as_of": "2026-12-19T00:25:42+00:00",
     "source": "Yahoo Finance",
     "official": 22.6608
    },
@@ -207,8 +207,8 @@
     "key": "cnyzar",
     "label": "CNY/ZAR",
     "unit": "",
-    "value": 2.6505,
-    "change_pct": 0.52,
+    "value": 2.642,
+    "change_pct": 0.19,
     "spark": [
      2.5889,
      2.6242,
@@ -231,9 +231,9 @@
      2.6383,
      2.6301,
      2.6369,
-     2.6505
+     2.6338
     ],
-    "as_of": "2026-12-18T16:11:42+00:00",
+    "as_of": "2026-12-18T22:29:45+00:00",
     "source": "Yahoo Finance"
    }
   ],
@@ -242,8 +242,8 @@
     "key": "gold",
     "label": "Gold",
     "unit": "$/oz",
-    "value": 3656.8,
-    "change_pct": -2.08,
+    "value": 3675.1,
+    "change_pct": -1.59,
     "spark": [
      3741.9,
      3685.5,
@@ -266,17 +266,17 @@
      3738.1,
      3638.8,
      3734.6,
-     3656.8
+     3675.1
     ],
-    "as_of": "2026-12-18T16:01:50+00:00",
+    "as_of": "2026-12-18T21:59:56+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "platinum",
     "label": "Platinum",
     "unit": "$/oz",
-    "value": 1315.5,
-    "change_pct": -0.33,
+    "value": 1321.1,
+    "change_pct": 0.1,
     "spark": [
      1360.1,
      1347.6,
@@ -299,17 +299,17 @@
      1305.6,
      1258.8,
      1319.8,
-     1315.5
+     1321.1
     ],
-    "as_of": "2026-12-18T16:01:57+00:00",
+    "as_of": "2026-12-18T21:59:35+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "palladium",
     "label": "Palladium",
     "unit": "$/oz",
-    "value": 914.5,
-    "change_pct": 0.14,
+    "value": 924.5,
+    "change_pct": 1.24,
     "spark": [
      950.1,
      916.7,
@@ -332,17 +332,17 @@
      886.6,
      855.7,
      913.2,
-     914.5
+     924.5
     ],
-    "as_of": "2026-12-18T16:01:45+00:00",
+    "as_of": "2026-12-18T21:57:20+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "brent",
     "label": "Brent crude",
     "unit": "$/bbl",
-    "value": 88.21,
-    "change_pct": -1.62,
+    "value": 88.23,
+    "change_pct": -1.59,
     "spark": [
      91.95,
      91.98,
@@ -365,17 +365,17 @@
      83.17,
      86.18,
      89.66,
-     88.21
+     88.23
     ],
-    "as_of": "2026-12-18T16:01:53+00:00",
+    "as_of": "2026-12-18T21:59:30+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "copper",
     "label": "Copper",
     "unit": "$/lb",
-    "value": 5.446,
-    "change_pct": 0.65,
+    "value": 5.466,
+    "change_pct": 1.02,
     "spark": [
      5.66,
      5.625,
@@ -398,9 +398,9 @@
      5.244,
      5.222,
      5.411,
-     5.446
+     5.466
     ],
-    "as_of": "2026-12-18T16:01:11+00:00",
+    "as_of": "2026-12-18T21:59:45+00:00",
     "source": "Yahoo Finance"
    },
    {
@@ -419,8 +419,8 @@
     "key": "jse",
     "label": "JSE All Share",
     "unit": "",
-    "value": 107358.0,
-    "change_pct": -0.16,
+    "value": 108239.9,
+    "change_pct": 0.66,
     "spark": [
      106571.7,
      106216.5,
@@ -444,17 +444,16 @@
      107533.8,
      107358.1
     ],
-    "as_of": "2026-12-17T15:00:00+00:00",
+    "as_of": "2026-12-18T15:06:04+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "sp500",
     "label": "S&P 500",
     "unit": "",
-    "value": 7291.29,
-    "change_pct": 1.32,
+    "value": 7301.33,
+    "change_pct": 1.46,
     "spark": [
-     7323.63,
      7175.83,
      6910.39,
      7237.17,
@@ -475,19 +474,18 @@
      6893.46,
      6974.08,
      7196.6,
-     7291.29
+     7301.33
     ],
-    "as_of": "2026-12-18T16:11:58+00:00",
+    "as_of": "2026-12-18T21:40:32+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "msciem",
     "label": "EM stocks",
     "unit": "",
-    "value": 57.02,
-    "change_pct": -0.89,
+    "value": 57.05,
+    "change_pct": -0.83,
     "spark": [
-     57.88,
      56.75,
      53.84,
      57.83,
@@ -508,17 +506,17 @@
      54.79,
      55.85,
      57.53,
-     57.02
+     57.05
     ],
-    "as_of": "2026-12-18T16:11:58+00:00",
+    "as_of": "2026-12-18T21:00:00+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "dxy",
     "label": "Dollar index",
     "unit": "",
-    "value": 106.333,
-    "change_pct": 0.27,
+    "value": 106.441,
+    "change_pct": 0.37,
     "spark": [
      103.86,
      103.9,
@@ -541,17 +539,17 @@
      105.72,
      106.62,
      106.05,
-     106.333
+     106.441
     ],
-    "as_of": "2026-12-18T16:01:57+00:00",
+    "as_of": "2026-12-18T21:59:58+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "ust10",
     "label": "US 10-yr",
     "unit": "%",
-    "value": 4.985,
-    "change_pct": 0.28,
+    "value": 4.979,
+    "change_pct": 0.16,
     "spark": [
      5.066,
      5.052,
@@ -574,9 +572,9 @@
      4.839,
      4.895,
      4.971,
-     4.985
+     4.979
     ],
-    "as_of": "2026-12-18T15:56:54+00:00",
+    "as_of": "2026-12-18T19:59:54+00:00",
     "source": "Yahoo Finance"
    }
   ]
@@ -584,12 +582,42 @@
  "news": {
   "local": [
    {
+    "title": "News24 | Greylisting review: Treasury gives grim rating of SA crime fighters",
+    "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
+    "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
+    "source": "News24 Business",
+    "published": "2026-12-19T00:26:51.117861+00:00",
+    "score": 3.3,
+    "hot": false,
+    "new": false
+   },
+   {
     "title": "Mining investment slows despite a commodity price boom",
     "summary": "AI’s uncomfortable truths. The hidden costs of higher education are putting degrees out of reach. And zero-alcohol driving laws mean little without enforcement.",
     "link": "https://www.moneyweb.co.za/moneyweb-podcasts/moneyweb-midday/mining-investment-slows-despite-a-commodity-price-boom/",
     "source": "Moneyweb",
     "published": "2026-12-18T11:16:56+00:00",
-    "score": 4.493,
+    "score": 2.766,
+    "hot": false,
+    "new": false
+   },
+   {
+    "title": "News24 | Araxi cuts dividend and jobs as bank clients eye payments shakeup",
+    "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
+    "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
+    "source": "News24 Business",
+    "published": "2026-12-19T00:26:51.117861+00:00",
+    "score": 2.2,
+    "hot": false,
+    "new": false
+   },
+   {
+    "title": "News24 | Global chaos puts Glencore on track for one of its best years ever",
+    "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
+    "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
+    "source": "News24 Business",
+    "published": "2026-12-19T00:26:51.117861+00:00",
+    "score": 2.2,
     "hot": false,
     "new": true
    },
@@ -599,17 +627,7 @@
     "link": "https://www.citizen.co.za/business/transnet-lifts-force-majeure-at-ports-and-opens-up-new-opportunities-for-private-sector/",
     "source": "The Citizen",
     "published": "2026-12-18T09:23:02+00:00",
-    "score": 3.348,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "News24 | Greylisting review: Treasury gives grim rating of SA crime fighters",
-    "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
-    "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
-    "source": "News24 Business",
-    "published": "2026-12-18T16:11:59.580998+00:00",
-    "score": 3.3,
+    "score": 2.061,
     "hot": false,
     "new": false
    },
@@ -619,91 +637,71 @@
     "link": "https://www.moneyweb.co.za/news/companies-and-deals/implats-takes-full-ownership-of-zimbabwes-mimosa-mine-in-220m-deal/",
     "source": "Moneyweb",
     "published": "2026-12-18T12:40:28+00:00",
-    "score": 2.926,
-    "hot": false,
-    "new": true
-   },
-   {
-    "title": "SARB research links rising public debt to weaker private investment",
-    "summary": "The South African Reserve Bank’s research examines how rising government debt and higher interest rates affect private sector investment in South Africa.",
-    "link": "https://iol.co.za/business-report/economy/2026-12-17-sarb-research-links-rising-public-debt-to-weaker-private-investment/",
-    "source": "Business Report",
-    "published": "2026-12-17T08:58:51+00:00",
-    "score": 2.391,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "News24 | Araxi cuts dividend and jobs as bank clients eye payments shakeup",
-    "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
-    "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
-    "source": "News24 Business",
-    "published": "2026-12-18T16:11:59.580998+00:00",
-    "score": 2.2,
+    "score": 1.801,
     "hot": false,
     "new": false
    }
   ],
   "international": [
    {
+    "title": "China launches new remote sensing satellite",
+    "summary": "China launched a new remote sensing satellite which will be used primarily for land surveying and crop yield estimation.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-18T22:02:14+00:00",
+    "score": 3.124,
+    "hot": false,
+    "new": true
+   },
+   {
+    "title": "Gas bills to rise by £237 a year from January",
+    "summary": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
+    "link": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-18T21:26:25+00:00",
+    "score": 3.016,
+    "hot": false,
+    "new": true
+   },
+   {
+    "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
+    "summary": "Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump",
+    "link": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-18T20:44:52+00:00",
+    "score": 2.896,
+    "hot": false,
+    "new": true
+   },
+   {
     "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
     "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
     "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-18T08:12:12+00:00",
-    "score": 4.498,
-    "hot": false,
-    "new": true
-   },
-   {
-    "title": "Bank of Japan raises rates amid inflation pressure and yen weakness",
-    "summary": "Policy rates at 1.5% mark a 31-year high following Friday’s move",
-    "link": "https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b",
-    "source": "Financial Times",
-    "published": "2026-12-18T09:38:35+00:00",
-    "score": 3.264,
-    "hot": false,
-    "new": true
-   },
-   {
-    "title": "Bank of Japan raises rates to 31-year high",
-    "summary": "Quarter-point increase comes as Japanese inflation accelerates to its quickest pace in a year",
-    "link": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-18T09:03:51+00:00",
-    "score": 3.155,
+    "score": 2.769,
     "hot": false,
     "new": false
    },
    {
-    "title": "ECB raises interest rates a quarter point to 2.75%",
-    "summary": "Central bank revises up inflation forecasts despite sharp fall in energy prices",
-    "link": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-17T16:47:17+00:00",
-    "score": 3.028,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "We have never seen this many cyber-attacks. This is why they're happening",
-    "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-    "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "published": "2026-12-18T11:56:13+00:00",
-    "score": 2.802,
+    "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+    "summary": "The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-18T22:43:57+00:00",
+    "score": 2.441,
     "hot": false,
     "new": true
    },
    {
-    "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
-    "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
-    "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "published": "2026-12-18T10:28:56+00:00",
-    "score": 2.572,
+    "title": "US government to extend Trump tariff refunds to small importers",
+    "summary": "Small importers previously excluded from the government's electronic tariff refund system will now be given access.",
+    "link": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-18T22:14:40+00:00",
+    "score": 2.372,
     "hot": false,
-    "new": false
+    "new": true
    }
   ]
  },
@@ -724,12 +722,27 @@
    "published": "2026-12-09T14:37:00+00:00"
   }
  ],
- "writing": [],
+ "writing": [
+  {
+   "title": "We Are Not Angry Enough, And That Is The Real Crisis",
+   "subtitle": "Bellow The Headlines",
+   "link": "https://chumagebashe.substack.com/p/we-are-not-angry-enough-and-that",
+   "published": "2026-05-16T03:04:45+00:00",
+   "image": "https://substackcdn.com/image/fetch/$s_!4GvV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F028d63b1-b3ce-467d-a616-7e2e96c3f795_638x784.jpeg"
+  },
+  {
+   "title": "We Were Given Freedom. Did Anyone Tell Us What To Do With It?",
+   "subtitle": "We Were Given Freedom.",
+   "link": "https://chumagebashe.substack.com/p/we-were-given-freedom-did-anyone",
+   "published": "2026-05-05T21:19:15+00:00",
+   "image": "https://substackcdn.com/image/fetch/$s_!LdZl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa4d3e484-f527-4ea8-a86c-da0e5026a12f_1145x1600.jpeg"
+  }
+ ],
  "highlights": [
   "Coal up 8.3%",
-  "Gold down 2.1%",
+  "Gold down 1.6%",
   "Brent crude down 1.6%",
-  "S&P 500 up 1.3%"
+  "S&P 500 up 1.5%"
  ],
  "status": {
   "sarb": "ok",
@@ -758,6 +771,6 @@
   "news:Al Jazeera": "ok",
   "news:Financial Times": "ok",
   "sarb_news": "ok",
-  "substack": "error: 403 Client Error: Forbidden for url: https://chumagebashe.substack.com/feed"
+  "substack": "ok"
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T20:13:26+00:00",
+ "updated_at": "2026-12-19T23:50:35+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -131,7 +131,7 @@
      17.6622,
      17.7238
     ],
-    "as_of": "2026-12-19T14:03:58+00:00",
+    "as_of": "2026-12-19T22:00:41+00:00",
     "source": "Yahoo Finance",
     "official": 17.7141
    },
@@ -139,8 +139,8 @@
     "key": "eurzar",
     "label": "EUR/ZAR",
     "unit": "",
-    "value": 18.9054,
-    "change_pct": -0.19,
+    "value": 18.9024,
+    "change_pct": -0.2,
     "spark": [
      19.186,
      19.1919,
@@ -163,9 +163,9 @@
      18.9543,
      18.8878,
      18.9412,
-     18.9054
+     18.9024
     ],
-    "as_of": "2026-12-19T14:32:12+00:00",
+    "as_of": "2026-12-19T22:00:11+00:00",
     "source": "Yahoo Finance",
     "official": 18.9957
    },
@@ -199,7 +199,7 @@
      22.5969,
      22.6048
     ],
-    "as_of": "2026-12-19T14:33:12+00:00",
+    "as_of": "2026-12-19T22:30:09+00:00",
     "source": "Yahoo Finance",
     "official": 22.6608
    },
@@ -207,8 +207,8 @@
     "key": "cnyzar",
     "label": "CNY/ZAR",
     "unit": "",
-    "value": 2.649,
-    "change_pct": 0.58,
+    "value": 2.642,
+    "change_pct": 0.31,
     "spark": [
      2.6242,
      2.6195,
@@ -231,9 +231,9 @@
      2.6301,
      2.6369,
      2.6338,
-     2.649
+     2.642
     ],
-    "as_of": "2026-12-19T01:42:10+00:00",
+    "as_of": "2026-12-19T22:02:09+00:00",
     "source": "Yahoo Finance"
    }
   ],
@@ -581,18 +581,8 @@
     "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
     "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
     "source": "News24 Business",
-    "published": "2026-12-19T20:13:28.546871+00:00",
+    "published": "2026-12-19T23:50:36.461901+00:00",
     "score": 3.3,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "Bond managers move to shield their books from record El Niño",
-    "summary": "Bond investors are reassessing credit risks as the weather phenomenon threatens food prices, corporate margins and monetary policy in vulnerable economies.",
-    "link": "https://www.moneyweb.co.za/news/international/bond-managers-move-to-shield-their-books-from-record-el-nino/",
-    "source": "Moneyweb",
-    "published": "2026-12-19T02:00:47+00:00",
-    "score": 2.467,
     "hot": false,
     "new": false
    },
@@ -601,7 +591,7 @@
     "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
     "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
     "source": "News24 Business",
-    "published": "2026-12-19T20:13:28.546871+00:00",
+    "published": "2026-12-19T23:50:36.461901+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -611,8 +601,18 @@
     "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
     "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
     "source": "News24 Business",
-    "published": "2026-12-19T20:13:28.546871+00:00",
+    "published": "2026-12-19T23:50:36.461901+00:00",
     "score": 2.2,
+    "hot": false,
+    "new": false
+   },
+   {
+    "title": "Bond managers move to shield their books from record El Niño",
+    "summary": "Bond investors are reassessing credit risks as the weather phenomenon threatens food prices, corporate margins and monetary policy in vulnerable economies.",
+    "link": "https://www.moneyweb.co.za/news/international/bond-managers-move-to-shield-their-books-from-record-el-nino/",
+    "source": "Moneyweb",
+    "published": "2026-12-19T02:00:47+00:00",
+    "score": 1.994,
     "hot": false,
     "new": false
    },
@@ -622,7 +622,7 @@
     "link": "https://www.moneyweb.co.za/moneyweb-opinion/soapbox/why-investors-must-think-beyond-traditional-markets-lessons-from-2026/",
     "source": "Moneyweb",
     "published": "2026-12-19T02:00:51+00:00",
-    "score": 1.233,
+    "score": 0.997,
     "hot": false,
     "new": false
    },
@@ -632,7 +632,7 @@
     "link": "https://www.moneyweb.co.za/moneyweb-podcasts/moneyweb-midday/mining-investment-slows-despite-a-commodity-price-boom/",
     "source": "Moneyweb",
     "published": "2026-12-18T11:16:56+00:00",
-    "score": 0.864,
+    "score": 0.698,
     "hot": false,
     "new": false
    }
@@ -644,7 +644,7 @@
     "link": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-18T23:46:30+00:00",
-    "score": 1.081,
+    "score": 0.874,
     "hot": false,
     "new": false
    },
@@ -654,7 +654,7 @@
     "link": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-18T20:44:52+00:00",
-    "score": 0.905,
+    "score": 0.731,
     "hot": false,
     "new": false
    },
@@ -664,7 +664,7 @@
     "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-18T08:12:12+00:00",
-    "score": 0.865,
+    "score": 0.699,
     "hot": false,
     "new": false
    },
@@ -674,7 +674,7 @@
     "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-18T16:25:48+00:00",
-    "score": 0.702,
+    "score": 0.567,
     "hot": false,
     "new": false
    },
@@ -684,7 +684,7 @@
     "link": "https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b",
     "source": "Financial Times",
     "published": "2026-12-18T09:38:35+00:00",
-    "score": 0.628,
+    "score": 0.507,
     "hot": false,
     "new": false
    },
@@ -694,7 +694,7 @@
     "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-18T10:28:56+00:00",
-    "score": 0.495,
+    "score": 0.4,
     "hot": false,
     "new": false
    }

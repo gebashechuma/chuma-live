@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T00:26:49+00:00",
+ "updated_at": "2026-12-19T06:06:51+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -131,7 +131,7 @@
      17.6622,
      17.7238
     ],
-    "as_of": "2026-12-19T00:00:01+00:00",
+    "as_of": "2026-12-19T05:20:18+00:00",
     "source": "Yahoo Finance",
     "official": 17.7141
    },
@@ -140,9 +140,8 @@
     "label": "EUR/ZAR",
     "unit": "",
     "value": 18.9054,
-    "change_pct": 0.09,
+    "change_pct": -0.19,
     "spark": [
-     18.9399,
      19.186,
      19.1919,
      18.9769,
@@ -163,9 +162,10 @@
      18.9295,
      18.9543,
      18.8878,
-     18.9412
+     18.9412,
+     18.9054
     ],
-    "as_of": "2026-12-18T22:29:45+00:00",
+    "as_of": "2026-12-19T05:49:43+00:00",
     "source": "Yahoo Finance",
     "official": 18.9957
    },
@@ -199,7 +199,7 @@
      22.5969,
      22.6048
     ],
-    "as_of": "2026-12-19T00:25:42+00:00",
+    "as_of": "2026-12-19T05:49:43+00:00",
     "source": "Yahoo Finance",
     "official": 22.6608
    },
@@ -207,10 +207,9 @@
     "key": "cnyzar",
     "label": "CNY/ZAR",
     "unit": "",
-    "value": 2.642,
-    "change_pct": 0.19,
+    "value": 2.649,
+    "change_pct": 0.58,
     "spark": [
-     2.5889,
      2.6242,
      2.6195,
      2.6114,
@@ -231,9 +230,10 @@
      2.6383,
      2.6301,
      2.6369,
-     2.6338
+     2.6338,
+     2.649
     ],
-    "as_of": "2026-12-18T22:29:45+00:00",
+    "as_of": "2026-12-19T01:43:43+00:00",
     "source": "Yahoo Finance"
    }
   ],
@@ -242,10 +242,9 @@
     "key": "gold",
     "label": "Gold",
     "unit": "$/oz",
-    "value": 3675.1,
-    "change_pct": -1.59,
+    "value": 3677.9,
+    "change_pct": -1.52,
     "spark": [
-     3741.9,
      3685.5,
      3515.4,
      3651.4,
@@ -266,7 +265,7 @@
      3738.1,
      3638.8,
      3734.6,
-     3675.1
+     3677.9
     ],
     "as_of": "2026-12-18T21:59:56+00:00",
     "source": "Yahoo Finance"
@@ -275,10 +274,9 @@
     "key": "platinum",
     "label": "Platinum",
     "unit": "$/oz",
-    "value": 1321.1,
-    "change_pct": 0.1,
+    "value": 1320.6,
+    "change_pct": 0.06,
     "spark": [
-     1360.1,
      1347.6,
      1289.4,
      1323.2,
@@ -308,10 +306,9 @@
     "key": "palladium",
     "label": "Palladium",
     "unit": "$/oz",
-    "value": 924.5,
-    "change_pct": 1.24,
+    "value": 918.3,
+    "change_pct": 0.56,
     "spark": [
-     950.1,
      916.7,
      891.7,
      895.2,
@@ -332,7 +329,7 @@
      886.6,
      855.7,
      913.2,
-     924.5
+     908.1
     ],
     "as_of": "2026-12-18T21:57:20+00:00",
     "source": "Yahoo Finance"
@@ -341,10 +338,9 @@
     "key": "brent",
     "label": "Brent crude",
     "unit": "$/bbl",
-    "value": 88.23,
-    "change_pct": -1.59,
+    "value": 87.8,
+    "change_pct": -2.07,
     "spark": [
-     91.95,
      91.98,
      92.57,
      89.37,
@@ -365,7 +361,7 @@
      83.17,
      86.18,
      89.66,
-     88.23
+     90.02
     ],
     "as_of": "2026-12-18T21:59:30+00:00",
     "source": "Yahoo Finance"
@@ -374,10 +370,9 @@
     "key": "copper",
     "label": "Copper",
     "unit": "$/lb",
-    "value": 5.466,
-    "change_pct": 1.02,
+    "value": 5.45,
+    "change_pct": 0.72,
     "spark": [
-     5.66,
      5.625,
      5.477,
      5.627,
@@ -398,7 +393,7 @@
      5.244,
      5.222,
      5.411,
-     5.466
+     5.383
     ],
     "as_of": "2026-12-18T21:59:45+00:00",
     "source": "Yahoo Finance"
@@ -420,7 +415,7 @@
     "label": "JSE All Share",
     "unit": "",
     "value": 108239.9,
-    "change_pct": 0.66,
+    "change_pct": 0.82,
     "spark": [
      106571.7,
      106216.5,
@@ -442,7 +437,8 @@
      108683.7,
      108141.4,
      107533.8,
-     107358.1
+     107358.1,
+     108239.9
     ],
     "as_of": "2026-12-18T15:06:04+00:00",
     "source": "Yahoo Finance"
@@ -518,7 +514,6 @@
     "value": 106.441,
     "change_pct": 0.37,
     "spark": [
-     103.86,
      103.9,
      103.81,
      104.32,
@@ -539,7 +534,7 @@
      105.72,
      106.62,
      106.05,
-     106.441
+     106.29
     ],
     "as_of": "2026-12-18T21:59:58+00:00",
     "source": "Yahoo Finance"
@@ -582,31 +577,41 @@
  "news": {
   "local": [
    {
+    "title": "Bond managers move to shield their books from record El Niño",
+    "summary": "Bond investors are reassessing credit risks as the weather phenomenon threatens food prices, corporate margins and monetary policy in vulnerable economies.",
+    "link": "https://www.moneyweb.co.za/news/international/bond-managers-move-to-shield-their-books-from-record-el-nino/",
+    "source": "Moneyweb",
+    "published": "2026-12-19T02:00:47+00:00",
+    "score": 5.657,
+    "hot": false,
+    "new": true
+   },
+   {
     "title": "News24 | Greylisting review: Treasury gives grim rating of SA crime fighters",
     "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
     "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
     "source": "News24 Business",
-    "published": "2026-12-19T00:26:51.117861+00:00",
+    "published": "2026-12-19T06:06:52.796107+00:00",
     "score": 3.3,
     "hot": false,
     "new": false
    },
    {
-    "title": "Mining investment slows despite a commodity price boom",
-    "summary": "AI’s uncomfortable truths. The hidden costs of higher education are putting degrees out of reach. And zero-alcohol driving laws mean little without enforcement.",
-    "link": "https://www.moneyweb.co.za/moneyweb-podcasts/moneyweb-midday/mining-investment-slows-despite-a-commodity-price-boom/",
+    "title": "Why investors must think beyond traditional markets – lessons from 2026",
+    "summary": "Private markets gain ground as traditional diversification falters.",
+    "link": "https://www.moneyweb.co.za/moneyweb-opinion/soapbox/why-investors-must-think-beyond-traditional-markets-lessons-from-2026/",
     "source": "Moneyweb",
-    "published": "2026-12-18T11:16:56+00:00",
-    "score": 2.766,
+    "published": "2026-12-19T02:00:51+00:00",
+    "score": 2.828,
     "hot": false,
-    "new": false
+    "new": true
    },
    {
     "title": "News24 | Araxi cuts dividend and jobs as bank clients eye payments shakeup",
     "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
     "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
     "source": "News24 Business",
-    "published": "2026-12-19T00:26:51.117861+00:00",
+    "published": "2026-12-19T06:06:52.796107+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -616,42 +621,52 @@
     "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
     "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
     "source": "News24 Business",
-    "published": "2026-12-19T00:26:51.117861+00:00",
+    "published": "2026-12-19T06:06:52.796107+00:00",
     "score": 2.2,
-    "hot": false,
-    "new": true
-   },
-   {
-    "title": "Transnet lifts ‘force majeure’ at ports and opens up new opportunities for private sector",
-    "summary": "The state-owned logistics operator says its container terminals are fully operational following a cyberattack earlier this month, while inviting private investment in 18 rail-linked properties and facilities.",
-    "link": "https://www.citizen.co.za/business/transnet-lifts-force-majeure-at-ports-and-opens-up-new-opportunities-for-private-sector/",
-    "source": "The Citizen",
-    "published": "2026-12-18T09:23:02+00:00",
-    "score": 2.061,
     "hot": false,
     "new": false
    },
    {
-    "title": "Implats takes full ownership of Zimbabwe’s Mimosa mine in $220m deal",
-    "summary": "Sibanye-Stillwater is selling its stake to free up capital for debt reduction, shareholder returns and growth opportunities elsewhere in its portfolio.",
-    "link": "https://www.moneyweb.co.za/news/companies-and-deals/implats-takes-full-ownership-of-zimbabwes-mimosa-mine-in-220m-deal/",
+    "title": "Mining investment slows despite a commodity price boom",
+    "summary": "AI’s uncomfortable truths. The hidden costs of higher education are putting degrees out of reach. And zero-alcohol driving laws mean little without enforcement.",
+    "link": "https://www.moneyweb.co.za/moneyweb-podcasts/moneyweb-midday/mining-investment-slows-despite-a-commodity-price-boom/",
     "source": "Moneyweb",
-    "published": "2026-12-18T12:40:28+00:00",
-    "score": 1.801,
+    "published": "2026-12-18T11:16:56+00:00",
+    "score": 1.982,
     "hot": false,
     "new": false
    }
   ],
   "international": [
    {
+    "title": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
+    "summary": "As wartime prices rise and the economy severely contracts, women are increasingly burdened.",
+    "link": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-19T05:22:54+00:00",
+    "score": 2.586,
+    "hot": false,
+    "new": true
+   },
+   {
+    "title": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
+    "summary": "Tensions between the commerce and Treasury secretaries have spilled into the open over the Nvidia scandal",
+    "link": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-18T23:46:30+00:00",
+    "score": 2.479,
+    "hot": false,
+    "new": true
+   },
+   {
     "title": "China launches new remote sensing satellite",
     "summary": "China launched a new remote sensing satellite which will be used primarily for land surveying and crop yield estimation.",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
     "source": "Al Jazeera",
     "published": "2026-12-18T22:02:14+00:00",
-    "score": 3.124,
+    "score": 2.238,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "Gas bills to rise by £237 a year from January",
@@ -659,9 +674,9 @@
     "link": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-18T21:26:25+00:00",
-    "score": 3.016,
+    "score": 2.161,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
@@ -669,9 +684,9 @@
     "link": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-18T20:44:52+00:00",
-    "score": 2.896,
+    "score": 2.075,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
@@ -679,29 +694,9 @@
     "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-18T08:12:12+00:00",
-    "score": 2.769,
+    "score": 1.984,
     "hot": false,
     "new": false
-   },
-   {
-    "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
-    "summary": "The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.",
-    "link": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-18T22:43:57+00:00",
-    "score": 2.441,
-    "hot": false,
-    "new": true
-   },
-   {
-    "title": "US government to extend Trump tariff refunds to small importers",
-    "summary": "Small importers previously excluded from the government's electronic tariff refund system will now be given access.",
-    "link": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-18T22:14:40+00:00",
-    "score": 2.372,
-    "hot": false,
-    "new": true
    }
   ]
  },
@@ -740,8 +735,8 @@
  ],
  "highlights": [
   "Coal up 8.3%",
-  "Gold down 1.6%",
-  "Brent crude down 1.6%",
+  "Brent crude down 2.1%",
+  "Gold down 1.5%",
   "S&P 500 up 1.5%"
  ],
  "status": {
@@ -771,6 +766,6 @@
   "news:Al Jazeera": "ok",
   "news:Financial Times": "ok",
   "sarb_news": "ok",
-  "substack": "ok"
+  "substack": "error: 403 Client Error: Forbidden for url: https://chumagebashe.substack.com/feed"
  }
 }

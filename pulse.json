@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T19:59:19+00:00",
+ "updated_at": "2026-12-20T23:26:28+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -105,8 +105,8 @@
     "key": "usdzar",
     "label": "USD/ZAR",
     "unit": "",
-    "value": 17.7236,
-    "change_pct": 0.35,
+    "value": 17.8011,
+    "change_pct": 0.79,
     "spark": [
      17.4946,
      17.494,
@@ -129,9 +129,9 @@
      17.6245,
      17.7055,
      17.6622,
-     17.7236
+     17.8011
     ],
-    "as_of": "2026-12-20T18:00:01+00:00",
+    "as_of": "2026-12-20T23:26:22+00:00",
     "source": "Yahoo Finance",
     "official": 17.7141
    },
@@ -139,8 +139,8 @@
     "key": "eurzar",
     "label": "EUR/ZAR",
     "unit": "",
-    "value": 18.9024,
-    "change_pct": -0.2,
+    "value": 18.9864,
+    "change_pct": 0.24,
     "spark": [
      19.186,
      19.1919,
@@ -163,9 +163,9 @@
      18.9543,
      18.8878,
      18.9412,
-     18.9024
+     18.9864
     ],
-    "as_of": "2026-12-20T18:00:01+00:00",
+    "as_of": "2026-12-20T23:26:21+00:00",
     "source": "Yahoo Finance",
     "official": 18.9957
    },
@@ -173,8 +173,8 @@
     "key": "gbpzar",
     "label": "GBP/ZAR",
     "unit": "",
-    "value": 22.6048,
-    "change_pct": 0.03,
+    "value": 22.7063,
+    "change_pct": 0.48,
     "spark": [
      22.8895,
      22.9082,
@@ -197,9 +197,9 @@
      22.6218,
      22.5855,
      22.5969,
-     22.6048
+     22.7063
     ],
-    "as_of": "2026-12-20T11:54:07+00:00",
+    "as_of": "2026-12-20T23:26:28+00:00",
     "source": "Yahoo Finance",
     "official": 22.6608
    },
@@ -207,8 +207,8 @@
     "key": "cnyzar",
     "label": "CNY/ZAR",
     "unit": "",
-    "value": 2.649,
-    "change_pct": 0.58,
+    "value": 2.642,
+    "change_pct": 0.31,
     "spark": [
      2.6242,
      2.6195,
@@ -231,9 +231,9 @@
      2.6301,
      2.6369,
      2.6338,
-     2.649
+     2.642
     ],
-    "as_of": "2026-12-20T16:50:07+00:00",
+    "as_of": "2026-12-20T22:02:08+00:00",
     "source": "Yahoo Finance"
    }
   ],
@@ -242,8 +242,8 @@
     "key": "gold",
     "label": "Gold",
     "unit": "$/oz",
-    "value": 3677.9,
-    "change_pct": -1.52,
+    "value": 3686.5,
+    "change_pct": 0.23,
     "spark": [
      3515.4,
      3651.4,
@@ -264,17 +264,18 @@
      3738.1,
      3638.8,
      3734.6,
-     3677.9
+     3677.9,
+     3686.5
     ],
-    "as_of": "2026-12-18T21:59:56+00:00",
+    "as_of": "2026-12-20T23:16:25+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "platinum",
     "label": "Platinum",
     "unit": "$/oz",
-    "value": 1320.6,
-    "change_pct": 0.06,
+    "value": 1331.2,
+    "change_pct": 0.76,
     "spark": [
      1289.4,
      1323.2,
@@ -295,17 +296,18 @@
      1305.6,
      1258.8,
      1319.8,
-     1320.6
+     1321.1,
+     1331.2
     ],
-    "as_of": "2026-12-18T21:59:35+00:00",
+    "as_of": "2026-12-20T23:16:06+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "palladium",
     "label": "Palladium",
     "unit": "$/oz",
-    "value": 918.3,
-    "change_pct": 0.56,
+    "value": 938.5,
+    "change_pct": 3.35,
     "spark": [
      891.7,
      895.2,
@@ -326,17 +328,18 @@
      886.6,
      855.7,
      913.2,
-     918.3
+     908.1,
+     938.5
     ],
-    "as_of": "2026-12-18T21:57:20+00:00",
+    "as_of": "2026-12-20T23:16:01+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "brent",
     "label": "Brent crude",
     "unit": "$/bbl",
-    "value": 87.8,
-    "change_pct": -2.07,
+    "value": 88.1,
+    "change_pct": -2.13,
     "spark": [
      92.57,
      89.37,
@@ -357,17 +360,18 @@
      83.17,
      86.18,
      89.66,
-     87.8
+     90.02,
+     88.1
     ],
-    "as_of": "2026-12-18T21:59:30+00:00",
+    "as_of": "2026-12-20T23:15:13+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "copper",
     "label": "Copper",
     "unit": "$/lb",
-    "value": 5.45,
-    "change_pct": 0.72,
+    "value": 5.484,
+    "change_pct": 1.88,
     "spark": [
      5.477,
      5.627,
@@ -388,9 +392,10 @@
      5.244,
      5.222,
      5.411,
-     5.45
+     5.383,
+     5.484
     ],
-    "as_of": "2026-12-18T21:59:45+00:00",
+    "as_of": "2026-12-20T23:16:20+00:00",
     "source": "Yahoo Finance"
    },
    {
@@ -506,8 +511,8 @@
     "key": "dxy",
     "label": "Dollar index",
     "unit": "",
-    "value": 106.441,
-    "change_pct": 0.37,
+    "value": 106.394,
+    "change_pct": 0.1,
     "spark": [
      103.81,
      104.32,
@@ -528,9 +533,10 @@
      105.72,
      106.62,
      106.05,
-     106.29
+     106.29,
+     106.394
     ],
-    "as_of": "2026-12-18T21:59:58+00:00",
+    "as_of": "2026-12-20T23:16:28+00:00",
     "source": "Yahoo Finance"
    },
    {
@@ -575,7 +581,7 @@
     "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
     "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
     "source": "News24 Business",
-    "published": "2026-12-20T19:59:20.958713+00:00",
+    "published": "2026-12-20T23:26:30.051882+00:00",
     "score": 3.3,
     "hot": false,
     "new": false
@@ -586,9 +592,9 @@
     "link": "https://www.dailymaverick.co.za/article/2026-12-20-pampered-lottery-staff-score-massages-smoothies-and-r1800-t-shirts/",
     "source": "Daily Maverick",
     "published": "2026-12-20T20:03:12+00:00",
-    "score": 3.0,
+    "score": 2.458,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "ROVING REPORTERS: Carbon done the hard way — how grasslands and soil can finance African conservation",
@@ -596,16 +602,16 @@
     "link": "https://www.dailymaverick.co.za/article/2026-12-20-carbon-done-the-hard-way-how-grasslands-and-soil-can-finance-african-conservation/",
     "source": "Daily Maverick",
     "published": "2026-12-20T18:40:53+00:00",
-    "score": 2.778,
+    "score": 2.267,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "News24 | Araxi cuts dividend and jobs as bank clients eye payments shakeup",
     "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
     "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
     "source": "News24 Business",
-    "published": "2026-12-20T19:59:20.958713+00:00",
+    "published": "2026-12-20T23:26:30.051882+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -615,7 +621,7 @@
     "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
     "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
     "source": "News24 Business",
-    "published": "2026-12-20T19:59:20.958713+00:00",
+    "published": "2026-12-20T23:26:30.051882+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -626,7 +632,7 @@
     "link": "https://www.moneyweb.co.za/news/international/bond-managers-move-to-shield-their-books-from-record-el-nino/",
     "source": "Moneyweb",
     "published": "2026-12-19T02:00:47+00:00",
-    "score": 0.61,
+    "score": 0.497,
     "hot": false,
     "new": false
    }
@@ -638,7 +644,17 @@
     "link": "https://www.ft.com/content/a70180e3-e18c-4dba-b4a0-9d59f017a382?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-20T18:15:01+00:00",
-    "score": 4.333,
+    "score": 3.537,
+    "hot": false,
+    "new": false
+   },
+   {
+    "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+    "summary": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.",
+    "link": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-20T20:01:23+00:00",
+    "score": 2.208,
     "hot": false,
     "new": true
    },
@@ -648,7 +664,7 @@
     "link": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-18T23:46:30+00:00",
-    "score": 0.267,
+    "score": 0.218,
     "hot": false,
     "new": false
    },
@@ -658,7 +674,7 @@
     "link": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-18T20:44:52+00:00",
-    "score": 0.224,
+    "score": 0.182,
     "hot": false,
     "new": false
    },
@@ -668,7 +684,7 @@
     "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-18T08:12:12+00:00",
-    "score": 0.214,
+    "score": 0.175,
     "hot": false,
     "new": false
    },
@@ -678,17 +694,7 @@
     "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-18T16:25:48+00:00",
-    "score": 0.173,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
-    "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
-    "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "published": "2026-12-18T10:28:56+00:00",
-    "score": 0.122,
+    "score": 0.142,
     "hot": false,
     "new": false
    }
@@ -729,9 +735,9 @@
  ],
  "highlights": [
   "Coal up 8.3%",
+  "Palladium up 3.4%",
   "Brent crude down 2.1%",
-  "Gold down 1.5%",
-  "S&P 500 up 1.5%"
+  "Copper up 1.9%"
  ],
  "status": {
   "sarb": "ok",

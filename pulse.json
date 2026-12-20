@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T23:50:35+00:00",
+ "updated_at": "2026-12-20T04:49:17+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -581,7 +581,7 @@
     "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
     "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
     "source": "News24 Business",
-    "published": "2026-12-19T23:50:36.461901+00:00",
+    "published": "2026-12-20T04:49:18.253790+00:00",
     "score": 3.3,
     "hot": false,
     "new": false
@@ -591,7 +591,7 @@
     "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
     "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
     "source": "News24 Business",
-    "published": "2026-12-19T23:50:36.461901+00:00",
+    "published": "2026-12-20T04:49:18.253790+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -601,7 +601,7 @@
     "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
     "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
     "source": "News24 Business",
-    "published": "2026-12-19T23:50:36.461901+00:00",
+    "published": "2026-12-20T04:49:18.253790+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -612,7 +612,7 @@
     "link": "https://www.moneyweb.co.za/news/international/bond-managers-move-to-shield-their-books-from-record-el-nino/",
     "source": "Moneyweb",
     "published": "2026-12-19T02:00:47+00:00",
-    "score": 1.994,
+    "score": 1.488,
     "hot": false,
     "new": false
    },
@@ -622,19 +622,19 @@
     "link": "https://www.moneyweb.co.za/moneyweb-opinion/soapbox/why-investors-must-think-beyond-traditional-markets-lessons-from-2026/",
     "source": "Moneyweb",
     "published": "2026-12-19T02:00:51+00:00",
-    "score": 0.997,
+    "score": 0.744,
     "hot": false,
     "new": false
    },
    {
-    "title": "Mining investment slows despite a commodity price boom",
-    "summary": "AI’s uncomfortable truths. The hidden costs of higher education are putting degrees out of reach. And zero-alcohol driving laws mean little without enforcement.",
-    "link": "https://www.moneyweb.co.za/moneyweb-podcasts/moneyweb-midday/mining-investment-slows-despite-a-commodity-price-boom/",
-    "source": "Moneyweb",
-    "published": "2026-12-18T11:16:56+00:00",
-    "score": 0.698,
+    "title": "Transnet lifts ‘force majeure’ at ports and opens up new opportunities for private sector",
+    "summary": "The state-owned logistics operator says its container terminals are fully operational following a cyberattack earlier this month, while inviting private investment in 18 rail-linked properties and facilities.",
+    "link": "https://www.citizen.co.za/business/transnet-lifts-force-majeure-at-ports-and-opens-up-new-opportunities-for-private-sector/",
+    "source": "The Citizen",
+    "published": "2026-12-18T09:23:02+00:00",
+    "score": 0.388,
     "hot": false,
-    "new": false
+    "new": true
    }
   ],
   "international": [
@@ -644,7 +644,7 @@
     "link": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-18T23:46:30+00:00",
-    "score": 0.874,
+    "score": 0.652,
     "hot": false,
     "new": false
    },
@@ -654,7 +654,7 @@
     "link": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-18T20:44:52+00:00",
-    "score": 0.731,
+    "score": 0.546,
     "hot": false,
     "new": false
    },
@@ -664,7 +664,7 @@
     "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-18T08:12:12+00:00",
-    "score": 0.699,
+    "score": 0.522,
     "hot": false,
     "new": false
    },
@@ -674,7 +674,7 @@
     "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-18T16:25:48+00:00",
-    "score": 0.567,
+    "score": 0.423,
     "hot": false,
     "new": false
    },
@@ -684,7 +684,7 @@
     "link": "https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b",
     "source": "Financial Times",
     "published": "2026-12-18T09:38:35+00:00",
-    "score": 0.507,
+    "score": 0.379,
     "hot": false,
     "new": false
    },
@@ -694,7 +694,7 @@
     "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-18T10:28:56+00:00",
-    "score": 0.4,
+    "score": 0.298,
     "hot": false,
     "new": false
    }

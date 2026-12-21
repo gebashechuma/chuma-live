@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T14:57:57+00:00",
+ "updated_at": "2026-12-21T22:32:55+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -105,8 +105,8 @@
     "key": "usdzar",
     "label": "USD/ZAR",
     "unit": "",
-    "value": 17.7236,
-    "change_pct": 0.35,
+    "value": 17.7116,
+    "change_pct": 0.28,
     "spark": [
      17.494,
      17.4044,
@@ -128,9 +128,9 @@
      17.6245,
      17.7055,
      17.6622,
-     17.7236
+     17.7116
     ],
-    "as_of": "2026-12-21T14:57:58+00:00",
+    "as_of": "2026-12-21T22:07:53+00:00",
     "source": "Yahoo Finance",
     "official": 17.7491
    },
@@ -138,8 +138,8 @@
     "key": "eurzar",
     "label": "EUR/ZAR",
     "unit": "",
-    "value": 18.9921,
-    "change_pct": 0.27,
+    "value": 18.9598,
+    "change_pct": 0.1,
     "spark": [
      19.1919,
      18.9769,
@@ -161,9 +161,9 @@
      18.9543,
      18.8878,
      18.9412,
-     18.9921
+     18.9598
     ],
-    "as_of": "2026-12-21T14:57:58+00:00",
+    "as_of": "2026-12-21T22:32:08+00:00",
     "source": "Yahoo Finance",
     "official": 18.9507
    },
@@ -171,8 +171,8 @@
     "key": "gbpzar",
     "label": "GBP/ZAR",
     "unit": "",
-    "value": 22.689,
-    "change_pct": 0.41,
+    "value": 22.6099,
+    "change_pct": 0.06,
     "spark": [
      22.9082,
      22.6816,
@@ -194,9 +194,9 @@
      22.6218,
      22.5855,
      22.5969,
-     22.689
+     22.6099
     ],
-    "as_of": "2026-12-21T14:57:58+00:00",
+    "as_of": "2026-12-21T22:32:56+00:00",
     "source": "Yahoo Finance",
     "official": 22.6576
    },
@@ -204,8 +204,8 @@
     "key": "cnyzar",
     "label": "CNY/ZAR",
     "unit": "",
-    "value": 2.6438,
-    "change_pct": 0.38,
+    "value": 2.6414,
+    "change_pct": 0.29,
     "spark": [
      2.6195,
      2.6114,
@@ -227,9 +227,9 @@
      2.6301,
      2.6369,
      2.6338,
-     2.6438
+     2.6414
     ],
-    "as_of": "2026-12-21T14:56:08+00:00",
+    "as_of": "2026-12-21T22:32:08+00:00",
     "source": "Yahoo Finance"
    }
   ],
@@ -238,8 +238,8 @@
     "key": "gold",
     "label": "Gold",
     "unit": "$/oz",
-    "value": 3646.4,
-    "change_pct": -0.86,
+    "value": 3634.6,
+    "change_pct": -1.18,
     "spark": [
      3651.4,
      3561.9,
@@ -260,17 +260,17 @@
      3638.8,
      3734.6,
      3677.9,
-     3646.4
+     3634.6
     ],
-    "as_of": "2026-12-21T14:47:55+00:00",
+    "as_of": "2026-12-21T21:59:56+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "platinum",
     "label": "Platinum",
     "unit": "$/oz",
-    "value": 1316.6,
-    "change_pct": -0.34,
+    "value": 1316.7,
+    "change_pct": -0.33,
     "spark": [
      1323.2,
      1258.7,
@@ -291,17 +291,17 @@
      1258.8,
      1319.8,
      1321.1,
-     1316.6
+     1316.7
     ],
-    "as_of": "2026-12-21T14:47:55+00:00",
+    "as_of": "2026-12-21T21:59:56+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "palladium",
     "label": "Palladium",
     "unit": "$/oz",
-    "value": 916.0,
-    "change_pct": 0.87,
+    "value": 915.0,
+    "change_pct": 0.76,
     "spark": [
      895.2,
      858.0,
@@ -322,17 +322,17 @@
      855.7,
      913.2,
      908.1,
-     916.0
+     915.0
     ],
-    "as_of": "2026-12-21T14:47:30+00:00",
+    "as_of": "2026-12-21T21:59:56+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "brent",
     "label": "Brent crude",
     "unit": "$/bbl",
-    "value": 88.58,
-    "change_pct": -1.6,
+    "value": 88.73,
+    "change_pct": -1.43,
     "spark": [
      89.37,
      91.4,
@@ -353,17 +353,17 @@
      86.18,
      89.66,
      90.02,
-     88.58
+     88.73
     ],
-    "as_of": "2026-12-21T14:47:48+00:00",
+    "as_of": "2026-12-21T21:59:22+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "copper",
     "label": "Copper",
     "unit": "$/lb",
-    "value": 5.487,
-    "change_pct": 1.93,
+    "value": 5.498,
+    "change_pct": 2.14,
     "spark": [
      5.627,
      5.363,
@@ -384,9 +384,9 @@
      5.222,
      5.411,
      5.383,
-     5.487
+     5.498
     ],
-    "as_of": "2026-12-21T14:47:55+00:00",
+    "as_of": "2026-12-21T21:59:58+00:00",
     "source": "Yahoo Finance"
    },
    {
@@ -405,8 +405,8 @@
     "key": "jse",
     "label": "JSE All Share",
     "unit": "",
-    "value": 109361.69,
-    "change_pct": 1.04,
+    "value": 109436.22,
+    "change_pct": 1.94,
     "spark": [
      106428.3,
      106216.6,
@@ -426,18 +426,17 @@
      108141.4,
      107533.8,
      107358.1,
-     108239.9,
-     109361.69
+     108239.9
     ],
-    "as_of": "2026-12-21T14:42:58+00:00",
+    "as_of": "2026-12-21T15:06:17+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "sp500",
     "label": "S&P 500",
     "unit": "",
-    "value": 7327.45,
-    "change_pct": 0.36,
+    "value": 7349.16,
+    "change_pct": 0.66,
     "spark": [
      7237.17,
      7201.09,
@@ -458,17 +457,17 @@
      6974.08,
      7196.6,
      7301.33,
-     7327.45
+     7349.16
     ],
-    "as_of": "2026-12-21T14:57:57+00:00",
+    "as_of": "2026-12-21T21:43:54+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "msciem",
     "label": "EM stocks",
     "unit": "",
-    "value": 57.265,
-    "change_pct": 0.38,
+    "value": 57.54,
+    "change_pct": 0.86,
     "spark": [
      57.83,
      56.69,
@@ -489,17 +488,17 @@
      55.85,
      57.53,
      57.05,
-     57.265
+     57.54
     ],
-    "as_of": "2026-12-21T14:57:54+00:00",
+    "as_of": "2026-12-21T21:00:00+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "dxy",
     "label": "Dollar index",
     "unit": "",
-    "value": 106.112,
-    "change_pct": -0.17,
+    "value": 106.144,
+    "change_pct": -0.14,
     "spark": [
      104.32,
      103.81,
@@ -520,17 +519,17 @@
      106.62,
      106.05,
      106.29,
-     106.112
+     106.144
     ],
-    "as_of": "2026-12-21T14:47:57+00:00",
+    "as_of": "2026-12-21T22:22:55+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "ust10",
     "label": "US 10-yr",
     "unit": "%",
-    "value": 5.02,
-    "change_pct": 0.82,
+    "value": 5.01,
+    "change_pct": 0.62,
     "spark": [
      4.918,
      4.904,
@@ -551,9 +550,9 @@
      4.895,
      4.971,
      4.979,
-     5.02
+     5.01
     ],
-    "as_of": "2026-12-21T14:42:52+00:00",
+    "as_of": "2026-12-21T19:59:52+00:00",
     "source": "Yahoo Finance"
    }
   ]
@@ -561,22 +560,22 @@
  "news": {
   "local": [
    {
+    "title": "News24 | Greylisting review: Treasury gives grim rating of SA crime fighters",
+    "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
+    "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
+    "source": "News24 Business",
+    "published": "2026-12-21T22:32:57.053809+00:00",
+    "score": 3.3,
+    "hot": false,
+    "new": false
+   },
+   {
     "title": "SA business confidence recovers on tourism arrivals",
     "summary": "And higher volumes of merchandise exports, though real economic activity remains suppressed.",
     "link": "https://www.moneyweb.co.za/news/south-africa/sa-business-confidence-recovers-on-tourism-arrivals/",
     "source": "Moneyweb",
     "published": "2026-12-21T10:11:27+00:00",
-    "score": 3.624,
-    "hot": false,
-    "new": true
-   },
-   {
-    "title": "News24 | Greylisting review: Treasury gives grim rating of SA crime fighters",
-    "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
-    "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
-    "source": "News24 Business",
-    "published": "2026-12-21T14:57:59.232340+00:00",
-    "score": 3.3,
+    "score": 2.32,
     "hot": false,
     "new": false
    },
@@ -585,7 +584,7 @@
     "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
     "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
     "source": "News24 Business",
-    "published": "2026-12-21T14:57:59.232340+00:00",
+    "published": "2026-12-21T22:32:57.053809+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -595,7 +594,7 @@
     "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
     "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
     "source": "News24 Business",
-    "published": "2026-12-21T14:57:59.232340+00:00",
+    "published": "2026-12-21T22:32:57.053809+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -606,9 +605,9 @@
     "link": "https://www.citizen.co.za/business/higher-earners-shoulder-ever-growing-share-of-sa-tax-burden/",
     "source": "The Citizen",
     "published": "2026-12-21T08:04:40+00:00",
-    "score": 2.0,
+    "score": 1.281,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "Anglo slumps after Chile copper mine ordered to shut over spill",
@@ -616,61 +615,71 @@
     "link": "https://www.moneyweb.co.za/mineweb/anglo-slumps-after-chile-copper-mine-ordered-to-shut-over-spill/",
     "source": "Moneyweb",
     "published": "2026-12-21T10:46:09+00:00",
-    "score": 1.875,
+    "score": 1.2,
     "hot": false,
-    "new": true
+    "new": false
    }
   ],
   "international": [
+   {
+    "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
+    "summary": "Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal",
+    "link": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-21T22:02:24+00:00",
+    "score": 4.658,
+    "hot": false,
+    "new": true
+   },
+   {
+    "title": "EU and UK approve plan to delay EV tariffs",
+    "summary": "Pair opened loopholes in post-Brexit trade deal to avoid 10% levies on cars moving between the two markets",
+    "link": "https://www.ft.com/content/3c932902-fe96-4f42-ae8c-053b21b58246?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-21T15:29:39+00:00",
+    "score": 3.962,
+    "hot": false,
+    "new": true
+   },
+   {
+    "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+    "summary": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
+    "link": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-21T21:55:59+00:00",
+    "score": 3.472,
+    "hot": false,
+    "new": true
+   },
    {
     "title": "How did my 2026 predictions do?",
     "summary": "Trump’s stalled tariff campaign, China’s lasting export dependence and the elusive middle-power alliance",
     "link": "https://www.ft.com/content/53d07ab0-2b4d-4483-b56d-ac6951073aad?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-21T12:31:02+00:00",
-    "score": 5.195,
-    "hot": false,
-    "new": true
-   },
-   {
-    "title": "China threatens measures against US laws to restrict AI chip exports",
-    "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-    "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "published": "2026-12-21T14:30:59+00:00",
-    "score": 4.675,
-    "hot": false,
-    "new": true
-   },
-   {
-    "title": "Has Australia’s economic luck finally run out?",
-    "summary": "Inflation, rising interest rates, plunging house prices and low productivity paint a grim picture for 2027",
-    "link": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-21T00:40:10+00:00",
-    "score": 4.14,
+    "score": 3.326,
     "hot": false,
     "new": false
    },
    {
-    "title": "How should Democrats re-engage with the world?",
-    "summary": "The future isn’t just for the US or China to shape — the ‘middle powers’ will have a say too",
-    "link": "https://www.ft.com/content/6178c2c0-653e-4dc0-a6fb-823d6d183b8b?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-21T14:00:02+00:00",
-    "score": 2.267,
+    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-21T22:31:20+00:00",
+    "score": 2.396,
     "hot": false,
     "new": true
    },
    {
-    "title": "We have never seen this many cyber-attacks. This is why they're happening",
-    "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-    "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "published": "2026-12-18T16:25:48+00:00",
-    "score": 0.057,
+    "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+    "summary": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
+    "link": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-21T18:26:21+00:00",
+    "score": 2.12,
     "hot": false,
-    "new": false
+    "new": true
    }
   ]
  },
@@ -709,9 +718,9 @@
  ],
  "highlights": [
   "Coal up 8.3%",
-  "Copper up 1.9%",
-  "Brent crude down 1.6%",
-  "JSE All Share up 1.0%"
+  "Copper up 2.1%",
+  "JSE All Share up 1.9%",
+  "Brent crude down 1.4%"
  ],
  "status": {
   "sarb": "ok",

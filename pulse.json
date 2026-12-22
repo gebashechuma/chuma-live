@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T22:32:55+00:00",
+ "updated_at": "2026-12-22T03:51:49+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -105,8 +105,8 @@
     "key": "usdzar",
     "label": "USD/ZAR",
     "unit": "",
-    "value": 17.7116,
-    "change_pct": 0.28,
+    "value": 17.725,
+    "change_pct": -0.19,
     "spark": [
      17.494,
      17.4044,
@@ -128,9 +128,10 @@
      17.6245,
      17.7055,
      17.6622,
-     17.7116
+     17.7595,
+     17.725
     ],
-    "as_of": "2026-12-21T22:07:53+00:00",
+    "as_of": "2026-12-22T03:51:50+00:00",
     "source": "Yahoo Finance",
     "official": 17.7491
    },
@@ -138,8 +139,8 @@
     "key": "eurzar",
     "label": "EUR/ZAR",
     "unit": "",
-    "value": 18.9598,
-    "change_pct": 0.1,
+    "value": 18.9277,
+    "change_pct": -0.05,
     "spark": [
      19.1919,
      18.9769,
@@ -161,9 +162,10 @@
      18.9543,
      18.8878,
      18.9412,
-     18.9598
+     18.9379,
+     18.9277
     ],
-    "as_of": "2026-12-21T22:32:08+00:00",
+    "as_of": "2026-12-22T03:51:50+00:00",
     "source": "Yahoo Finance",
     "official": 18.9507
    },
@@ -171,8 +173,8 @@
     "key": "gbpzar",
     "label": "GBP/ZAR",
     "unit": "",
-    "value": 22.6099,
-    "change_pct": 0.06,
+    "value": 22.606,
+    "change_pct": -0.28,
     "spark": [
      22.9082,
      22.6816,
@@ -194,9 +196,10 @@
      22.6218,
      22.5855,
      22.5969,
-     22.6099
+     22.6686,
+     22.606
     ],
-    "as_of": "2026-12-21T22:32:56+00:00",
+    "as_of": "2026-12-22T03:51:46+00:00",
     "source": "Yahoo Finance",
     "official": 22.6576
    },
@@ -204,8 +207,8 @@
     "key": "cnyzar",
     "label": "CNY/ZAR",
     "unit": "",
-    "value": 2.6414,
-    "change_pct": 0.29,
+    "value": 2.6426,
+    "change_pct": -0.22,
     "spark": [
      2.6195,
      2.6114,
@@ -227,9 +230,10 @@
      2.6301,
      2.6369,
      2.6338,
-     2.6414
+     2.6483,
+     2.6426
     ],
-    "as_of": "2026-12-21T22:32:08+00:00",
+    "as_of": "2026-12-22T03:50:09+00:00",
     "source": "Yahoo Finance"
    }
   ],
@@ -238,8 +242,8 @@
     "key": "gold",
     "label": "Gold",
     "unit": "$/oz",
-    "value": 3634.6,
-    "change_pct": -1.18,
+    "value": 3633.3,
+    "change_pct": -0.07,
     "spark": [
      3651.4,
      3561.9,
@@ -260,17 +264,18 @@
      3638.8,
      3734.6,
      3677.9,
-     3634.6
+     3635.9,
+     3633.3
     ],
-    "as_of": "2026-12-21T21:59:56+00:00",
+    "as_of": "2026-12-22T03:41:44+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "platinum",
     "label": "Platinum",
     "unit": "$/oz",
-    "value": 1316.7,
-    "change_pct": -0.33,
+    "value": 1315.6,
+    "change_pct": -0.05,
     "spark": [
      1323.2,
      1258.7,
@@ -291,9 +296,10 @@
      1258.8,
      1319.8,
      1321.1,
-     1316.7
+     1316.2,
+     1315.6
     ],
-    "as_of": "2026-12-21T21:59:56+00:00",
+    "as_of": "2026-12-22T03:41:44+00:00",
     "source": "Yahoo Finance"
    },
    {
@@ -301,7 +307,7 @@
     "label": "Palladium",
     "unit": "$/oz",
     "value": 915.0,
-    "change_pct": 0.76,
+    "change_pct": 1.23,
     "spark": [
      895.2,
      858.0,
@@ -322,17 +328,18 @@
      855.7,
      913.2,
      908.1,
+     903.9,
      915.0
     ],
-    "as_of": "2026-12-21T21:59:56+00:00",
+    "as_of": "2026-12-22T03:28:05+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "brent",
     "label": "Brent crude",
     "unit": "$/bbl",
-    "value": 88.73,
-    "change_pct": -1.43,
+    "value": 88.23,
+    "change_pct": -2.63,
     "spark": [
      89.37,
      91.4,
@@ -353,21 +360,22 @@
      86.18,
      89.66,
      90.02,
-     88.73
+     90.61,
+     88.23
     ],
-    "as_of": "2026-12-21T21:59:22+00:00",
+    "as_of": "2026-12-22T03:41:07+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "copper",
     "label": "Copper",
     "unit": "$/lb",
-    "value": 5.498,
-    "change_pct": 2.14,
+    "value": 5.489,
+    "change_pct": 1.35,
     "spark": [
      5.627,
-     5.363,
-     5.332,
+     5.3625,
+     5.3325,
      5.517,
      5.462,
      5.504,
@@ -375,18 +383,19 @@
      5.618,
      5.578,
      5.469,
-     5.503,
-     5.578,
+     5.5025,
+     5.5785,
      5.475,
      5.389,
      5.235,
-     5.244,
-     5.222,
-     5.411,
+     5.2435,
+     5.2225,
+     5.4115,
      5.383,
-     5.498
+     5.416,
+     5.489
     ],
-    "as_of": "2026-12-21T21:59:58+00:00",
+    "as_of": "2026-12-22T03:41:44+00:00",
     "source": "Yahoo Finance"
    },
    {
@@ -406,7 +415,7 @@
     "label": "JSE All Share",
     "unit": "",
     "value": 109436.22,
-    "change_pct": 1.94,
+    "change_pct": 1.11,
     "spark": [
      106428.3,
      106216.6,
@@ -426,7 +435,8 @@
      108141.4,
      107533.8,
      107358.1,
-     108239.9
+     108239.9,
+     109436.2
     ],
     "as_of": "2026-12-21T15:06:17+00:00",
     "source": "Yahoo Finance"
@@ -497,8 +507,8 @@
     "key": "dxy",
     "label": "Dollar index",
     "unit": "",
-    "value": 106.144,
-    "change_pct": -0.14,
+    "value": 106.285,
+    "change_pct": 0.12,
     "spark": [
      104.32,
      103.81,
@@ -519,9 +529,10 @@
      106.62,
      106.05,
      106.29,
-     106.144
+     106.16,
+     106.285
     ],
-    "as_of": "2026-12-21T22:22:55+00:00",
+    "as_of": "2026-12-22T03:41:49+00:00",
     "source": "Yahoo Finance"
    },
    {
@@ -560,31 +571,41 @@
  "news": {
   "local": [
    {
+    "title": "Sarb seizures reach nearly R1bn following SA’s grey list wake-up call",
+    "summary": "From bank balances and homes to private company shares, published forfeiture orders show the reach of the Reserve Bank’s exchange control powers.",
+    "link": "https://www.moneyweb.co.za/moneyweb-opinion/columnists/sarb-seizures-reach-nearly-r1bn-following-sas-grey-list-wake-up-call/",
+    "source": "Moneyweb",
+    "published": "2026-12-22T02:05:53+00:00",
+    "score": 10.816,
+    "hot": true,
+    "new": true
+   },
+   {
     "title": "News24 | Greylisting review: Treasury gives grim rating of SA crime fighters",
     "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
     "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
     "source": "News24 Business",
-    "published": "2026-12-21T22:32:57.053809+00:00",
+    "published": "2026-12-22T03:51:51.053604+00:00",
     "score": 3.3,
     "hot": false,
     "new": false
    },
    {
-    "title": "SA business confidence recovers on tourism arrivals",
-    "summary": "And higher volumes of merchandise exports, though real economic activity remains suppressed.",
-    "link": "https://www.moneyweb.co.za/news/south-africa/sa-business-confidence-recovers-on-tourism-arrivals/",
+    "title": "University expansions add impetus to Potchefstroom economic growth",
+    "summary": "New medical school alone is seeing an investment of over R400m.",
+    "link": "https://www.moneyweb.co.za/news/south-africa/university-expansions-add-impetus-to-potchefstroom-economic-growth/",
     "source": "Moneyweb",
-    "published": "2026-12-21T10:11:27+00:00",
-    "score": 2.32,
+    "published": "2026-12-22T02:05:53+00:00",
+    "score": 3.245,
     "hot": false,
-    "new": false
+    "new": true
    },
    {
     "title": "News24 | Araxi cuts dividend and jobs as bank clients eye payments shakeup",
     "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
     "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
     "source": "News24 Business",
-    "published": "2026-12-21T22:32:57.053809+00:00",
+    "published": "2026-12-22T03:51:51.053604+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -594,7 +615,7 @@
     "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
     "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
     "source": "News24 Business",
-    "published": "2026-12-21T22:32:57.053809+00:00",
+    "published": "2026-12-22T03:51:51.053604+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -605,17 +626,7 @@
     "link": "https://www.citizen.co.za/business/higher-earners-shoulder-ever-growing-share-of-sa-tax-burden/",
     "source": "The Citizen",
     "published": "2026-12-21T08:04:40+00:00",
-    "score": 1.281,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "Anglo slumps after Chile copper mine ordered to shut over spill",
-    "summary": "Chile’s regulator has filed three charges that could lead to fines or the revocation of Anglo’s mining permits.",
-    "link": "https://www.moneyweb.co.za/mineweb/anglo-slumps-after-chile-copper-mine-ordered-to-shut-over-spill/",
-    "source": "Moneyweb",
-    "published": "2026-12-21T10:46:09+00:00",
-    "score": 1.2,
+    "score": 0.937,
     "hot": false,
     "new": false
    }
@@ -626,10 +637,10 @@
     "summary": "Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal",
     "link": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
     "source": "Financial Times",
-    "published": "2026-12-21T22:02:24+00:00",
-    "score": 4.658,
+    "published": "2026-12-22T00:55:14+00:00",
+    "score": 4.037,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "EU and UK approve plan to delay EV tariffs",
@@ -637,7 +648,17 @@
     "link": "https://www.ft.com/content/3c932902-fe96-4f42-ae8c-053b21b58246?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-21T15:29:39+00:00",
-    "score": 3.962,
+    "score": 2.898,
+    "hot": false,
+    "new": false
+   },
+   {
+    "title": "China is strengthening the plumbing for global use of the renminbi",
+    "summary": "London is playing a key role in the development of offshore hubs for the currency",
+    "link": "https://www.ft.com/content/f3d50c16-8f2e-46bc-b437-6c8cdcafb47d",
+    "source": "Financial Times",
+    "published": "2026-12-22T00:01:02+00:00",
+    "score": 2.871,
     "hot": false,
     "new": true
    },
@@ -647,17 +668,7 @@
     "link": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
     "source": "Al Jazeera",
     "published": "2026-12-21T21:55:59+00:00",
-    "score": 3.472,
-    "hot": false,
-    "new": true
-   },
-   {
-    "title": "How did my 2026 predictions do?",
-    "summary": "Trump’s stalled tariff campaign, China’s lasting export dependence and the elusive middle-power alliance",
-    "link": "https://www.ft.com/content/53d07ab0-2b4d-4483-b56d-ac6951073aad?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-21T12:31:02+00:00",
-    "score": 3.326,
+    "score": 2.54,
     "hot": false,
     "new": false
    },
@@ -666,20 +677,10 @@
     "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
     "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
-    "published": "2026-12-21T22:31:20+00:00",
-    "score": 2.396,
+    "published": "2026-12-22T01:35:15+00:00",
+    "score": 2.099,
     "hot": false,
-    "new": true
-   },
-   {
-    "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
-    "summary": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
-    "link": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-21T18:26:21+00:00",
-    "score": 2.12,
-    "hot": false,
-    "new": true
+    "new": false
    }
   ]
  },
@@ -718,9 +719,10 @@
  ],
  "highlights": [
   "Coal up 8.3%",
-  "Copper up 2.1%",
-  "JSE All Share up 1.9%",
-  "Brent crude down 1.4%"
+  "Brent crude down 2.6%",
+  "Copper up 1.4%",
+  "Palladium up 1.2%",
+  "Breaking: Sarb seizures reach nearly R1bn following SA’s grey list wake-up call"
  ],
  "status": {
   "sarb": "ok",

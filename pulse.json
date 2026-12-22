@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T03:51:49+00:00",
+ "updated_at": "2026-12-22T11:26:30+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -24,7 +24,7 @@
    "label": "SARB policy (repo) rate",
    "unit": "%",
    "value": 7.25,
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "direction": 0,
    "source": "SARB"
   },
@@ -33,7 +33,7 @@
    "label": "Prime lending rate",
    "unit": "%",
    "value": 10.75,
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "direction": 0,
    "source": "SARB"
   },
@@ -41,26 +41,26 @@
    "key": "bond10",
    "label": "10-yr govt bond (R209)",
    "unit": "%",
-   "value": 8.605,
-   "date": "2026-12-18",
-   "direction": 1,
+   "value": 8.59,
+   "date": "2026-12-21",
+   "direction": -1,
    "source": "SARB"
   },
   "zaronia": {
    "key": "zaronia",
    "label": "ZARONIA",
    "unit": "%",
-   "value": 7.117,
-   "date": "2026-12-18",
-   "direction": 1,
+   "value": 7.103,
+   "date": "2026-12-21",
+   "direction": -1,
    "source": "SARB"
   },
   "neer": {
    "key": "neer",
    "label": "Rand trade-weighted index",
    "unit": "",
-   "value": 95.1993,
-   "date": "2026-12-21",
+   "value": 95.0052,
+   "date": "2026-12-22",
    "direction": -1,
    "source": "SARB"
   },
@@ -105,8 +105,8 @@
     "key": "usdzar",
     "label": "USD/ZAR",
     "unit": "",
-    "value": 17.725,
-    "change_pct": -0.19,
+    "value": 17.8232,
+    "change_pct": 0.36,
     "spark": [
      17.494,
      17.4044,
@@ -129,18 +129,18 @@
      17.7055,
      17.6622,
      17.7595,
-     17.725
+     17.8232
     ],
-    "as_of": "2026-12-22T03:51:50+00:00",
+    "as_of": "2026-12-22T11:26:30+00:00",
     "source": "Yahoo Finance",
-    "official": 17.7491
+    "official": 17.7698
    },
    {
     "key": "eurzar",
     "label": "EUR/ZAR",
     "unit": "",
-    "value": 18.9277,
-    "change_pct": -0.05,
+    "value": 19.0627,
+    "change_pct": 0.66,
     "spark": [
      19.1919,
      18.9769,
@@ -163,18 +163,18 @@
      18.8878,
      18.9412,
      18.9379,
-     18.9277
+     19.0627
     ],
-    "as_of": "2026-12-22T03:51:50+00:00",
+    "as_of": "2026-12-22T11:26:30+00:00",
     "source": "Yahoo Finance",
-    "official": 18.9507
+    "official": 19.0252
    },
    {
     "key": "gbpzar",
     "label": "GBP/ZAR",
     "unit": "",
-    "value": 22.606,
-    "change_pct": -0.28,
+    "value": 22.7832,
+    "change_pct": 0.51,
     "spark": [
      22.9082,
      22.6816,
@@ -197,18 +197,18 @@
      22.5855,
      22.5969,
      22.6686,
-     22.606
+     22.7832
     ],
-    "as_of": "2026-12-22T03:51:46+00:00",
+    "as_of": "2026-12-22T11:26:29+00:00",
     "source": "Yahoo Finance",
-    "official": 22.6576
+    "official": 22.7009
    },
    {
     "key": "cnyzar",
     "label": "CNY/ZAR",
     "unit": "",
-    "value": 2.6426,
-    "change_pct": -0.22,
+    "value": 2.6574,
+    "change_pct": 0.34,
     "spark": [
      2.6195,
      2.6114,
@@ -231,9 +231,9 @@
      2.6369,
      2.6338,
      2.6483,
-     2.6426
+     2.6574
     ],
-    "as_of": "2026-12-22T03:50:09+00:00",
+    "as_of": "2026-12-22T11:26:09+00:00",
     "source": "Yahoo Finance"
    }
   ],
@@ -242,8 +242,8 @@
     "key": "gold",
     "label": "Gold",
     "unit": "$/oz",
-    "value": 3633.3,
-    "change_pct": -0.07,
+    "value": 3607.2,
+    "change_pct": -0.79,
     "spark": [
      3651.4,
      3561.9,
@@ -265,17 +265,17 @@
      3734.6,
      3677.9,
      3635.9,
-     3633.3
+     3607.2
     ],
-    "as_of": "2026-12-22T03:41:44+00:00",
+    "as_of": "2026-12-22T11:16:25+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "platinum",
     "label": "Platinum",
     "unit": "$/oz",
-    "value": 1315.6,
-    "change_pct": -0.05,
+    "value": 1309.9,
+    "change_pct": -0.48,
     "spark": [
      1323.2,
      1258.7,
@@ -297,17 +297,17 @@
      1319.8,
      1321.1,
      1316.2,
-     1315.6
+     1309.9
     ],
-    "as_of": "2026-12-22T03:41:44+00:00",
+    "as_of": "2026-12-22T11:16:16+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "palladium",
     "label": "Palladium",
     "unit": "$/oz",
-    "value": 915.0,
-    "change_pct": 1.23,
+    "value": 904.0,
+    "change_pct": 0.01,
     "spark": [
      895.2,
      858.0,
@@ -329,17 +329,17 @@
      913.2,
      908.1,
      903.9,
-     915.0
+     904.0
     ],
-    "as_of": "2026-12-22T03:28:05+00:00",
+    "as_of": "2026-12-22T11:15:07+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "brent",
     "label": "Brent crude",
     "unit": "$/bbl",
-    "value": 88.23,
-    "change_pct": -2.63,
+    "value": 89.5,
+    "change_pct": -1.23,
     "spark": [
      89.37,
      91.4,
@@ -361,17 +361,17 @@
      89.66,
      90.02,
      90.61,
-     88.23
+     89.5
     ],
-    "as_of": "2026-12-22T03:41:07+00:00",
+    "as_of": "2026-12-22T11:16:02+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "copper",
     "label": "Copper",
     "unit": "$/lb",
-    "value": 5.489,
-    "change_pct": 1.35,
+    "value": 5.4425,
+    "change_pct": 0.49,
     "spark": [
      5.627,
      5.3625,
@@ -393,9 +393,9 @@
      5.4115,
      5.383,
      5.416,
-     5.489
+     5.4425
     ],
-    "as_of": "2026-12-22T03:41:44+00:00",
+    "as_of": "2026-12-22T11:16:02+00:00",
     "source": "Yahoo Finance"
    },
    {
@@ -414,8 +414,8 @@
     "key": "jse",
     "label": "JSE All Share",
     "unit": "",
-    "value": 109436.22,
-    "change_pct": 1.11,
+    "value": 109800.57,
+    "change_pct": 0.33,
     "spark": [
      106428.3,
      106216.6,
@@ -436,9 +436,10 @@
      107533.8,
      107358.1,
      108239.9,
-     109436.2
+     109436.2,
+     109800.57
     ],
-    "as_of": "2026-12-21T15:06:17+00:00",
+    "as_of": "2026-12-22T11:11:29+00:00",
     "source": "Yahoo Finance"
    },
    {
@@ -507,8 +508,8 @@
     "key": "dxy",
     "label": "Dollar index",
     "unit": "",
-    "value": 106.285,
-    "change_pct": 0.12,
+    "value": 106.175,
+    "change_pct": 0.01,
     "spark": [
      104.32,
      103.81,
@@ -530,9 +531,9 @@
      106.05,
      106.29,
      106.16,
-     106.285
+     106.175
     ],
-    "as_of": "2026-12-22T03:41:49+00:00",
+    "as_of": "2026-12-22T11:16:30+00:00",
     "source": "Yahoo Finance"
    },
    {
@@ -572,11 +573,21 @@
   "local": [
    {
     "title": "Sarb seizures reach nearly R1bn following SA’s grey list wake-up call",
-    "summary": "From bank balances and homes to private company shares, published forfeiture orders show the reach of the Reserve Bank’s exchange control powers.",
-    "link": "https://www.moneyweb.co.za/moneyweb-opinion/columnists/sarb-seizures-reach-nearly-r1bn-following-sas-grey-list-wake-up-call/",
-    "source": "Moneyweb",
-    "published": "2026-12-22T02:05:53+00:00",
-    "score": 10.816,
+    "summary": "From bank balances and homes to private company shares, published forfeiture orders show the reach of the Reserve Bank's exchange control powers.",
+    "link": "https://www.citizen.co.za/business/sarb-seizures-reach-nearly-r1bn-following-sas-grey-list-wake-up-call/",
+    "source": "The Citizen",
+    "published": "2026-12-22T08:29:05+00:00",
+    "score": 8.403,
+    "hot": true,
+    "new": true
+   },
+   {
+    "title": "SARB indicator signals weakening economic momentum in South Africa",
+    "summary": "The South African Reserve Bank’s latest business cycle indicator points to a loss of momentum in the country’s economic outlook.",
+    "link": "https://iol.co.za/business-report/economy/2026-12-22-sarb-indicator-signals-weakening-economic-momentum-in-south-africa/",
+    "source": "Business Report",
+    "published": "2026-12-22T09:57:32+00:00",
+    "score": 8.248,
     "hot": true,
     "new": true
    },
@@ -585,18 +596,18 @@
     "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
     "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
     "source": "News24 Business",
-    "published": "2026-12-22T03:51:51.053604+00:00",
+    "published": "2026-12-22T11:26:31.727428+00:00",
     "score": 3.3,
     "hot": false,
     "new": false
    },
    {
-    "title": "University expansions add impetus to Potchefstroom economic growth",
-    "summary": "New medical school alone is seeing an investment of over R400m.",
-    "link": "https://www.moneyweb.co.za/news/south-africa/university-expansions-add-impetus-to-potchefstroom-economic-growth/",
+    "title": "Gold holds loss as rally in crude oil revives inflation risks",
+    "summary": "Spot gold was flat at $3 622.61 as of 8:30 a.m. in Singapore, while silver was 0.4% higher at $42.24 after falling 1.9% in the previous session.",
+    "link": "https://www.moneyweb.co.za/news-fast-news/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks/",
     "source": "Moneyweb",
-    "published": "2026-12-22T02:05:53+00:00",
-    "score": 3.245,
+    "published": "2026-12-22T06:30:05+00:00",
+    "score": 2.692,
     "hot": false,
     "new": true
    },
@@ -605,7 +616,7 @@
     "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
     "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
     "source": "News24 Business",
-    "published": "2026-12-22T03:51:51.053604+00:00",
+    "published": "2026-12-22T11:26:31.727428+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -615,70 +626,70 @@
     "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
     "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
     "source": "News24 Business",
-    "published": "2026-12-22T03:51:51.053604+00:00",
+    "published": "2026-12-22T11:26:31.727428+00:00",
     "score": 2.2,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "Higher earners shoulder ever-growing share of SA tax burden",
-    "summary": "Sars's latest statistics also reveal the impact of two-pot withdrawals and the shrinking tax base as South Africans leave the country.",
-    "link": "https://www.citizen.co.za/business/higher-earners-shoulder-ever-growing-share-of-sa-tax-burden/",
-    "source": "The Citizen",
-    "published": "2026-12-21T08:04:40+00:00",
-    "score": 0.937,
     "hot": false,
     "new": false
    }
   ],
   "international": [
    {
-    "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
-    "summary": "Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal",
-    "link": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
+    "title": "FirstFT: US Congress passes strong curbs on AI chip exports to China",
+    "summary": "Also in today’s newsletter: self-improving AI",
+    "link": "https://www.ft.com/content/c419f155-3b5d-4a5e-a077-75ac55567643?syn-25a6b1a6=1",
     "source": "Financial Times",
-    "published": "2026-12-22T00:55:14+00:00",
-    "score": 4.037,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "EU and UK approve plan to delay EV tariffs",
-    "summary": "Pair opened loopholes in post-Brexit trade deal to avoid 10% levies on cars moving between the two markets",
-    "link": "https://www.ft.com/content/3c932902-fe96-4f42-ae8c-053b21b58246?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-21T15:29:39+00:00",
-    "score": 2.898,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "China is strengthening the plumbing for global use of the renminbi",
-    "summary": "London is playing a key role in the development of offshore hubs for the currency",
-    "link": "https://www.ft.com/content/f3d50c16-8f2e-46bc-b437-6c8cdcafb47d",
-    "source": "Financial Times",
-    "published": "2026-12-22T00:01:02+00:00",
-    "score": 2.871,
+    "published": "2026-12-22T10:46:15+00:00",
+    "score": 4.614,
     "hot": false,
     "new": true
    },
    {
-    "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-    "summary": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
-    "link": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-21T21:55:59+00:00",
-    "score": 2.54,
+    "title": "ECB likely to raise rates again at start of the de Cos era",
+    "summary": "Read the December scenario by the FT’s Monetary Policy Radar team",
+    "link": "https://www.ft.com/content/161a76ab-fa05-40d6-9e14-1113f9bdc4e5",
+    "source": "Financial Times",
+    "published": "2026-12-22T05:30:03+00:00",
+    "score": 4.23,
     "hot": false,
-    "new": false
+    "new": true
+   },
+   {
+    "title": "Euro set for biggest yearly drop in more than a decade",
+    "summary": "France’s bond market sell-off and high energy prices help reverse most of last year’s gains for the single currency",
+    "link": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-22T05:00:14+00:00",
+    "score": 4.108,
+    "hot": false,
+    "new": true
+   },
+   {
+    "title": "UK government borrows less than expected in November",
+    "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+    "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-22T10:32:49+00:00",
+    "score": 2.277,
+    "hot": false,
+    "new": true
+   },
+   {
+    "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
+    "summary": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal the American job market…",
+    "link": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
+    "source": "NPR Economy",
+    "published": "2026-12-22T11:00:00+00:00",
+    "score": 1.949,
+    "hot": false,
+    "new": true
    },
    {
     "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-    "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+    "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
     "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
-    "published": "2026-12-22T01:35:15+00:00",
-    "score": 2.099,
+    "published": "2026-12-22T06:54:51+00:00",
+    "score": 1.839,
     "hot": false,
     "new": false
    }
@@ -694,11 +705,6 @@
    "title": "December 2026 – The 2026 medium-term budget policy statement",
    "link": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/quarterly-bulletins/boxes/2026/box2-the-2026-medium-term-budget-policy-statement",
    "published": "2026-12-15T10:00:00+00:00"
-  },
-  {
-   "title": "Annual review of the Management of Gold and Foreign Exchange Reserves 2025/26",
-   "link": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/Financial-Markets/Reviews/2026/gold-forex-review-25-26",
-   "published": "2026-12-09T14:37:00+00:00"
   }
  ],
  "writing": [
@@ -719,10 +725,11 @@
  ],
  "highlights": [
   "Coal up 8.3%",
-  "Brent crude down 2.6%",
-  "Copper up 1.4%",
-  "Palladium up 1.2%",
-  "Breaking: Sarb seizures reach nearly R1bn following SA’s grey list wake-up call"
+  "Brent crude down 1.2%",
+  "EM stocks up 0.9%",
+  "Gold down 0.8%",
+  "Breaking: Sarb seizures reach nearly R1bn following SA’s grey list wake-up call",
+  "Breaking: SARB indicator signals weakening economic momentum in South Africa"
  ],
  "status": {
   "sarb": "ok",

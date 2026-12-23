@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T15:44:09+00:00",
+ "updated_at": "2026-12-23T21:16:56+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -105,8 +105,8 @@
     "key": "usdzar",
     "label": "USD/ZAR",
     "unit": "",
-    "value": 17.812,
-    "change_pct": 0.57,
+    "value": 17.7773,
+    "change_pct": 0.38,
     "spark": [
      17.4044,
      17.5401,
@@ -129,9 +129,9 @@
      17.6622,
      17.7595,
      17.7105,
-     17.812
+     17.7773
     ],
-    "as_of": "2026-12-23T15:44:10+00:00",
+    "as_of": "2026-12-23T21:16:57+00:00",
     "source": "Yahoo Finance",
     "official": 17.8394
    },
@@ -139,8 +139,8 @@
     "key": "eurzar",
     "label": "EUR/ZAR",
     "unit": "",
-    "value": 19.0041,
-    "change_pct": 0.29,
+    "value": 18.9781,
+    "change_pct": 0.15,
     "spark": [
      18.9769,
      19.2201,
@@ -163,9 +163,9 @@
      18.9412,
      18.9379,
      18.9489,
-     19.0041
+     18.9781
     ],
-    "as_of": "2026-12-23T15:44:09+00:00",
+    "as_of": "2026-12-23T21:16:56+00:00",
     "source": "Yahoo Finance",
     "official": 19.0418
    },
@@ -173,8 +173,8 @@
     "key": "gbpzar",
     "label": "GBP/ZAR",
     "unit": "",
-    "value": 22.6868,
-    "change_pct": 0.26,
+    "value": 22.6667,
+    "change_pct": 0.17,
     "spark": [
      22.6816,
      22.9958,
@@ -197,9 +197,9 @@
      22.5969,
      22.6686,
      22.6283,
-     22.6868
+     22.6667
     ],
-    "as_of": "2026-12-23T15:44:09+00:00",
+    "as_of": "2026-12-23T21:16:56+00:00",
     "source": "Yahoo Finance",
     "official": 22.7622
    },
@@ -207,8 +207,8 @@
     "key": "cnyzar",
     "label": "CNY/ZAR",
     "unit": "",
-    "value": 2.6553,
-    "change_pct": 0.54,
+    "value": 2.6516,
+    "change_pct": 0.4,
     "spark": [
      2.6114,
      2.6307,
@@ -231,9 +231,9 @@
      2.6338,
      2.6483,
      2.641,
-     2.6553
+     2.6516
     ],
-    "as_of": "2026-12-23T15:44:08+00:00",
+    "as_of": "2026-12-23T21:16:10+00:00",
     "source": "Yahoo Finance"
    }
   ],
@@ -242,8 +242,8 @@
     "key": "gold",
     "label": "Gold",
     "unit": "$/oz",
-    "value": 3593.7,
-    "change_pct": -0.38,
+    "value": 3637.9,
+    "change_pct": 0.85,
     "spark": [
      3651.4,
      3561.9,
@@ -266,17 +266,17 @@
      3677.9,
      3635.9,
      3607.3,
-     3593.7
+     3637.9
     ],
-    "as_of": "2026-12-23T15:34:09+00:00",
+    "as_of": "2026-12-23T21:06:51+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "platinum",
     "label": "Platinum",
     "unit": "$/oz",
-    "value": 1322.3,
-    "change_pct": 1.4,
+    "value": 1347.5,
+    "change_pct": 3.34,
     "spark": [
      1323.2,
      1258.7,
@@ -299,17 +299,17 @@
      1321.1,
      1316.2,
      1304.0,
-     1322.3
+     1347.5
     ],
-    "as_of": "2026-12-23T15:34:00+00:00",
+    "as_of": "2026-12-23T21:06:53+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "palladium",
     "label": "Palladium",
     "unit": "$/oz",
-    "value": 905.0,
-    "change_pct": 2.14,
+    "value": 923.0,
+    "change_pct": 4.18,
     "spark": [
      895.2,
      858.0,
@@ -332,17 +332,17 @@
      908.1,
      903.9,
      886.0,
-     905.0
+     923.0
     ],
-    "as_of": "2026-12-23T15:34:07+00:00",
+    "as_of": "2026-12-23T21:06:50+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "brent",
     "label": "Brent crude",
     "unit": "$/bbl",
-    "value": 88.05,
-    "change_pct": -6.23,
+    "value": 88.47,
+    "change_pct": -5.78,
     "spark": [
      89.37,
      91.4,
@@ -365,17 +365,17 @@
      90.02,
      90.61,
      93.9,
-     88.05
+     88.47
     ],
-    "as_of": "2026-12-23T15:34:08+00:00",
+    "as_of": "2026-12-23T21:06:29+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "copper",
     "label": "Copper",
     "unit": "$/lb",
-    "value": 5.43,
-    "change_pct": 0.76,
+    "value": 5.495,
+    "change_pct": 1.97,
     "spark": [
      5.627,
      5.363,
@@ -398,9 +398,9 @@
      5.383,
      5.416,
      5.389,
-     5.43
+     5.495
     ],
-    "as_of": "2026-12-23T15:34:01+00:00",
+    "as_of": "2026-12-23T21:06:02+00:00",
     "source": "Yahoo Finance"
    },
    {
@@ -451,10 +451,9 @@
     "key": "sp500",
     "label": "S&P 500",
     "unit": "",
-    "value": 7328.23,
-    "change_pct": -0.28,
+    "value": 7378.44,
+    "change_pct": 0.4,
     "spark": [
-     7237.17,
      7201.09,
      7182.78,
      7297.49,
@@ -474,19 +473,18 @@
      7196.6,
      7301.33,
      7349.16,
-     7328.23
+     7378.44
     ],
-    "as_of": "2026-12-23T15:44:09+00:00",
+    "as_of": "2026-12-23T21:16:56+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "msciem",
     "label": "EM stocks",
     "unit": "",
-    "value": 56.32,
-    "change_pct": -2.12,
+    "value": 56.94,
+    "change_pct": -1.04,
     "spark": [
-     57.83,
      56.69,
      56.4,
      58.1,
@@ -506,17 +504,17 @@
      57.53,
      57.05,
      57.54,
-     56.32
+     56.94
     ],
-    "as_of": "2026-12-23T15:44:05+00:00",
+    "as_of": "2026-12-23T21:00:00+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "dxy",
     "label": "Dollar index",
     "unit": "",
-    "value": 106.436,
-    "change_pct": 0.26,
+    "value": 106.337,
+    "change_pct": 0.17,
     "spark": [
      104.32,
      103.81,
@@ -538,17 +536,17 @@
      106.05,
      106.29,
      106.16,
-     106.436
+     106.337
     ],
-    "as_of": "2026-12-23T15:34:08+00:00",
+    "as_of": "2026-12-23T21:06:56+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "ust10",
     "label": "US 10-yr",
     "unit": "%",
-    "value": 5.024,
-    "change_pct": 0.28,
+    "value": 5.028,
+    "change_pct": 0.36,
     "spark": [
      4.918,
      4.904,
@@ -570,9 +568,9 @@
      4.971,
      4.979,
      5.01,
-     5.024
+     5.028
     ],
-    "as_of": "2026-12-23T15:29:06+00:00",
+    "as_of": "2026-12-23T19:59:56+00:00",
     "source": "Yahoo Finance"
    }
   ]
@@ -580,22 +578,52 @@
  "news": {
   "local": [
    {
+    "title": "Interest rates in 2026: two hikes, four holds – Here’s what analysts are saying about 2027",
+    "summary": "The MPC meets six times a year.",
+    "link": "https://www.citizen.co.za/business/interest-rates-in-2026-two-hikes-four-holds-heres-what-analysts-are-saying-about-2027/",
+    "source": "The Citizen",
+    "published": "2026-12-23T16:00:00+00:00",
+    "score": 4.397,
+    "hot": false,
+    "new": true
+   },
+   {
     "title": "US consumer spending stays solid as key inflation gauge slows",
     "summary": "Suggesting a solid holiday shopping season helped the economy maintain momentum into the final weeks of the year.",
     "link": "https://www.moneyweb.co.za/news/economy/us-consumer-spending-stays-solid-as-key-inflation-gauge-slows/",
     "source": "Moneyweb",
     "published": "2026-12-23T14:02:14+00:00",
-    "score": 5.429,
+    "score": 3.918,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "News24 | Greylisting review: Treasury gives grim rating of SA crime fighters",
     "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
     "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
     "source": "News24 Business",
-    "published": "2026-12-23T15:44:10.737677+00:00",
+    "published": "2026-12-23T21:16:57.962724+00:00",
     "score": 3.3,
+    "hot": false,
+    "new": false
+   },
+   {
+    "title": "News24 | Araxi cuts dividend and jobs as bank clients eye payments shakeup",
+    "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
+    "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
+    "source": "News24 Business",
+    "published": "2026-12-23T21:16:57.962724+00:00",
+    "score": 2.2,
+    "hot": false,
+    "new": false
+   },
+   {
+    "title": "News24 | Global chaos puts Glencore on track for one of its best years ever",
+    "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
+    "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
+    "source": "News24 Business",
+    "published": "2026-12-23T21:16:57.962724+00:00",
+    "score": 2.2,
     "hot": false,
     "new": false
    },
@@ -605,51 +633,31 @@
     "link": "https://www.dailymaverick.co.za/opinionista/2026-12-23-pensioners-are-not-taxed-twice-ask-any-tax-practitioner-1/",
     "source": "Daily Maverick",
     "published": "2026-12-23T11:16:50+00:00",
-    "score": 2.308,
+    "score": 1.666,
     "hot": false,
-    "new": true
-   },
-   {
-    "title": "News24 | Araxi cuts dividend and jobs as bank clients eye payments shakeup",
-    "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
-    "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
-    "source": "News24 Business",
-    "published": "2026-12-23T15:44:10.737677+00:00",
-    "score": 2.2,
-    "hot": false,
-    "new": true
-   },
-   {
-    "title": "News24 | Global chaos puts Glencore on track for one of its best years ever",
-    "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
-    "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
-    "source": "News24 Business",
-    "published": "2026-12-23T15:44:10.737677+00:00",
-    "score": 2.2,
-    "hot": false,
-    "new": true
-   },
-   {
-    "title": "Not all Chinese SUVs are equal – WeBuyCars co-founder",
-    "summary": "'To paint all 30-plus brands with the same brush is not a good idea.'",
-    "link": "https://www.citizen.co.za/business/not-all-chinese-suvs-are-equal-webuycars-co-founder/",
-    "source": "The Citizen",
-    "published": "2026-12-23T08:39:28+00:00",
-    "score": 1.978,
-    "hot": false,
-    "new": true
+    "new": false
    }
   ],
   "international": [
+   {
+    "title": "‘Toyflation’ hits Christmas gift prices in US",
+    "summary": "Toy prices in the US have risen 13% since the war on Iran began, driven by tariffs and higher shipping costs.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-23T20:01:07+00:00",
+    "score": 3.342,
+    "hot": false,
+    "new": true
+   },
    {
     "title": "Bank of Japan to stick with quarterly rate rises for now",
     "summary": "Read the BoJ’s December forecast from the FT’s Monetary Policy Radar team",
     "link": "https://www.ft.com/content/8d077fa2-434a-4299-801a-f5de8c48f4f5",
     "source": "Financial Times",
     "published": "2026-12-23T14:30:06+00:00",
-    "score": 4.464,
+    "score": 3.221,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "Bank of England to raise rates in February and then pause in a central scenario",
@@ -657,7 +665,17 @@
     "link": "https://www.ft.com/content/18c39e5f-577e-4636-b65a-4c583ba0436a",
     "source": "Financial Times",
     "published": "2026-12-23T05:30:02+00:00",
-    "score": 3.943,
+    "score": 2.845,
+    "hot": false,
+    "new": false
+   },
+   {
+    "title": "Argentina approves tax breaks to attract AI data centre investment",
+    "summary": "Milei seeks to boost the economy ahead of next year's elections, but critics warn of risks to water and energy supplies.",
+    "link": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-23T17:36:55+00:00",
+    "score": 2.176,
     "hot": false,
     "new": true
    },
@@ -667,7 +685,7 @@
     "link": "https://www.ft.com/content/3ec697e2-95c8-4016-a637-7d7dc902af47",
     "source": "Financial Times",
     "published": "2026-12-22T16:30:01+00:00",
-    "score": 2.753,
+    "score": 1.987,
     "hot": false,
     "new": false
    },
@@ -677,27 +695,7 @@
     "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-23T00:01:37+00:00",
-    "score": 1.905,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "Why new US chip controls will be all but impossible to enforce",
-    "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-    "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "published": "2026-12-23T09:57:01+00:00",
-    "score": 1.708,
-    "hot": false,
-    "new": true
-   },
-   {
-    "title": "China and EU criticise US move to restrict AI chip exports",
-    "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "published": "2026-12-22T14:38:28+00:00",
-    "score": 1.097,
+    "score": 1.375,
     "hot": false,
     "new": false
    }
@@ -733,9 +731,9 @@
  ],
  "highlights": [
   "Coal up 8.3%",
-  "Brent crude down 6.2%",
-  "Palladium up 2.1%",
-  "EM stocks down 2.1%"
+  "Brent crude down 5.8%",
+  "Palladium up 4.2%",
+  "Platinum up 3.3%"
  ],
  "status": {
   "sarb": "ok",

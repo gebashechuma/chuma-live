@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T10:09:31+00:00",
+ "updated_at": "2026-12-24T17:41:23+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -105,8 +105,8 @@
     "key": "usdzar",
     "label": "USD/ZAR",
     "unit": "",
-    "value": 17.7638,
-    "change_pct": -0.16,
+    "value": 17.7103,
+    "change_pct": -0.46,
     "spark": [
      17.5401,
      17.5449,
@@ -129,9 +129,9 @@
      17.7595,
      17.7105,
      17.7924,
-     17.7638
+     17.7103
     ],
-    "as_of": "2026-12-24T10:09:31+00:00",
+    "as_of": "2026-12-24T17:41:24+00:00",
     "source": "Yahoo Finance",
     "official": 17.7528
    },
@@ -139,8 +139,8 @@
     "key": "eurzar",
     "label": "EUR/ZAR",
     "unit": "",
-    "value": 18.9766,
-    "change_pct": -0.3,
+    "value": 18.9692,
+    "change_pct": -0.34,
     "spark": [
      19.2201,
      19.2282,
@@ -163,9 +163,9 @@
      18.9379,
      18.9489,
      19.034,
-     18.9766
+     18.9692
     ],
-    "as_of": "2026-12-24T10:09:28+00:00",
+    "as_of": "2026-12-24T17:41:23+00:00",
     "source": "Yahoo Finance",
     "official": 18.9556
    },
@@ -173,8 +173,8 @@
     "key": "gbpzar",
     "label": "GBP/ZAR",
     "unit": "",
-    "value": 22.6845,
-    "change_pct": -0.35,
+    "value": 22.6678,
+    "change_pct": -0.43,
     "spark": [
      22.9958,
      23.0007,
@@ -197,9 +197,9 @@
      22.6686,
      22.6283,
      22.7646,
-     22.6845
+     22.6678
     ],
-    "as_of": "2026-12-24T10:09:30+00:00",
+    "as_of": "2026-12-24T17:41:22+00:00",
     "source": "Yahoo Finance",
     "official": 22.6588
    },
@@ -207,8 +207,8 @@
     "key": "cnyzar",
     "label": "CNY/ZAR",
     "unit": "",
-    "value": 2.658,
-    "change_pct": 0.23,
+    "value": 2.6503,
+    "change_pct": -0.06,
     "spark": [
      2.6307,
      2.6326,
@@ -231,9 +231,9 @@
      2.6483,
      2.641,
      2.652,
-     2.658
+     2.6503
     ],
-    "as_of": "2026-12-24T10:08:10+00:00",
+    "as_of": "2026-12-24T17:40:10+00:00",
     "source": "Yahoo Finance"
    }
   ],
@@ -242,8 +242,8 @@
     "key": "gold",
     "label": "Gold",
     "unit": "$/oz",
-    "value": 3669.6,
-    "change_pct": 1.41,
+    "value": 3645.5,
+    "change_pct": 0.74,
     "spark": [
      3561.9,
      3535.8,
@@ -266,17 +266,17 @@
      3635.9,
      3607.3,
      3618.6,
-     3669.6
+     3645.5
     ],
-    "as_of": "2026-12-24T09:59:10+00:00",
+    "as_of": "2026-12-24T17:31:21+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "platinum",
     "label": "Platinum",
     "unit": "$/oz",
-    "value": 1386.4,
-    "change_pct": 3.16,
+    "value": 1376.3,
+    "change_pct": 2.41,
     "spark": [
      1258.7,
      1241.4,
@@ -299,17 +299,17 @@
      1316.2,
      1304.0,
      1343.9,
-     1386.4
+     1376.3
     ],
-    "as_of": "2026-12-24T09:59:01+00:00",
+    "as_of": "2026-12-24T17:31:21+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "palladium",
     "label": "Palladium",
     "unit": "$/oz",
-    "value": 935.5,
-    "change_pct": 3.07,
+    "value": 928.5,
+    "change_pct": 2.3,
     "spark": [
      858.0,
      831.1,
@@ -332,17 +332,17 @@
      903.9,
      886.0,
      907.6,
-     935.5
+     928.5
     ],
-    "as_of": "2026-12-24T09:59:03+00:00",
+    "as_of": "2026-12-24T17:31:19+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "brent",
     "label": "Brent crude",
     "unit": "$/bbl",
-    "value": 87.86,
-    "change_pct": -3.08,
+    "value": 88.31,
+    "change_pct": -2.58,
     "spark": [
      91.4,
      94.61,
@@ -365,17 +365,17 @@
      90.61,
      93.9,
      90.65,
-     87.86
+     88.31
     ],
-    "as_of": "2026-12-24T09:59:10+00:00",
+    "as_of": "2026-12-24T17:31:18+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "copper",
     "label": "Copper",
     "unit": "$/lb",
-    "value": 5.517,
-    "change_pct": 1.96,
+    "value": 5.514,
+    "change_pct": 1.9,
     "spark": [
      5.3625,
      5.3325,
@@ -398,9 +398,9 @@
      5.416,
      5.3885,
      5.411,
-     5.517
+     5.514
     ],
-    "as_of": "2026-12-24T09:59:31+00:00",
+    "as_of": "2026-12-24T17:31:13+00:00",
     "source": "Yahoo Finance"
    },
    {
@@ -419,8 +419,8 @@
     "key": "jse",
     "label": "JSE All Share",
     "unit": "",
-    "value": 111953.02,
-    "change_pct": 0.94,
+    "value": 111711.46,
+    "change_pct": 0.72,
     "spark": [
      106216.6,
      104748.3,
@@ -443,17 +443,17 @@
      109436.2,
      109810.7,
      110908.9,
-     111953.02
+     111711.46
     ],
-    "as_of": "2026-12-24T09:50:00+00:00",
+    "as_of": "2026-12-24T10:06:19+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "sp500",
     "label": "S&P 500",
     "unit": "",
-    "value": 7378.44,
-    "change_pct": 0.82,
+    "value": 7424.71,
+    "change_pct": 0.63,
     "spark": [
      7201.09,
      7182.78,
@@ -475,17 +475,18 @@
      7301.33,
      7349.16,
      7318.07,
-     7378.44
+     7378.44,
+     7424.71
     ],
-    "as_of": "2026-12-23T21:31:24+00:00",
+    "as_of": "2026-12-24T17:41:23+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "msciem",
     "label": "EM stocks",
     "unit": "",
-    "value": 56.94,
-    "change_pct": 0.44,
+    "value": 57.16,
+    "change_pct": 0.39,
     "spark": [
      56.69,
      56.4,
@@ -507,17 +508,18 @@
      57.05,
      57.54,
      56.69,
-     56.94
+     56.94,
+     57.16
     ],
-    "as_of": "2026-12-23T21:00:00+00:00",
+    "as_of": "2026-12-24T17:41:21+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "dxy",
     "label": "Dollar index",
     "unit": "",
-    "value": 106.286,
-    "change_pct": -0.08,
+    "value": 106.055,
+    "change_pct": -0.3,
     "spark": [
      103.81,
      103.67,
@@ -540,19 +542,18 @@
      106.16,
      106.11,
      106.37,
-     106.286
+     106.055
     ],
-    "as_of": "2026-12-24T09:59:31+00:00",
+    "as_of": "2026-12-24T17:31:23+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "ust10",
     "label": "US 10-yr",
     "unit": "%",
-    "value": 5.028,
-    "change_pct": 0.34,
+    "value": 5.032,
+    "change_pct": 0.08,
     "spark": [
-     4.918,
      4.904,
      4.848,
      4.936,
@@ -573,9 +574,10 @@
      4.979,
      5.01,
      5.011,
-     5.028
+     5.028,
+     5.032
     ],
-    "as_of": "2026-12-23T19:59:56+00:00",
+    "as_of": "2026-12-24T17:26:14+00:00",
     "source": "Yahoo Finance"
    }
   ]
@@ -583,42 +585,52 @@
  "news": {
   "local": [
    {
+    "title": "BRIEF REPRIEVE: US, China agree to extend trade truce for 6 months despite chip tensions",
+    "summary": "A six-month extension of the US-China trade truce buys breathing room on tariffs and critical minerals, but Beijing is already weighing fresh rare earth export curbs – including an outright ban – if Donald Trump signs sweeping…",
+    "link": "https://www.dailymaverick.co.za/article/2026-12-24-us-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/",
+    "source": "Daily Maverick",
+    "published": "2026-12-24T15:23:54+00:00",
+    "score": 5.243,
+    "hot": false,
+    "new": true
+   },
+   {
     "title": "US and China agree to extend trade truce by another six months",
     "summary": "The extension 'avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries,' Treasury Secretary Scott Bessent said on X.",
     "link": "https://www.moneyweb.co.za/news/international/us-and-china-agree-to-extend-trade-truce-by-another-six-months/",
     "source": "Moneyweb",
     "published": "2026-12-24T07:30:22+00:00",
-    "score": 7.186,
-    "hot": true,
-    "new": true
+    "score": 4.614,
+    "hot": false,
+    "new": false
    },
    {
     "title": "News24 | Greylisting review: Treasury gives grim rating of SA crime fighters",
     "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
     "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
     "source": "News24 Business",
-    "published": "2026-12-24T10:09:32.396762+00:00",
+    "published": "2026-12-24T17:41:24.947548+00:00",
     "score": 3.3,
     "hot": false,
     "new": false
    },
    {
-    "title": "Fortescue strikes deal to end iron ore stand-off with China",
-    "summary": "Fortescue’s shipments fell 6% and realised prices dropped 10% in the three months to September, as the dispute weighed on sales and earnings prospects.",
-    "link": "https://www.moneyweb.co.za/mineweb/fortescue-strikes-deal-to-end-iron-ore-stand-off-with-china/",
-    "source": "Moneyweb",
-    "published": "2026-12-24T08:30:03+00:00",
-    "score": 3.265,
+    "title": "Pepkor security breach exposes data of 1.57 million customers",
+    "summary": "Pepkor Holdings owns several retail brands in South Africa, including PEP, Ackermans, Tekkie Town, Dunns and HiFi Corp",
+    "link": "https://www.citizen.co.za/news/pepkor-security-breach-exposes-data-of-1-57-million-customers/",
+    "source": "The Citizen",
+    "published": "2026-12-24T14:15:25+00:00",
+    "score": 2.451,
     "hot": false,
     "new": true
    },
    {
-    "title": "Transnet needs higher rail volumes to break even",
-    "summary": "While revenue has increased from a year earlier, 'it is still not sufficient to completely cover what it is that we need to run this business,' she said",
-    "link": "https://www.moneyweb.co.za/news/south-africa/transnet-needs-higher-rail-volumes-to-break-even/",
+    "title": "Collect every rand, Mr Mayor, but protect Johannesburg’s name",
+    "summary": "There is a better way to collect the same money. The City's credit control process already provides for notice before services are cut.",
+    "link": "https://www.moneyweb.co.za/moneyweb-opinion/soapbox/collect-every-rand-mr-mayor-but-protect-johannesburgs-name/",
     "source": "Moneyweb",
-    "published": "2026-12-24T08:01:15+00:00",
-    "score": 3.175,
+    "published": "2026-12-24T10:11:47+00:00",
+    "score": 2.317,
     "hot": false,
     "new": true
    },
@@ -627,20 +639,10 @@
     "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
     "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
     "source": "News24 Business",
-    "published": "2026-12-24T10:09:32.396762+00:00",
+    "published": "2026-12-24T17:41:24.947548+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
-   },
-   {
-    "title": "News24 | Global chaos puts Glencore on track for one of its best years ever",
-    "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
-    "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
-    "source": "News24 Business",
-    "published": "2026-12-24T10:09:32.396762+00:00",
-    "score": 2.2,
-    "hot": false,
-    "new": true
    }
   ],
   "international": [
@@ -650,9 +652,19 @@
     "link": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip",
     "source": "NPR Economy",
     "published": "2026-12-23T23:27:39+00:00",
-    "score": 6.929,
+    "score": 4.449,
     "hot": false,
     "new": false
+   },
+   {
+    "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+    "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+    "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-24T15:28:06+00:00",
+    "score": 4.212,
+    "hot": false,
+    "new": true
    },
    {
     "title": "US and China agree 6-month extension to trade truce",
@@ -660,7 +672,7 @@
     "link": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-24T05:28:15+00:00",
-    "score": 5.465,
+    "score": 3.509,
     "hot": false,
     "new": false
    },
@@ -669,20 +681,20 @@
     "summary": "India's trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain.",
     "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
     "source": "Al Jazeera",
-    "published": "2026-12-24T07:46:27+00:00",
-    "score": 3.129,
+    "published": "2026-12-24T17:00:00+00:00",
+    "score": 3.457,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
-    "title": "UK imports of prefabricated Chinese steel more than doubled in 2026",
-    "summary": "Influx of cheap products poses existential threat to domestic industry despite introduction of trade defences",
-    "link": "https://www.ft.com/content/3e01818c-77a3-499f-b30b-a23d62842be0?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-24T05:00:27+00:00",
-    "score": 2.659,
+    "title": "US and China agree to extend trade truce by six months",
+    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-24T14:25:11+00:00",
+    "score": 2.97,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "China’s export curbs on mini jet engines punish Ukraine’s war effort",
@@ -690,17 +702,7 @@
     "link": "https://www.ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-24T05:00:09+00:00",
-    "score": 2.658,
-    "hot": false,
-    "new": true
-   },
-   {
-    "title": "US and China agree to extend trade truce by six months",
-    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "published": "2026-12-24T04:50:47+00:00",
-    "score": 2.634,
+    "score": 1.707,
     "hot": false,
     "new": false
    }
@@ -736,10 +738,9 @@
  ],
  "highlights": [
   "Coal up 8.3%",
-  "Platinum up 3.2%",
-  "Brent crude down 3.1%",
-  "Palladium up 3.1%",
-  "Breaking: US and China agree to extend trade truce by another six months"
+  "Brent crude down 2.6%",
+  "Platinum up 2.4%",
+  "Palladium up 2.3%"
  ],
  "status": {
   "sarb": "ok",

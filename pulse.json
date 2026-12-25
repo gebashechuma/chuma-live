@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T10:18:52+00:00",
+ "updated_at": "2026-12-25T17:40:47+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -131,7 +131,7 @@
      17.78,
      17.7337
     ],
-    "as_of": "2026-12-25T10:00:31+00:00",
+    "as_of": "2026-12-25T17:00:31+00:00",
     "source": "Yahoo Finance",
     "official": 17.7528
    },
@@ -139,8 +139,8 @@
     "key": "eurzar",
     "label": "EUR/ZAR",
     "unit": "",
-    "value": 18.9727,
-    "change_pct": -0.06,
+    "value": 18.968,
+    "change_pct": -0.09,
     "spark": [
      19.2282,
      19.211,
@@ -163,9 +163,9 @@
      18.9489,
      19.034,
      18.9845,
-     18.9727
+     18.968
     ],
-    "as_of": "2026-12-25T10:18:08+00:00",
+    "as_of": "2026-12-25T17:00:01+00:00",
     "source": "Yahoo Finance",
     "official": 18.9556
    },
@@ -173,8 +173,8 @@
     "key": "gbpzar",
     "label": "GBP/ZAR",
     "unit": "",
-    "value": 22.6609,
-    "change_pct": -0.08,
+    "value": 22.6671,
+    "change_pct": -0.05,
     "spark": [
      23.0007,
      22.9628,
@@ -197,9 +197,9 @@
      22.6283,
      22.7646,
      22.6789,
-     22.6609
+     22.6671
     ],
-    "as_of": "2026-12-25T10:18:08+00:00",
+    "as_of": "2026-12-25T17:30:11+00:00",
     "source": "Yahoo Finance",
     "official": 22.6588
    },
@@ -207,8 +207,8 @@
     "key": "cnyzar",
     "label": "CNY/ZAR",
     "unit": "",
-    "value": 2.6545,
-    "change_pct": 0.12,
+    "value": 2.6533,
+    "change_pct": 0.07,
     "spark": [
      2.6326,
      2.6278,
@@ -231,9 +231,9 @@
      2.641,
      2.652,
      2.6514,
-     2.6545
+     2.6533
     ],
-    "as_of": "2026-12-25T10:18:08+00:00",
+    "as_of": "2026-12-25T17:30:11+00:00",
     "source": "Yahoo Finance"
    }
   ],
@@ -581,18 +581,8 @@
     "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
     "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
     "source": "News24 Business",
-    "published": "2026-12-25T10:18:53.855517+00:00",
+    "published": "2026-12-25T17:40:48.783274+00:00",
     "score": 3.3,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "South Africa’s seven colours meal rises 3.5% to R1 012.53",
-    "summary": "The basket rises from R978.46 in 2025, but remains below the latest annual inflation rate of 5.2%.",
-    "link": "https://www.moneyweb.co.za/news/south-africa/heres-how-the-cost-of-a-christmas-lunch-has-gone-up/",
-    "source": "Moneyweb",
-    "published": "2026-12-25T02:00:15+00:00",
-    "score": 2.208,
     "hot": false,
     "new": false
    },
@@ -601,7 +591,7 @@
     "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
     "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
     "source": "News24 Business",
-    "published": "2026-12-25T10:18:53.855517+00:00",
+    "published": "2026-12-25T17:40:48.783274+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -611,8 +601,18 @@
     "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
     "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
     "source": "News24 Business",
-    "published": "2026-12-25T10:18:53.855517+00:00",
+    "published": "2026-12-25T17:40:48.783274+00:00",
     "score": 2.2,
+    "hot": false,
+    "new": false
+   },
+   {
+    "title": "South Africa’s seven colours meal rises 3.5% to R1 012.53",
+    "summary": "The basket rises from R978.46 in 2025, but remains below the latest annual inflation rate of 5.2%.",
+    "link": "https://www.moneyweb.co.za/news/south-africa/heres-how-the-cost-of-a-christmas-lunch-has-gone-up/",
+    "source": "Moneyweb",
+    "published": "2026-12-25T02:00:15+00:00",
+    "score": 1.432,
     "hot": false,
     "new": false
    },
@@ -622,7 +622,7 @@
     "link": "https://www.dailymaverick.co.za/article/2026-12-24-us-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/",
     "source": "Daily Maverick",
     "published": "2026-12-24T15:23:54+00:00",
-    "score": 1.972,
+    "score": 1.279,
     "hot": false,
     "new": false
    },
@@ -632,7 +632,7 @@
     "link": "https://www.moneyweb.co.za/mymoney/moneyweb-personal-finance/dont-go-broke-proving-you-love-your-family/",
     "source": "Moneyweb",
     "published": "2026-12-24T22:45:25+00:00",
-    "score": 1.216,
+    "score": 0.788,
     "hot": false,
     "new": false
    }
@@ -644,9 +644,9 @@
     "link": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
     "source": "Al Jazeera",
     "published": "2026-12-25T08:15:01+00:00",
-    "score": 4.782,
+    "score": 3.101,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit",
@@ -654,19 +654,9 @@
     "link": "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-25T05:00:09+00:00",
-    "score": 2.634,
+    "score": 1.708,
     "hot": false,
-    "new": true
-   },
-   {
-    "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
-    "summary": "Beijing's embassy warns of 'resolute countermeasures' as Trump says he will sign a bill curbing AI chip sales to China.",
-    "link": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-25T04:52:42+00:00",
-    "score": 1.961,
-    "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "Trump set to impose export controls on AI chips to China",
@@ -674,7 +664,7 @@
     "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-24T22:09:34+00:00",
-    "score": 1.761,
+    "score": 1.142,
     "hot": false,
     "new": false
    },
@@ -684,7 +674,7 @@
     "link": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip",
     "source": "NPR Economy",
     "published": "2026-12-23T23:27:39+00:00",
-    "score": 1.673,
+    "score": 1.085,
     "hot": false,
     "new": false
    },
@@ -694,9 +684,19 @@
     "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-24T15:28:06+00:00",
-    "score": 1.584,
+    "score": 1.027,
     "hot": false,
     "new": false
+   },
+   {
+    "title": "US and China agree 6-month extension to trade truce",
+    "summary": "Treasury secretary Scott Bessent says two nations agree to move Busan Agreement expiration to July",
+    "link": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-24T05:28:15+00:00",
+    "score": 0.856,
+    "hot": false,
+    "new": true
    }
   ]
  },

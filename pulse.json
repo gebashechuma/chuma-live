@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T22:47:11+00:00",
+ "updated_at": "2026-12-25T03:00:32+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -106,9 +106,8 @@
     "label": "USD/ZAR",
     "unit": "",
     "value": 17.7335,
-    "change_pct": -0.33,
+    "change_pct": -0.26,
     "spark": [
-     17.5401,
      17.5449,
      17.5217,
      17.3475,
@@ -129,9 +128,10 @@
      17.7595,
      17.7105,
      17.7924,
+     17.78,
      17.7335
     ],
-    "as_of": "2026-12-24T22:09:41+00:00",
+    "as_of": "2026-12-25T00:17:22+00:00",
     "source": "Yahoo Finance",
     "official": 17.7528
    },
@@ -139,10 +139,9 @@
     "key": "eurzar",
     "label": "EUR/ZAR",
     "unit": "",
-    "value": 18.985,
-    "change_pct": -0.26,
+    "value": 18.9832,
+    "change_pct": -0.01,
     "spark": [
-     19.2201,
      19.2282,
      19.211,
      18.9497,
@@ -163,9 +162,10 @@
      18.9379,
      18.9489,
      19.034,
-     18.985
+     18.9845,
+     18.9832
     ],
-    "as_of": "2026-12-24T22:38:10+00:00",
+    "as_of": "2026-12-25T00:46:08+00:00",
     "source": "Yahoo Finance",
     "official": 18.9556
    },
@@ -173,10 +173,9 @@
     "key": "gbpzar",
     "label": "GBP/ZAR",
     "unit": "",
-    "value": 22.6485,
-    "change_pct": -0.51,
+    "value": 22.6348,
+    "change_pct": -0.19,
     "spark": [
-     22.9958,
      23.0007,
      22.9628,
      22.7166,
@@ -197,9 +196,10 @@
      22.6686,
      22.6283,
      22.7646,
-     22.6485
+     22.6789,
+     22.6348
     ],
-    "as_of": "2026-12-24T22:27:10+00:00",
+    "as_of": "2026-12-25T00:45:08+00:00",
     "source": "Yahoo Finance",
     "official": 22.6588
    },
@@ -207,10 +207,9 @@
     "key": "cnyzar",
     "label": "CNY/ZAR",
     "unit": "",
-    "value": 2.6533,
-    "change_pct": 0.05,
+    "value": 2.6556,
+    "change_pct": 0.16,
     "spark": [
-     2.6307,
      2.6326,
      2.6278,
      2.6007,
@@ -231,9 +230,10 @@
      2.6483,
      2.641,
      2.652,
-     2.6533
+     2.6514,
+     2.6556
     ],
-    "as_of": "2026-12-24T22:02:10+00:00",
+    "as_of": "2026-12-25T00:46:08+00:00",
     "source": "Yahoo Finance"
    }
   ],
@@ -415,7 +415,7 @@
     "label": "JSE All Share",
     "unit": "",
     "value": 111711.46,
-    "change_pct": 1.73,
+    "change_pct": 0.72,
     "spark": [
      106216.6,
      104748.3,
@@ -437,7 +437,8 @@
      108239.9,
      109436.2,
      109810.7,
-     110908.9
+     110908.9,
+     111711.5
     ],
     "as_of": "2026-12-24T10:06:19+00:00",
     "source": "Yahoo Finance"
@@ -535,7 +536,7 @@
      106.37,
      106.064
     ],
-    "as_of": "2026-12-24T22:36:55+00:00",
+    "as_of": "2026-12-24T23:04:34+00:00",
     "source": "Yahoo Finance"
    },
    {
@@ -576,32 +577,32 @@
  "news": {
   "local": [
    {
-    "title": "BRIEF REPRIEVE: US, China agree to extend trade truce for 6 months despite chip tensions",
-    "summary": "A six-month extension of the US-China trade truce buys breathing room on tariffs and critical minerals, but Beijing is already weighing fresh rare earth export curbs – including an outright ban – if Donald Trump signs sweeping…",
-    "link": "https://www.dailymaverick.co.za/article/2026-12-24-us-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/",
-    "source": "Daily Maverick",
-    "published": "2026-12-24T15:23:54+00:00",
-    "score": 3.885,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "US and China agree to extend trade truce by another six months",
-    "summary": "The extension 'avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries,' Treasury Secretary Scott Bessent said on X.",
-    "link": "https://www.moneyweb.co.za/news/international/us-and-china-agree-to-extend-trade-truce-by-another-six-months/",
+    "title": "South Africa’s seven colours meal rises 3.5% to R1 012.53",
+    "summary": "The basket rises from R978.46 in 2025, but remains below the latest annual inflation rate of 5.2%.",
+    "link": "https://www.moneyweb.co.za/news/south-africa/heres-how-the-cost-of-a-christmas-lunch-has-gone-up/",
     "source": "Moneyweb",
-    "published": "2026-12-24T07:30:22+00:00",
-    "score": 3.419,
+    "published": "2026-12-25T02:00:15+00:00",
+    "score": 3.393,
     "hot": false,
-    "new": false
+    "new": true
    },
    {
     "title": "News24 | Greylisting review: Treasury gives grim rating of SA crime fighters",
     "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
     "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
     "source": "News24 Business",
-    "published": "2026-12-24T22:47:12.486638+00:00",
+    "published": "2026-12-25T03:00:33.378411+00:00",
     "score": 3.3,
+    "hot": false,
+    "new": false
+   },
+   {
+    "title": "BRIEF REPRIEVE: US, China agree to extend trade truce for 6 months despite chip tensions",
+    "summary": "A six-month extension of the US-China trade truce buys breathing room on tariffs and critical minerals, but Beijing is already weighing fresh rare earth export curbs – including an outright ban – if Donald Trump signs sweeping…",
+    "link": "https://www.dailymaverick.co.za/article/2026-12-24-us-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/",
+    "source": "Daily Maverick",
+    "published": "2026-12-24T15:23:54+00:00",
+    "score": 3.031,
     "hot": false,
     "new": false
    },
@@ -610,7 +611,7 @@
     "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
     "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
     "source": "News24 Business",
-    "published": "2026-12-24T22:47:12.486638+00:00",
+    "published": "2026-12-25T03:00:33.378411+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -620,30 +621,40 @@
     "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
     "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
     "source": "News24 Business",
-    "published": "2026-12-24T22:47:12.486638+00:00",
+    "published": "2026-12-25T03:00:33.378411+00:00",
     "score": 2.2,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
-    "title": "Pepkor security breach exposes data of 1.57 million customers",
-    "summary": "Pepkor Holdings owns several retail brands in South Africa, including PEP, Ackermans, Tekkie Town, Dunns and HiFi Corp",
-    "link": "https://www.citizen.co.za/news/pepkor-security-breach-exposes-data-of-1-57-million-customers/",
-    "source": "The Citizen",
-    "published": "2026-12-24T14:15:25+00:00",
-    "score": 1.816,
+    "title": "Don’t go broke proving you love your family",
+    "summary": "Consumers warned against discounts that lead to debt they cannot afford.",
+    "link": "https://www.moneyweb.co.za/mymoney/moneyweb-personal-finance/dont-go-broke-proving-you-love-your-family/",
+    "source": "Moneyweb",
+    "published": "2026-12-24T22:45:25+00:00",
+    "score": 1.869,
     "hot": false,
-    "new": false
+    "new": true
    }
   ],
   "international": [
+   {
+    "title": "Trump set to impose export controls on AI chips to China",
+    "summary": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
+    "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-24T22:09:34+00:00",
+    "score": 2.706,
+    "hot": false,
+    "new": true
+   },
    {
     "title": "Despite higher inflation than expected, experts say economy is growing at healthy clip",
     "summary": "A new report shows inflation in November was somewhat hotter than forecasters had expected. The Federal Reserve is expected to respond by raising interest rates again next month.",
     "link": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip",
     "source": "NPR Economy",
     "published": "2026-12-23T23:27:39+00:00",
-    "score": 3.296,
+    "score": 2.571,
     "hot": false,
     "new": false
    },
@@ -653,7 +664,7 @@
     "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-24T15:28:06+00:00",
-    "score": 3.121,
+    "score": 2.434,
     "hot": false,
     "new": false
    },
@@ -663,27 +674,17 @@
     "link": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-24T05:28:15+00:00",
-    "score": 2.6,
+    "score": 2.028,
     "hot": false,
     "new": false
    },
    {
-    "title": "What’s behind the record $1 trillion US holiday shopping spree?",
+    "title": "What’s behind the $1 trillion US holiday shopping spree?",
     "summary": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
     "link": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
     "source": "Al Jazeera",
     "published": "2026-12-24T22:08:21+00:00",
-    "score": 2.599,
-    "hot": false,
-    "new": true
-   },
-   {
-    "title": "Can India challenge China’s manufacturing dominance?",
-    "summary": "India's trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain.",
-    "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-24T17:00:00+00:00",
-    "score": 2.561,
+    "score": 2.027,
     "hot": false,
     "new": false
    },
@@ -693,7 +694,7 @@
     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-24T14:25:11+00:00",
-    "score": 2.201,
+    "score": 1.717,
     "hot": false,
     "new": false
    }
@@ -760,6 +761,6 @@
   "news:Al Jazeera": "ok",
   "news:Financial Times": "ok",
   "sarb_news": "ok",
-  "substack": "ok"
+  "substack": "error: 403 Client Error: Forbidden for url: https://chumagebashe.substack.com/feed"
  }
 }

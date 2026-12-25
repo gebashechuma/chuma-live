@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T17:40:47+00:00",
+ "updated_at": "2026-12-25T22:47:03+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -131,7 +131,7 @@
      17.78,
      17.7337
     ],
-    "as_of": "2026-12-25T17:00:31+00:00",
+    "as_of": "2026-12-25T22:01:01+00:00",
     "source": "Yahoo Finance",
     "official": 17.7528
    },
@@ -139,8 +139,8 @@
     "key": "eurzar",
     "label": "EUR/ZAR",
     "unit": "",
-    "value": 18.968,
-    "change_pct": -0.09,
+    "value": 18.9727,
+    "change_pct": -0.06,
     "spark": [
      19.2282,
      19.211,
@@ -163,9 +163,9 @@
      18.9489,
      19.034,
      18.9845,
-     18.968
+     18.9727
     ],
-    "as_of": "2026-12-25T17:00:01+00:00",
+    "as_of": "2026-12-25T22:28:10+00:00",
     "source": "Yahoo Finance",
     "official": 18.9556
    },
@@ -199,7 +199,7 @@
      22.6789,
      22.6671
     ],
-    "as_of": "2026-12-25T17:30:11+00:00",
+    "as_of": "2026-12-25T22:30:10+00:00",
     "source": "Yahoo Finance",
     "official": 22.6588
    },
@@ -207,8 +207,8 @@
     "key": "cnyzar",
     "label": "CNY/ZAR",
     "unit": "",
-    "value": 2.6533,
-    "change_pct": 0.07,
+    "value": 2.6529,
+    "change_pct": 0.06,
     "spark": [
      2.6326,
      2.6278,
@@ -231,9 +231,9 @@
      2.641,
      2.652,
      2.6514,
-     2.6533
+     2.6529
     ],
-    "as_of": "2026-12-25T17:30:11+00:00",
+    "as_of": "2026-12-25T22:02:10+00:00",
     "source": "Yahoo Finance"
    }
   ],
@@ -581,7 +581,7 @@
     "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
     "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
     "source": "News24 Business",
-    "published": "2026-12-25T17:40:48.783274+00:00",
+    "published": "2026-12-25T22:47:04.906342+00:00",
     "score": 3.3,
     "hot": false,
     "new": false
@@ -591,7 +591,7 @@
     "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
     "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
     "source": "News24 Business",
-    "published": "2026-12-25T17:40:48.783274+00:00",
+    "published": "2026-12-25T22:47:04.906342+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -601,7 +601,7 @@
     "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
     "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
     "source": "News24 Business",
-    "published": "2026-12-25T17:40:48.783274+00:00",
+    "published": "2026-12-25T22:47:04.906342+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -612,7 +612,7 @@
     "link": "https://www.moneyweb.co.za/news/south-africa/heres-how-the-cost-of-a-christmas-lunch-has-gone-up/",
     "source": "Moneyweb",
     "published": "2026-12-25T02:00:15+00:00",
-    "score": 1.432,
+    "score": 1.06,
     "hot": false,
     "new": false
    },
@@ -622,7 +622,7 @@
     "link": "https://www.dailymaverick.co.za/article/2026-12-24-us-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/",
     "source": "Daily Maverick",
     "published": "2026-12-24T15:23:54+00:00",
-    "score": 1.279,
+    "score": 0.947,
     "hot": false,
     "new": false
    },
@@ -632,19 +632,29 @@
     "link": "https://www.moneyweb.co.za/mymoney/moneyweb-personal-finance/dont-go-broke-proving-you-love-your-family/",
     "source": "Moneyweb",
     "published": "2026-12-24T22:45:25+00:00",
-    "score": 0.788,
+    "score": 0.584,
     "hot": false,
     "new": false
    }
   ],
   "international": [
    {
-    "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
-    "summary": "The IMF’s punitive lending fees deepen austerity, harm public services and fuel repression in indebted countries.",
-    "link": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-25T08:15:01+00:00",
-    "score": 3.101,
+    "title": "China warns of global economic chaos over US chip law",
+    "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+    "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-25T14:01:20+00:00",
+    "score": 2.867,
+    "hot": false,
+    "new": true
+   },
+   {
+    "title": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
+    "summary": "Beijing’s commerce ministry responds to Donald Trump’s decision to sign curbs despite trade truce",
+    "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-25T18:18:55+00:00",
+    "score": 2.768,
     "hot": false,
     "new": false
    },
@@ -654,17 +664,7 @@
     "link": "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-25T05:00:09+00:00",
-    "score": 1.708,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "Trump set to impose export controls on AI chips to China",
-    "summary": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
-    "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-24T22:09:34+00:00",
-    "score": 1.142,
+    "score": 1.265,
     "hot": false,
     "new": false
    },
@@ -674,7 +674,7 @@
     "link": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip",
     "source": "NPR Economy",
     "published": "2026-12-23T23:27:39+00:00",
-    "score": 1.085,
+    "score": 0.803,
     "hot": false,
     "new": false
    },
@@ -684,7 +684,7 @@
     "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-24T15:28:06+00:00",
-    "score": 1.027,
+    "score": 0.761,
     "hot": false,
     "new": false
    },
@@ -694,9 +694,9 @@
     "link": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-24T05:28:15+00:00",
-    "score": 0.856,
+    "score": 0.634,
     "hot": false,
-    "new": true
+    "new": false
    }
   ]
  },

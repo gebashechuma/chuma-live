@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T22:47:03+00:00",
+ "updated_at": "2026-12-26T02:55:46+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -131,7 +131,7 @@
      17.78,
      17.7337
     ],
-    "as_of": "2026-12-25T22:01:01+00:00",
+    "as_of": "2026-12-26T00:00:01+00:00",
     "source": "Yahoo Finance",
     "official": 17.7528
    },
@@ -140,8 +140,9 @@
     "label": "EUR/ZAR",
     "unit": "",
     "value": 18.9727,
-    "change_pct": -0.06,
+    "change_pct": -0.32,
     "spark": [
+     19.2201,
      19.2282,
      19.211,
      18.9497,
@@ -162,8 +163,7 @@
      18.9379,
      18.9489,
      19.034,
-     18.9845,
-     18.9727
+     18.9845
     ],
     "as_of": "2026-12-25T22:28:10+00:00",
     "source": "Yahoo Finance",
@@ -199,7 +199,7 @@
      22.6789,
      22.6671
     ],
-    "as_of": "2026-12-25T22:30:10+00:00",
+    "as_of": "2026-12-26T00:27:07+00:00",
     "source": "Yahoo Finance",
     "official": 22.6588
    },
@@ -208,8 +208,9 @@
     "label": "CNY/ZAR",
     "unit": "",
     "value": 2.6529,
-    "change_pct": 0.06,
+    "change_pct": 0.03,
     "spark": [
+     2.6307,
      2.6326,
      2.6278,
      2.6007,
@@ -230,8 +231,7 @@
      2.6483,
      2.641,
      2.652,
-     2.6514,
-     2.6529
+     2.6514
     ],
     "as_of": "2026-12-25T22:02:10+00:00",
     "source": "Yahoo Finance"
@@ -581,7 +581,7 @@
     "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
     "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
     "source": "News24 Business",
-    "published": "2026-12-25T22:47:04.906342+00:00",
+    "published": "2026-12-26T02:55:47.579674+00:00",
     "score": 3.3,
     "hot": false,
     "new": false
@@ -591,7 +591,7 @@
     "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
     "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
     "source": "News24 Business",
-    "published": "2026-12-25T22:47:04.906342+00:00",
+    "published": "2026-12-26T02:55:47.579674+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -601,7 +601,7 @@
     "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
     "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
     "source": "News24 Business",
-    "published": "2026-12-25T22:47:04.906342+00:00",
+    "published": "2026-12-26T02:55:47.579674+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -612,7 +612,7 @@
     "link": "https://www.moneyweb.co.za/news/south-africa/heres-how-the-cost-of-a-christmas-lunch-has-gone-up/",
     "source": "Moneyweb",
     "published": "2026-12-25T02:00:15+00:00",
-    "score": 1.06,
+    "score": 0.831,
     "hot": false,
     "new": false
    },
@@ -622,7 +622,7 @@
     "link": "https://www.dailymaverick.co.za/article/2026-12-24-us-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/",
     "source": "Daily Maverick",
     "published": "2026-12-24T15:23:54+00:00",
-    "score": 0.947,
+    "score": 0.742,
     "hot": false,
     "new": false
    },
@@ -632,7 +632,7 @@
     "link": "https://www.moneyweb.co.za/mymoney/moneyweb-personal-finance/dont-go-broke-proving-you-love-your-family/",
     "source": "Moneyweb",
     "published": "2026-12-24T22:45:25+00:00",
-    "score": 0.584,
+    "score": 0.458,
     "hot": false,
     "new": false
    }
@@ -644,9 +644,9 @@
     "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-25T14:01:20+00:00",
-    "score": 2.867,
+    "score": 2.246,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
@@ -654,7 +654,7 @@
     "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-25T18:18:55+00:00",
-    "score": 2.768,
+    "score": 2.169,
     "hot": false,
     "new": false
    },
@@ -664,7 +664,7 @@
     "link": "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-25T05:00:09+00:00",
-    "score": 1.265,
+    "score": 0.991,
     "hot": false,
     "new": false
    },
@@ -674,7 +674,7 @@
     "link": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip",
     "source": "NPR Economy",
     "published": "2026-12-23T23:27:39+00:00",
-    "score": 0.803,
+    "score": 0.63,
     "hot": false,
     "new": false
    },
@@ -684,7 +684,7 @@
     "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-24T15:28:06+00:00",
-    "score": 0.761,
+    "score": 0.596,
     "hot": false,
     "new": false
    },
@@ -694,7 +694,7 @@
     "link": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-24T05:28:15+00:00",
-    "score": 0.634,
+    "score": 0.497,
     "hot": false,
     "new": false
    }

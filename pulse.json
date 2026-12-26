@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T09:45:48+00:00",
+ "updated_at": "2026-12-26T16:16:44+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -581,7 +581,7 @@
     "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
     "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
     "source": "News24 Business",
-    "published": "2026-12-26T09:45:49.553153+00:00",
+    "published": "2026-12-26T16:16:45.975925+00:00",
     "score": 3.3,
     "hot": false,
     "new": false
@@ -591,7 +591,7 @@
     "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
     "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
     "source": "News24 Business",
-    "published": "2026-12-26T09:45:49.553153+00:00",
+    "published": "2026-12-26T16:16:45.975925+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -601,7 +601,7 @@
     "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
     "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
     "source": "News24 Business",
-    "published": "2026-12-26T09:45:49.553153+00:00",
+    "published": "2026-12-26T16:16:45.975925+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -612,7 +612,7 @@
     "link": "https://www.moneyweb.co.za/news/south-africa/heres-how-the-cost-of-a-christmas-lunch-has-gone-up/",
     "source": "Moneyweb",
     "published": "2026-12-25T02:00:15+00:00",
-    "score": 0.556,
+    "score": 0.379,
     "hot": false,
     "new": false
    },
@@ -622,7 +622,7 @@
     "link": "https://www.dailymaverick.co.za/article/2026-12-24-us-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/",
     "source": "Daily Maverick",
     "published": "2026-12-24T15:23:54+00:00",
-    "score": 0.496,
+    "score": 0.338,
     "hot": false,
     "new": false
    },
@@ -632,20 +632,20 @@
     "link": "https://www.moneyweb.co.za/mymoney/moneyweb-personal-finance/dont-go-broke-proving-you-love-your-family/",
     "source": "Moneyweb",
     "published": "2026-12-24T22:45:25+00:00",
-    "score": 0.306,
+    "score": 0.209,
     "hot": false,
     "new": false
    }
   ],
   "international": [
    {
-    "title": "War and inflation define uncertain future prospects for Iranians",
-    "summary": "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.",
-    "link": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-26T06:26:45+00:00",
-    "score": 2.962,
-    "hot": false,
+    "title": "Global real house prices suffer longest losing streak since 2008",
+    "summary": "Rises in interest rates and strains on household budgets have put pressure on property markets in many economies",
+    "link": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-26T14:00:09+00:00",
+    "score": 8.397,
+    "hot": true,
     "new": true
    },
    {
@@ -654,9 +654,9 @@
     "link": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-26T05:00:10+00:00",
-    "score": 1.814,
+    "score": 1.236,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "China warns of global economic chaos over US chip law",
@@ -664,7 +664,7 @@
     "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-25T14:01:20+00:00",
-    "score": 1.503,
+    "score": 1.024,
     "hot": false,
     "new": false
    },
@@ -674,17 +674,7 @@
     "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-25T18:18:55+00:00",
-    "score": 1.451,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit",
-    "summary": "Manufacturer Victorinox is struggling with US import tariffs of almost 30% on its Swiss-made knives",
-    "link": "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-25T05:00:09+00:00",
-    "score": 0.663,
+    "score": 0.989,
     "hot": false,
     "new": false
    },
@@ -694,9 +684,19 @@
     "link": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip",
     "source": "NPR Economy",
     "published": "2026-12-23T23:27:39+00:00",
-    "score": 0.421,
+    "score": 0.287,
     "hot": false,
     "new": false
+   },
+   {
+    "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+    "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+    "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-24T15:28:06+00:00",
+    "score": 0.272,
+    "hot": false,
+    "new": true
    }
   ]
  },
@@ -732,7 +732,8 @@
   "Coal up 8.3%",
   "Brent crude down 2.7%",
   "Platinum up 2.6%",
-  "Palladium up 2.4%"
+  "Palladium up 2.4%",
+  "Breaking: Global real house prices suffer longest losing streak since 2008"
  ],
  "status": {
   "sarb": "ok",

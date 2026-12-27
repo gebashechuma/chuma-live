@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T14:29:34+00:00",
+ "updated_at": "2026-12-27T19:39:41+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -105,7 +105,7 @@
     "key": "usdzar",
     "label": "USD/ZAR",
     "unit": "",
-    "value": 17.7337,
+    "value": 17.7335,
     "change_pct": -0.26,
     "spark": [
      17.5449,
@@ -129,9 +129,9 @@
      17.7105,
      17.7924,
      17.78,
-     17.7337
+     17.7335
     ],
-    "as_of": "2026-12-27T05:20:14+00:00",
+    "as_of": "2026-12-27T18:00:01+00:00",
     "source": "Yahoo Finance",
     "official": 17.7528
    },
@@ -165,7 +165,7 @@
      18.9845,
      18.968
     ],
-    "as_of": "2026-12-27T05:20:14+00:00",
+    "as_of": "2026-12-27T18:00:01+00:00",
     "source": "Yahoo Finance",
     "official": 18.9556
    },
@@ -173,8 +173,8 @@
     "key": "gbpzar",
     "label": "GBP/ZAR",
     "unit": "",
-    "value": 22.6671,
-    "change_pct": -0.05,
+    "value": 22.65,
+    "change_pct": -0.13,
     "spark": [
      23.0007,
      22.9628,
@@ -197,9 +197,9 @@
      22.6283,
      22.7646,
      22.6789,
-     22.6671
+     22.65
     ],
-    "as_of": "2026-12-27T05:49:45+00:00",
+    "as_of": "2026-12-27T18:28:42+00:00",
     "source": "Yahoo Finance",
     "official": 22.6588
    },
@@ -207,7 +207,7 @@
     "key": "cnyzar",
     "label": "CNY/ZAR",
     "unit": "",
-    "value": 2.6546,
+    "value": 2.6547,
     "change_pct": 0.12,
     "spark": [
      2.6326,
@@ -231,9 +231,9 @@
      2.641,
      2.652,
      2.6514,
-     2.6546
+     2.6547
     ],
-    "as_of": "2026-12-27T03:49:43+00:00",
+    "as_of": "2026-12-27T17:55:41+00:00",
     "source": "Yahoo Finance"
    }
   ],
@@ -575,7 +575,7 @@
     "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
     "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
     "source": "News24 Business",
-    "published": "2026-12-27T14:29:35.512539+00:00",
+    "published": "2026-12-27T19:39:43.235998+00:00",
     "score": 3.3,
     "hot": false,
     "new": false
@@ -585,7 +585,7 @@
     "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
     "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
     "source": "News24 Business",
-    "published": "2026-12-27T14:29:35.512539+00:00",
+    "published": "2026-12-27T19:39:43.235998+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -595,7 +595,7 @@
     "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
     "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
     "source": "News24 Business",
-    "published": "2026-12-27T14:29:35.512539+00:00",
+    "published": "2026-12-27T19:39:43.235998+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -606,7 +606,7 @@
     "link": "https://www.moneyweb.co.za/news/international/thailands-tourism-comeback-slips-further-out-of-reach/",
     "source": "Moneyweb",
     "published": "2026-12-26T22:55:19+00:00",
-    "score": 0.96,
+    "score": 0.709,
     "hot": false,
     "new": false
    },
@@ -616,29 +616,29 @@
     "link": "https://www.moneyweb.co.za/news/south-africa/heres-how-the-cost-of-a-christmas-lunch-has-gone-up/",
     "source": "Moneyweb",
     "published": "2026-12-25T02:00:15+00:00",
-    "score": 0.103,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "BRIEF REPRIEVE: US, China agree to extend trade truce for 6 months despite chip tensions",
-    "summary": "A six-month extension of the US-China trade truce buys breathing room on tariffs and critical minerals, but Beijing is already weighing fresh rare earth export curbs – including an outright ban – if Donald Trump signs sweeping…",
-    "link": "https://www.dailymaverick.co.za/article/2026-12-24-us-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/",
-    "source": "Daily Maverick",
-    "published": "2026-12-24T15:23:54+00:00",
-    "score": 0.092,
+    "score": 0.076,
     "hot": false,
     "new": false
    }
   ],
   "international": [
    {
+    "title": "Wartime budget leaves Iranian workers facing runaway inflation",
+    "summary": "Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
+    "link": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-27T17:54:48+00:00",
+    "score": 4.872,
+    "hot": false,
+    "new": true
+   },
+   {
     "title": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
     "summary": "Economists polled by the FT cite a potential sovereign debt crisis among Pablo Hernández de Cos’s biggest challenges when he takes the helm in February",
     "link": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-27T05:00:20+00:00",
-    "score": 4.807,
+    "score": 3.547,
     "hot": false,
     "new": false
    },
@@ -648,7 +648,7 @@
     "link": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-26T14:00:09+00:00",
-    "score": 2.273,
+    "score": 1.677,
     "hot": false,
     "new": false
    },
@@ -658,9 +658,9 @@
     "link": "https://www.npr.org/2026/12/27/nx-s1-6078224/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026",
     "source": "NPR Economy",
     "published": "2026-12-27T13:09:44+00:00",
-    "score": 1.849,
+    "score": 1.365,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "Mexico’s drive to build a chip sector on back of AI boom",
@@ -668,7 +668,7 @@
     "link": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-26T05:00:10+00:00",
-    "score": 0.335,
+    "score": 0.247,
     "hot": false,
     "new": false
    },
@@ -678,17 +678,7 @@
     "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-25T14:01:20+00:00",
-    "score": 0.277,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-    "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-    "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "published": "2026-12-24T15:28:06+00:00",
-    "score": 0.074,
+    "score": 0.205,
     "hot": false,
     "new": false
    }
@@ -755,6 +745,6 @@
   "news:Al Jazeera": "ok",
   "news:Financial Times": "ok",
   "sarb_news": "ok",
-  "substack": "ok"
+  "substack": "error: 403 Client Error: Forbidden for url: https://chumagebashe.substack.com/feed"
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T07:05:08+00:00",
+ "updated_at": "2026-12-27T14:29:34+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -575,7 +575,7 @@
     "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
     "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
     "source": "News24 Business",
-    "published": "2026-12-27T07:05:09.922594+00:00",
+    "published": "2026-12-27T14:29:35.512539+00:00",
     "score": 3.3,
     "hot": false,
     "new": false
@@ -585,7 +585,7 @@
     "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
     "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
     "source": "News24 Business",
-    "published": "2026-12-27T07:05:09.922594+00:00",
+    "published": "2026-12-27T14:29:35.512539+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -595,7 +595,7 @@
     "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
     "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
     "source": "News24 Business",
-    "published": "2026-12-27T07:05:09.922594+00:00",
+    "published": "2026-12-27T14:29:35.512539+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -606,7 +606,7 @@
     "link": "https://www.moneyweb.co.za/news/international/thailands-tourism-comeback-slips-further-out-of-reach/",
     "source": "Moneyweb",
     "published": "2026-12-26T22:55:19+00:00",
-    "score": 1.485,
+    "score": 0.96,
     "hot": false,
     "new": false
    },
@@ -616,7 +616,7 @@
     "link": "https://www.moneyweb.co.za/news/south-africa/heres-how-the-cost-of-a-christmas-lunch-has-gone-up/",
     "source": "Moneyweb",
     "published": "2026-12-25T02:00:15+00:00",
-    "score": 0.159,
+    "score": 0.103,
     "hot": false,
     "new": false
    },
@@ -626,7 +626,7 @@
     "link": "https://www.dailymaverick.co.za/article/2026-12-24-us-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/",
     "source": "Daily Maverick",
     "published": "2026-12-24T15:23:54+00:00",
-    "score": 0.142,
+    "score": 0.092,
     "hot": false,
     "new": false
    }
@@ -638,9 +638,9 @@
     "link": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-27T05:00:20+00:00",
-    "score": 7.432,
-    "hot": true,
-    "new": true
+    "score": 4.807,
+    "hot": false,
+    "new": false
    },
    {
     "title": "Global real house prices suffer longest losing streak since 2008",
@@ -648,9 +648,19 @@
     "link": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-26T14:00:09+00:00",
-    "score": 3.514,
+    "score": 2.273,
     "hot": false,
     "new": false
+   },
+   {
+    "title": "The price of oil and gas saw wild fluctuations in 2026",
+    "summary": "The price of oil was one of the biggest stories of the year when gas prices shot up after the U.S. and Israel attacked Iran. We recap the consequences of this in 2026, both political and economic.",
+    "link": "https://www.npr.org/2026/12/27/nx-s1-6078224/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026",
+    "source": "NPR Economy",
+    "published": "2026-12-27T13:09:44+00:00",
+    "score": 1.849,
+    "hot": false,
+    "new": true
    },
    {
     "title": "Mexico’s drive to build a chip sector on back of AI boom",
@@ -658,7 +668,7 @@
     "link": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-26T05:00:10+00:00",
-    "score": 0.517,
+    "score": 0.335,
     "hot": false,
     "new": false
    },
@@ -668,7 +678,7 @@
     "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-25T14:01:20+00:00",
-    "score": 0.429,
+    "score": 0.277,
     "hot": false,
     "new": false
    },
@@ -678,17 +688,7 @@
     "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-24T15:28:06+00:00",
-    "score": 0.114,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "US and China agree to extend trade truce by six months",
-    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "published": "2026-12-24T14:25:11+00:00",
-    "score": 0.08,
+    "score": 0.074,
     "hot": false,
     "new": false
    }
@@ -726,8 +726,7 @@
   "Coal up 8.3%",
   "Brent crude down 3.0%",
   "Platinum up 2.5%",
-  "Palladium up 2.2%",
-  "Breaking: New ECB president faces ‘baptism of fire’ over public debt and inflation"
+  "Palladium up 2.2%"
  ],
  "status": {
   "sarb": "ok",
@@ -756,6 +755,6 @@
   "news:Al Jazeera": "ok",
   "news:Financial Times": "ok",
   "sarb_news": "ok",
-  "substack": "error: 403 Client Error: Forbidden for url: https://chumagebashe.substack.com/feed"
+  "substack": "ok"
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T00:38:33+00:00",
+ "updated_at": "2026-12-27T07:05:08+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -131,7 +131,7 @@
      17.78,
      17.7337
     ],
-    "as_of": "2026-12-26T05:20:23+00:00",
+    "as_of": "2026-12-27T05:20:14+00:00",
     "source": "Yahoo Finance",
     "official": 17.7528
    },
@@ -165,7 +165,7 @@
      18.9845,
      18.968
     ],
-    "as_of": "2026-12-26T05:20:23+00:00",
+    "as_of": "2026-12-27T05:20:14+00:00",
     "source": "Yahoo Finance",
     "official": 18.9556
    },
@@ -199,7 +199,7 @@
      22.6789,
      22.6671
     ],
-    "as_of": "2026-12-26T05:49:42+00:00",
+    "as_of": "2026-12-27T05:49:45+00:00",
     "source": "Yahoo Finance",
     "official": 22.6588
    },
@@ -233,7 +233,7 @@
      2.6514,
      2.6546
     ],
-    "as_of": "2026-12-26T04:59:46+00:00",
+    "as_of": "2026-12-27T03:49:43+00:00",
     "source": "Yahoo Finance"
    }
   ],
@@ -242,10 +242,9 @@
     "key": "gold",
     "label": "Gold",
     "unit": "$/oz",
-    "value": 3646.7,
-    "change_pct": 0.78,
+    "value": 3651.5,
+    "change_pct": 0.91,
     "spark": [
-     3535.8,
      3639.6,
      3665.8,
      3627.7,
@@ -265,7 +264,7 @@
      3635.9,
      3607.3,
      3618.6,
-     3646.7
+     3651.5
     ],
     "as_of": "2026-12-24T18:44:57+00:00",
     "source": "Yahoo Finance"
@@ -277,7 +276,6 @@
     "value": 1377.6,
     "change_pct": 2.51,
     "spark": [
-     1241.4,
      1313.9,
      1300.1,
      1294.8,
@@ -297,7 +295,7 @@
      1316.2,
      1304.0,
      1343.9,
-     1378.9
+     1377.6
     ],
     "as_of": "2026-12-24T18:44:50+00:00",
     "source": "Yahoo Finance"
@@ -309,7 +307,6 @@
     "value": 928.0,
     "change_pct": 2.25,
     "spark": [
-     831.1,
      878.8,
      875.8,
      882.8,
@@ -329,7 +326,7 @@
      903.9,
      886.0,
      907.6,
-     920.6
+     928.0
     ],
     "as_of": "2026-12-24T18:44:55+00:00",
     "source": "Yahoo Finance"
@@ -341,7 +338,6 @@
     "value": 87.94,
     "change_pct": -2.99,
     "spark": [
-     94.61,
      95.44,
      95.66,
      94.79,
@@ -361,7 +357,7 @@
      90.61,
      93.9,
      90.65,
-     90.8
+     87.94
     ],
     "as_of": "2026-12-24T18:43:37+00:00",
     "source": "Yahoo Finance"
@@ -370,10 +366,9 @@
     "key": "copper",
     "label": "Copper",
     "unit": "$/lb",
-    "value": 5.5135,
-    "change_pct": 1.89,
+    "value": 5.5125,
+    "change_pct": 1.88,
     "spark": [
-     5.3325,
      5.517,
      5.462,
      5.504,
@@ -393,7 +388,7 @@
      5.416,
      5.3885,
      5.411,
-     5.455
+     5.5125
     ],
     "as_of": "2026-12-24T18:44:55+00:00",
     "source": "Yahoo Finance"
@@ -514,7 +509,6 @@
     "value": 106.124,
     "change_pct": -0.23,
     "spark": [
-     103.67,
      104.01,
      104.39,
      104.72,
@@ -581,7 +575,7 @@
     "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
     "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
     "source": "News24 Business",
-    "published": "2026-12-27T00:38:35.482179+00:00",
+    "published": "2026-12-27T07:05:09.922594+00:00",
     "score": 3.3,
     "hot": false,
     "new": false
@@ -591,7 +585,7 @@
     "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
     "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
     "source": "News24 Business",
-    "published": "2026-12-27T00:38:35.482179+00:00",
+    "published": "2026-12-27T07:05:09.922594+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -601,7 +595,7 @@
     "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
     "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
     "source": "News24 Business",
-    "published": "2026-12-27T00:38:35.482179+00:00",
+    "published": "2026-12-27T07:05:09.922594+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -612,9 +606,9 @@
     "link": "https://www.moneyweb.co.za/news/international/thailands-tourism-comeback-slips-further-out-of-reach/",
     "source": "Moneyweb",
     "published": "2026-12-26T22:55:19+00:00",
-    "score": 2.169,
+    "score": 1.485,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "South Africa’s seven colours meal rises 3.5% to R1 012.53",
@@ -622,7 +616,7 @@
     "link": "https://www.moneyweb.co.za/news/south-africa/heres-how-the-cost-of-a-christmas-lunch-has-gone-up/",
     "source": "Moneyweb",
     "published": "2026-12-25T02:00:15+00:00",
-    "score": 0.232,
+    "score": 0.159,
     "hot": false,
     "new": false
    },
@@ -632,19 +626,29 @@
     "link": "https://www.dailymaverick.co.za/article/2026-12-24-us-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/",
     "source": "Daily Maverick",
     "published": "2026-12-24T15:23:54+00:00",
-    "score": 0.207,
+    "score": 0.142,
     "hot": false,
     "new": false
    }
   ],
   "international": [
    {
+    "title": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
+    "summary": "Economists polled by the FT cite a potential sovereign debt crisis among Pablo Hernández de Cos’s biggest challenges when he takes the helm in February",
+    "link": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-27T05:00:20+00:00",
+    "score": 7.432,
+    "hot": true,
+    "new": true
+   },
+   {
     "title": "Global real house prices suffer longest losing streak since 2008",
     "summary": "Rises in interest rates and strains on household budgets have put pressure on property markets in many economies",
     "link": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-26T14:00:09+00:00",
-    "score": 5.134,
+    "score": 3.514,
     "hot": false,
     "new": false
    },
@@ -654,7 +658,7 @@
     "link": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-26T05:00:10+00:00",
-    "score": 0.756,
+    "score": 0.517,
     "hot": false,
     "new": false
    },
@@ -664,17 +668,7 @@
     "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-25T14:01:20+00:00",
-    "score": 0.626,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
-    "summary": "Beijing’s commerce ministry responds to Donald Trump’s decision to sign curbs despite trade truce",
-    "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-25T18:18:55+00:00",
-    "score": 0.605,
+    "score": 0.429,
     "hot": false,
     "new": false
    },
@@ -684,7 +678,7 @@
     "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-24T15:28:06+00:00",
-    "score": 0.166,
+    "score": 0.114,
     "hot": false,
     "new": false
    },
@@ -694,9 +688,9 @@
     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-24T14:25:11+00:00",
-    "score": 0.117,
+    "score": 0.08,
     "hot": false,
-    "new": true
+    "new": false
    }
   ]
  },
@@ -732,7 +726,8 @@
   "Coal up 8.3%",
   "Brent crude down 3.0%",
   "Platinum up 2.5%",
-  "Palladium up 2.2%"
+  "Palladium up 2.2%",
+  "Breaking: New ECB president faces ‘baptism of fire’ over public debt and inflation"
  ],
  "status": {
   "sarb": "ok",

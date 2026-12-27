@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T20:49:08+00:00",
+ "updated_at": "2026-12-27T00:38:33+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -511,8 +511,8 @@
     "key": "dxy",
     "label": "Dollar index",
     "unit": "",
-    "value": 106.064,
-    "change_pct": -0.29,
+    "value": 106.124,
+    "change_pct": -0.23,
     "spark": [
      103.67,
      104.01,
@@ -581,7 +581,7 @@
     "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
     "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
     "source": "News24 Business",
-    "published": "2026-12-26T20:49:09.353275+00:00",
+    "published": "2026-12-27T00:38:35.482179+00:00",
     "score": 3.3,
     "hot": false,
     "new": false
@@ -591,7 +591,7 @@
     "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
     "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
     "source": "News24 Business",
-    "published": "2026-12-26T20:49:09.353275+00:00",
+    "published": "2026-12-27T00:38:35.482179+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -601,10 +601,20 @@
     "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
     "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
     "source": "News24 Business",
-    "published": "2026-12-26T20:49:09.353275+00:00",
+    "published": "2026-12-27T00:38:35.482179+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
+   },
+   {
+    "title": "Thailand’s tourism comeback slips further out of reach",
+    "summary": "Weaker arrivals from China and Malaysia, two of the country’s biggest sources of tourists, along with travel disruptions linked to the Middle East conflict and growing competition from Vietnam, are contributing to the likely…",
+    "link": "https://www.moneyweb.co.za/news/international/thailands-tourism-comeback-slips-further-out-of-reach/",
+    "source": "Moneyweb",
+    "published": "2026-12-26T22:55:19+00:00",
+    "score": 2.169,
+    "hot": false,
+    "new": true
    },
    {
     "title": "South Africa’s seven colours meal rises 3.5% to R1 012.53",
@@ -612,7 +622,7 @@
     "link": "https://www.moneyweb.co.za/news/south-africa/heres-how-the-cost-of-a-christmas-lunch-has-gone-up/",
     "source": "Moneyweb",
     "published": "2026-12-25T02:00:15+00:00",
-    "score": 0.29,
+    "score": 0.232,
     "hot": false,
     "new": false
    },
@@ -622,17 +632,7 @@
     "link": "https://www.dailymaverick.co.za/article/2026-12-24-us-china-agree-to-extend-trade-truce-for-6-months-despite-chip-tensions/",
     "source": "Daily Maverick",
     "published": "2026-12-24T15:23:54+00:00",
-    "score": 0.259,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "Don’t go broke proving you love your family",
-    "summary": "Consumers warned against discounts that lead to debt they cannot afford.",
-    "link": "https://www.moneyweb.co.za/mymoney/moneyweb-personal-finance/dont-go-broke-proving-you-love-your-family/",
-    "source": "Moneyweb",
-    "published": "2026-12-24T22:45:25+00:00",
-    "score": 0.16,
+    "score": 0.207,
     "hot": false,
     "new": false
    }
@@ -644,7 +644,7 @@
     "link": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-26T14:00:09+00:00",
-    "score": 6.429,
+    "score": 5.134,
     "hot": false,
     "new": false
    },
@@ -654,7 +654,7 @@
     "link": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-26T05:00:10+00:00",
-    "score": 0.947,
+    "score": 0.756,
     "hot": false,
     "new": false
    },
@@ -664,7 +664,7 @@
     "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-25T14:01:20+00:00",
-    "score": 0.784,
+    "score": 0.626,
     "hot": false,
     "new": false
    },
@@ -674,17 +674,7 @@
     "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-25T18:18:55+00:00",
-    "score": 0.757,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "Despite higher inflation than expected, experts say economy is growing at healthy clip",
-    "summary": "A new report shows inflation in November was somewhat hotter than forecasters had expected. The Federal Reserve is expected to respond by raising interest rates again next month.",
-    "link": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip",
-    "source": "NPR Economy",
-    "published": "2026-12-23T23:27:39+00:00",
-    "score": 0.22,
+    "score": 0.605,
     "hot": false,
     "new": false
    },
@@ -694,9 +684,19 @@
     "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-24T15:28:06+00:00",
-    "score": 0.208,
+    "score": 0.166,
     "hot": false,
     "new": false
+   },
+   {
+    "title": "US and China agree to extend trade truce by six months",
+    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-24T14:25:11+00:00",
+    "score": 0.117,
+    "hot": false,
+    "new": true
    }
   ]
  },

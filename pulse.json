@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T23:44:42+00:00",
+ "updated_at": "2026-12-28T06:06:42+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -105,11 +105,9 @@
     "key": "usdzar",
     "label": "USD/ZAR",
     "unit": "",
-    "value": 17.7327,
-    "change_pct": -0.27,
+    "value": 17.7897,
+    "change_pct": 0.05,
     "spark": [
-     17.5449,
-     17.5217,
      17.3475,
      17.3581,
      17.4128,
@@ -129,9 +127,9 @@
      17.7105,
      17.7924,
      17.78,
-     17.7327
+     17.7897
     ],
-    "as_of": "2026-12-27T23:44:10+00:00",
+    "as_of": "2026-12-28T06:06:43+00:00",
     "source": "Yahoo Finance",
     "official": 17.7528
    },
@@ -139,11 +137,9 @@
     "key": "eurzar",
     "label": "EUR/ZAR",
     "unit": "",
-    "value": 18.9693,
-    "change_pct": -0.08,
+    "value": 19.008,
+    "change_pct": 0.12,
     "spark": [
-     19.2282,
-     19.211,
      18.9497,
      18.8932,
      18.9153,
@@ -163,9 +159,9 @@
      18.9489,
      19.034,
      18.9845,
-     18.9693
+     19.008
     ],
-    "as_of": "2026-12-27T23:44:35+00:00",
+    "as_of": "2026-12-28T06:06:43+00:00",
     "source": "Yahoo Finance",
     "official": 18.9556
    },
@@ -173,11 +169,9 @@
     "key": "gbpzar",
     "label": "GBP/ZAR",
     "unit": "",
-    "value": 22.6486,
-    "change_pct": -0.13,
+    "value": 22.709,
+    "change_pct": 0.13,
     "spark": [
-     23.0007,
-     22.9628,
      22.7166,
      22.6395,
      22.6723,
@@ -197,9 +191,9 @@
      22.6283,
      22.7646,
      22.6789,
-     22.6486
+     22.709
     ],
-    "as_of": "2026-12-27T23:44:41+00:00",
+    "as_of": "2026-12-28T06:06:43+00:00",
     "source": "Yahoo Finance",
     "official": 22.6588
    },
@@ -207,11 +201,9 @@
     "key": "cnyzar",
     "label": "CNY/ZAR",
     "unit": "",
-    "value": 2.6529,
-    "change_pct": 0.06,
+    "value": 2.662,
+    "change_pct": 0.4,
     "spark": [
-     2.6326,
-     2.6278,
      2.6007,
      2.6046,
      2.6131,
@@ -231,9 +223,9 @@
      2.641,
      2.652,
      2.6514,
-     2.6529
+     2.662
     ],
-    "as_of": "2026-12-27T22:01:46+00:00",
+    "as_of": "2026-12-28T06:05:45+00:00",
     "source": "Yahoo Finance"
    }
   ],
@@ -242,10 +234,9 @@
     "key": "gold",
     "label": "Gold",
     "unit": "$/oz",
-    "value": 3638.4,
-    "change_pct": -0.23,
+    "value": 3617.2,
+    "change_pct": -0.81,
     "spark": [
-     3639.6,
      3665.8,
      3627.7,
      3679.5,
@@ -265,19 +256,18 @@
      3607.3,
      3618.6,
      3646.7,
-     3638.4
+     3617.2
     ],
-    "as_of": "2026-12-27T23:34:39+00:00",
+    "as_of": "2026-12-28T05:56:29+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "platinum",
     "label": "Platinum",
     "unit": "$/oz",
-    "value": 1372.9,
-    "change_pct": -0.44,
+    "value": 1373.2,
+    "change_pct": -0.41,
     "spark": [
-     1313.9,
      1300.1,
      1294.8,
      1322.5,
@@ -297,19 +287,18 @@
      1304.0,
      1343.9,
      1378.9,
-     1372.9
+     1373.2
     ],
-    "as_of": "2026-12-27T23:34:41+00:00",
+    "as_of": "2026-12-28T05:55:41+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "palladium",
     "label": "Palladium",
     "unit": "$/oz",
-    "value": 928.5,
-    "change_pct": 0.86,
+    "value": 927.5,
+    "change_pct": 0.75,
     "spark": [
-     878.8,
      875.8,
      882.8,
      962.2,
@@ -329,19 +318,18 @@
      886.0,
      907.6,
      920.6,
-     928.5
+     927.5
     ],
-    "as_of": "2026-12-27T23:34:06+00:00",
+    "as_of": "2026-12-28T05:53:35+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "brent",
     "label": "Brent crude",
     "unit": "$/bbl",
-    "value": 87.64,
-    "change_pct": -3.48,
+    "value": 88.32,
+    "change_pct": -2.73,
     "spark": [
-     95.44,
      95.66,
      94.79,
      95.33,
@@ -361,19 +349,18 @@
      93.9,
      90.65,
      90.8,
-     87.64
+     88.32
     ],
-    "as_of": "2026-12-27T23:34:29+00:00",
+    "as_of": "2026-12-28T05:56:14+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "copper",
     "label": "Copper",
     "unit": "$/lb",
-    "value": 5.5455,
-    "change_pct": 1.66,
+    "value": 5.4815,
+    "change_pct": 0.49,
     "spark": [
-     5.517,
      5.462,
      5.504,
      5.589,
@@ -393,9 +380,9 @@
      5.3885,
      5.411,
      5.455,
-     5.5455
+     5.4815
     ],
-    "as_of": "2026-12-27T23:34:32+00:00",
+    "as_of": "2026-12-28T05:56:25+00:00",
     "source": "Yahoo Finance"
    },
    {
@@ -511,10 +498,9 @@
     "key": "dxy",
     "label": "Dollar index",
     "unit": "",
-    "value": 106.156,
-    "change_pct": 0.09,
+    "value": 106.367,
+    "change_pct": 0.29,
     "spark": [
-     104.01,
      104.39,
      104.72,
      104.84,
@@ -534,9 +520,9 @@
      106.11,
      106.37,
      106.06,
-     106.156
+     106.367
     ],
-    "as_of": "2026-12-27T23:34:39+00:00",
+    "as_of": "2026-12-28T05:56:41+00:00",
     "source": "Yahoo Finance"
    },
    {
@@ -581,17 +567,27 @@
     "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
     "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
     "source": "News24 Business",
-    "published": "2026-12-27T23:44:43.926986+00:00",
+    "published": "2026-12-28T06:06:44.116928+00:00",
     "score": 3.3,
     "hot": false,
     "new": false
+   },
+   {
+    "title": "Global ad boom meets South African budget squeeze",
+    "summary": "In 2027, the challenge will not simply be how much marketers spend, but how effectively they use their money.",
+    "link": "https://www.moneyweb.co.za/marketingweb/december-subbed-global-ad-boom-meets-south-african-budget-squeeze/",
+    "source": "Moneyweb",
+    "published": "2026-12-28T02:03:28+00:00",
+    "score": 2.836,
+    "hot": false,
+    "new": true
    },
    {
     "title": "News24 | Araxi cuts dividend and jobs as bank clients eye payments shakeup",
     "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
     "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
     "source": "News24 Business",
-    "published": "2026-12-27T23:44:43.926986+00:00",
+    "published": "2026-12-28T06:06:44.116928+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -601,10 +597,20 @@
     "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
     "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
     "source": "News24 Business",
-    "published": "2026-12-27T23:44:43.926986+00:00",
+    "published": "2026-12-28T06:06:44.116928+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
+   },
+   {
+    "title": "What South African businesses need to know before selling online",
+    "summary": "South African businesses looking to sell online need to consider legal compliance, secure payment systems, tax obligations, delivery arrangements, and consumer protection before launching an online store.",
+    "link": "https://iol.co.za/business-report/companies/2026-12-28-what-south-african-businesses-need-to-know-before-selling-online/",
+    "source": "Business Report",
+    "published": "2026-12-28T04:00:11+00:00",
+    "score": 1.767,
+    "hot": false,
+    "new": true
    },
    {
     "title": "Thailand’s tourism comeback slips further out of reach",
@@ -612,31 +618,41 @@
     "link": "https://www.moneyweb.co.za/news/international/thailands-tourism-comeback-slips-further-out-of-reach/",
     "source": "Moneyweb",
     "published": "2026-12-26T22:55:19+00:00",
-    "score": 0.557,
+    "score": 0.383,
     "hot": false,
     "new": false
    }
   ],
   "international": [
    {
-    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-    "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
-    "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "published": "2026-12-27T22:57:46+00:00",
-    "score": 4.584,
-    "hot": false,
+    "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
+    "summary": "The US president resumes attacks on the central bank, demanding lower interest rates.",
+    "link": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-28T03:55:21+00:00",
+    "score": 7.121,
+    "hot": true,
     "new": true
    },
    {
-    "title": "Wartime budget leaves Iranian workers facing runaway inflation",
-    "summary": "Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
-    "link": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-27T17:54:48+00:00",
-    "score": 3.832,
+    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+    "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2026-12-28T04:52:41+00:00",
+    "score": 4.464,
     "hot": false,
     "new": false
+   },
+   {
+    "title": "China’s economy is entering 2027 burdened by consumers who won’t spend",
+    "summary": "The world's second-largest economy is increasingly reliant on exports, leaving it vulnerable to rising protectionism.",
+    "link": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-28T02:04:35+00:00",
+    "score": 3.549,
+    "hot": false,
+    "new": true
    },
    {
     "title": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
@@ -644,7 +660,7 @@
     "link": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-27T05:00:20+00:00",
-    "score": 2.79,
+    "score": 1.918,
     "hot": false,
     "new": false
    },
@@ -654,9 +670,9 @@
     "link": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-27T23:35:47+00:00",
-    "score": 2.379,
+    "score": 1.636,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "Global real house prices suffer longest losing streak since 2008",
@@ -664,17 +680,7 @@
     "link": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-26T14:00:09+00:00",
-    "score": 1.319,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "The price of oil and gas saw wild fluctuations in 2026",
-    "summary": "The price of oil was one of the biggest stories of the year when gas prices shot up after the U.S. and Israel attacked Iran. We recap the consequences of this in 2026, both political and economic.",
-    "link": "https://www.npr.org/2026/12/27/nx-s1-6078224/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026",
-    "source": "NPR Economy",
-    "published": "2026-12-27T13:09:44+00:00",
-    "score": 1.073,
+    "score": 0.907,
     "hot": false,
     "new": false
    }
@@ -710,9 +716,10 @@
  ],
  "highlights": [
   "Coal up 8.3%",
-  "Brent crude down 3.5%",
-  "Copper up 1.7%",
-  "Palladium up 0.9%"
+  "Brent crude down 2.7%",
+  "Gold down 0.8%",
+  "Palladium up 0.8%",
+  "Breaking: Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia"
  ],
  "status": {
   "sarb": "ok",

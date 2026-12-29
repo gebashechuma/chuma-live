@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T16:30:32+00:00",
+ "updated_at": "2026-12-29T01:01:59+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -105,8 +105,8 @@
     "key": "usdzar",
     "label": "USD/ZAR",
     "unit": "",
-    "value": 17.8439,
-    "change_pct": 0.36,
+    "value": 17.8306,
+    "change_pct": 0.69,
     "spark": [
      17.3475,
      17.3581,
@@ -127,9 +127,10 @@
      17.7105,
      17.7924,
      17.78,
-     17.8439
+     17.7089,
+     17.8306
     ],
-    "as_of": "2026-12-28T16:30:32+00:00",
+    "as_of": "2026-12-29T01:01:59+00:00",
     "source": "Yahoo Finance",
     "official": 17.897
    },
@@ -137,8 +138,8 @@
     "key": "eurzar",
     "label": "EUR/ZAR",
     "unit": "",
-    "value": 19.0478,
-    "change_pct": 0.33,
+    "value": 19.0275,
+    "change_pct": 0.37,
     "spark": [
      18.9497,
      18.8932,
@@ -159,9 +160,10 @@
      18.9489,
      19.034,
      18.9845,
-     19.0478
+     18.9576,
+     19.0275
     ],
-    "as_of": "2026-12-28T16:30:32+00:00",
+    "as_of": "2026-12-29T01:01:59+00:00",
     "source": "Yahoo Finance",
     "official": 19.1095
    },
@@ -169,8 +171,8 @@
     "key": "gbpzar",
     "label": "GBP/ZAR",
     "unit": "",
-    "value": 22.7869,
-    "change_pct": 0.48,
+    "value": 22.7825,
+    "change_pct": 0.56,
     "spark": [
      22.7166,
      22.6395,
@@ -191,9 +193,10 @@
      22.6283,
      22.7646,
      22.6789,
-     22.7869
+     22.6562,
+     22.7825
     ],
-    "as_of": "2026-12-28T16:30:32+00:00",
+    "as_of": "2026-12-29T01:01:59+00:00",
     "source": "Yahoo Finance",
     "official": 22.8294
    },
@@ -201,8 +204,8 @@
     "key": "cnyzar",
     "label": "CNY/ZAR",
     "unit": "",
-    "value": 2.6695,
-    "change_pct": 0.68,
+    "value": 2.6685,
+    "change_pct": 1.33,
     "spark": [
      2.6007,
      2.6046,
@@ -223,9 +226,10 @@
      2.641,
      2.652,
      2.6514,
-     2.6695
+     2.6335,
+     2.6685
     ],
-    "as_of": "2026-12-28T16:29:44+00:00",
+    "as_of": "2026-12-29T01:01:44+00:00",
     "source": "Yahoo Finance"
    }
   ],
@@ -234,8 +238,8 @@
     "key": "gold",
     "label": "Gold",
     "unit": "$/oz",
-    "value": 3606.6,
-    "change_pct": -1.1,
+    "value": 3617.7,
+    "change_pct": -0.8,
     "spark": [
      3665.8,
      3627.7,
@@ -256,17 +260,17 @@
      3607.3,
      3618.6,
      3646.7,
-     3606.6
+     3617.7
     ],
-    "as_of": "2026-12-28T16:20:32+00:00",
+    "as_of": "2026-12-29T00:51:50+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "platinum",
     "label": "Platinum",
     "unit": "$/oz",
-    "value": 1367.2,
-    "change_pct": -0.85,
+    "value": 1384.6,
+    "change_pct": 0.41,
     "spark": [
      1300.1,
      1294.8,
@@ -287,17 +291,17 @@
      1304.0,
      1343.9,
      1378.9,
-     1367.2
+     1384.6
     ],
-    "as_of": "2026-12-28T16:20:08+00:00",
+    "as_of": "2026-12-29T00:50:48+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "palladium",
     "label": "Palladium",
     "unit": "$/oz",
-    "value": 922.0,
-    "change_pct": 0.15,
+    "value": 930.0,
+    "change_pct": 1.02,
     "spark": [
      875.8,
      882.8,
@@ -318,17 +322,17 @@
      886.0,
      907.6,
      920.6,
-     922.0
+     930.0
     ],
-    "as_of": "2026-12-28T16:20:00+00:00",
+    "as_of": "2026-12-29T00:51:56+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "brent",
     "label": "Brent crude",
     "unit": "$/bbl",
-    "value": 87.51,
-    "change_pct": -3.62,
+    "value": 88.02,
+    "change_pct": -3.06,
     "spark": [
      95.66,
      94.79,
@@ -349,17 +353,17 @@
      93.9,
      90.65,
      90.8,
-     87.51
+     88.02
     ],
-    "as_of": "2026-12-28T16:20:24+00:00",
+    "as_of": "2026-12-29T00:47:18+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "copper",
     "label": "Copper",
     "unit": "$/lb",
-    "value": 5.4615,
-    "change_pct": 0.12,
+    "value": 5.4875,
+    "change_pct": 0.6,
     "spark": [
      5.462,
      5.504,
@@ -380,9 +384,9 @@
      5.3885,
      5.411,
      5.455,
-     5.4615
+     5.4875
     ],
-    "as_of": "2026-12-28T16:20:11+00:00",
+    "as_of": "2026-12-29T00:51:45+00:00",
     "source": "Yahoo Finance"
    },
    {
@@ -402,7 +406,7 @@
     "label": "JSE All Share",
     "unit": "",
     "value": 110782.76,
-    "change_pct": -0.83,
+    "change_pct": -0.11,
     "spark": [
      108831.2,
      109155.8,
@@ -421,8 +425,7 @@
      109436.2,
      109810.7,
      110908.9,
-     111711.5,
-     110782.76
+     111711.5
     ],
     "as_of": "2026-12-28T15:00:59+00:00",
     "source": "Yahoo Finance"
@@ -431,8 +434,8 @@
     "key": "sp500",
     "label": "S&P 500",
     "unit": "",
-    "value": 7394.69,
-    "change_pct": -0.49,
+    "value": 7418.97,
+    "change_pct": -0.16,
     "spark": [
      7344.73,
      7404.2,
@@ -453,17 +456,17 @@
      7318.07,
      7378.44,
      7430.93,
-     7394.69
+     7418.97
     ],
-    "as_of": "2026-12-28T16:30:33+00:00",
+    "as_of": "2026-12-28T21:36:52+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "msciem",
     "label": "EM stocks",
     "unit": "",
-    "value": 56.38,
-    "change_pct": -1.28,
+    "value": 56.77,
+    "change_pct": -0.3,
     "spark": [
      59.76,
      60.42,
@@ -483,18 +486,17 @@
      57.54,
      56.69,
      56.94,
-     57.11,
-     56.38
+     57.11
     ],
-    "as_of": "2026-12-28T16:30:28+00:00",
+    "as_of": "2026-12-28T21:00:00+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "dxy",
     "label": "Dollar index",
     "unit": "",
-    "value": 106.389,
-    "change_pct": 0.31,
+    "value": 106.366,
+    "change_pct": 0.29,
     "spark": [
      104.39,
      104.72,
@@ -515,17 +517,17 @@
      106.11,
      106.37,
      106.06,
-     106.389
+     106.366
     ],
-    "as_of": "2026-12-28T16:20:32+00:00",
+    "as_of": "2026-12-29T00:51:58+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "ust10",
     "label": "US 10-yr",
     "unit": "%",
-    "value": 5.024,
-    "change_pct": -0.08,
+    "value": 5.036,
+    "change_pct": 0.16,
     "spark": [
      4.923,
      5.054,
@@ -546,9 +548,9 @@
      5.011,
      5.028,
      5.028,
-     5.024
+     5.036
     ],
-    "as_of": "2026-12-28T16:15:23+00:00",
+    "as_of": "2026-12-28T19:59:53+00:00",
     "source": "Yahoo Finance"
    }
   ]
@@ -556,51 +558,31 @@
  "news": {
   "local": [
    {
-    "title": "PEOPLE OF THE YEAR 2026: Business Person of the Year runner-up: Robbie Brozin",
-    "summary": "Through Jozi My Jozi, Nando’s co-founder Robbie Brozin is turning brand-building power towards Johannesburg’s renewal, supporting entrepreneurs, creatives and safer, more vibrant streets.",
-    "link": "https://www.dailymaverick.co.za/article/2026-12-28-business-person-of-the-year-runner-up-robbie-brozin/",
-    "source": "Daily Maverick",
-    "published": "2026-12-28T16:14:09+00:00",
-    "score": 3.936,
-    "hot": false,
-    "new": true
-   },
-   {
     "title": "News24 | Greylisting review: Treasury gives grim rating of SA crime fighters",
     "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
     "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
     "source": "News24 Business",
-    "published": "2026-12-28T16:30:33.736603+00:00",
+    "published": "2026-12-29T01:02:00.511881+00:00",
     "score": 3.3,
     "hot": false,
     "new": false
    },
    {
-    "title": "Watch – After years of load shedding, Eskom has spare power for data centres",
-    "summary": "",
-    "link": "https://www.dailymaverick.co.za/video/2026-12-28-watch-after-years-of-load-shedding-eskom-has-spare-power-for-data-centres/",
+    "title": "PEOPLE OF THE YEAR 2026: Business Person of the Year runner-up: Robbie Brozin",
+    "summary": "Through Jozi My Jozi, Nando’s co-founder Robbie Brozin is turning brand-building power towards Johannesburg’s renewal, supporting entrepreneurs, creatives and safer, more vibrant streets.",
+    "link": "https://www.dailymaverick.co.za/article/2026-12-28-business-person-of-the-year-runner-up-robbie-brozin/",
     "source": "Daily Maverick",
-    "published": "2026-12-28T12:12:35+00:00",
-    "score": 3.106,
+    "published": "2026-12-28T16:14:09+00:00",
+    "score": 2.384,
     "hot": false,
-    "new": true
-   },
-   {
-    "title": "PEOPLE OF THE YEAR 2026: Business Person of the Year runner-up: Adrian Gore",
-    "summary": "Adrian Gore’s Discovery delivered record results in 2026, while Vitality scaled globally and his public-private partnership push targeted Johannesburg’s failing infrastructure.",
-    "link": "https://www.dailymaverick.co.za/article/2026-12-28-business-person-of-the-year-runner-up-adrian-gore/",
-    "source": "Daily Maverick",
-    "published": "2026-12-28T16:10:09+00:00",
-    "score": 2.941,
-    "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "News24 | Araxi cuts dividend and jobs as bank clients eye payments shakeup",
     "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
     "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
     "source": "News24 Business",
-    "published": "2026-12-28T16:30:33.736603+00:00",
+    "published": "2026-12-29T01:02:00.511881+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -610,8 +592,28 @@
     "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
     "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
     "source": "News24 Business",
-    "published": "2026-12-28T16:30:33.736603+00:00",
+    "published": "2026-12-29T01:02:00.511881+00:00",
     "score": 2.2,
+    "hot": false,
+    "new": false
+   },
+   {
+    "title": "Watch – After years of load shedding, Eskom has spare power for data centres",
+    "summary": "",
+    "link": "https://www.dailymaverick.co.za/video/2026-12-28-watch-after-years-of-load-shedding-eskom-has-spare-power-for-data-centres/",
+    "source": "Daily Maverick",
+    "published": "2026-12-28T12:12:35+00:00",
+    "score": 1.881,
+    "hot": false,
+    "new": false
+   },
+   {
+    "title": "PEOPLE OF THE YEAR 2026: Business Person of the Year runner-up: Adrian Gore",
+    "summary": "Adrian Gore’s Discovery delivered record results in 2026, while Vitality scaled globally and his public-private partnership push targeted Johannesburg’s failing infrastructure.",
+    "link": "https://www.dailymaverick.co.za/article/2026-12-28-business-person-of-the-year-runner-up-adrian-gore/",
+    "source": "Daily Maverick",
+    "published": "2026-12-28T16:10:09+00:00",
+    "score": 1.781,
     "hot": false,
     "new": false
    }
@@ -623,9 +625,9 @@
     "link": "https://www.npr.org/2026/12/28/nx-s1-6088814/a-look-at-the-u-s-economy-in-2026",
     "source": "NPR Economy",
     "published": "2026-12-28T09:49:46+00:00",
-    "score": 4.725,
+    "score": 2.862,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "China puts brakes on infrastructure spending splurge",
@@ -633,7 +635,17 @@
     "link": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-28T05:00:02+00:00",
-    "score": 4.268,
+    "score": 2.585,
+    "hot": false,
+    "new": false
+   },
+   {
+    "title": "FirstFT: How Trump’s strikes against Cuba unfolded",
+    "summary": "Also in today’s newsletter: Singapore brings criminal charges against Megaspeed and China puts brakes on infrastructure spending splurge",
+    "link": "https://www.ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-28T21:28:34+00:00",
+    "score": 1.947,
     "hot": false,
     "new": true
    },
@@ -643,19 +655,9 @@
     "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-28T08:29:23+00:00",
-    "score": 2.995,
+    "score": 1.814,
     "hot": false,
     "new": false
-   },
-   {
-    "title": "China warns of countermeasures over proposed US AI chip restrictions",
-    "summary": "China has warned of ‘resolute countermeasures’ if the US implements proposed restrictions on AI chip exports.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-28T13:11:35+00:00",
-    "score": 2.962,
-    "hot": false,
-    "new": true
    },
    {
     "title": "Rising Chinese import prices threaten Europe’s cheap goods dividend",
@@ -663,9 +665,9 @@
     "link": "https://www.ft.com/content/d1900b3b-a396-4892-883f-167e61ee9f54?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-28T05:00:02+00:00",
-    "score": 1.829,
+    "score": 1.108,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "Brookings Institution's David Wessel shares predictions for the U.S. economy in 2027",
@@ -673,9 +675,9 @@
     "link": "https://www.npr.org/2026/12/28/nx-s1-6091275/brookings-institutions-david-wessel-shares-predictions-for-the-u-s-economy-in-2027",
     "source": "NPR Economy",
     "published": "2026-12-28T09:50:07+00:00",
-    "score": 1.351,
+    "score": 0.818,
     "hot": false,
-    "new": true
+    "new": false
    }
   ]
  },
@@ -709,9 +711,9 @@
  ],
  "highlights": [
   "Coal up 8.3%",
-  "Brent crude down 3.6%",
-  "EM stocks down 1.3%",
-  "Gold down 1.1%"
+  "Brent crude down 3.1%",
+  "Rand weaker vs CNY (1.3%)",
+  "Palladium up 1.0%"
  ],
  "status": {
   "sarb": "ok",

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T17:10:24+00:00",
+ "updated_at": "2026-12-29T23:28:36+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -105,8 +105,8 @@
     "key": "usdzar",
     "label": "USD/ZAR",
     "unit": "",
-    "value": 17.909,
-    "change_pct": 1.13,
+    "value": 17.884,
+    "change_pct": 0.99,
     "spark": [
      17.3475,
      17.3581,
@@ -128,9 +128,9 @@
      17.7924,
      17.78,
      17.7089,
-     17.909
+     17.884
     ],
-    "as_of": "2026-12-29T17:10:24+00:00",
+    "as_of": "2026-12-29T23:28:35+00:00",
     "source": "Yahoo Finance",
     "official": 17.8346
    },
@@ -138,8 +138,8 @@
     "key": "eurzar",
     "label": "EUR/ZAR",
     "unit": "",
-    "value": 19.0506,
-    "change_pct": 0.49,
+    "value": 19.0089,
+    "change_pct": 0.27,
     "spark": [
      18.9497,
      18.8932,
@@ -161,9 +161,9 @@
      19.034,
      18.9845,
      18.9576,
-     19.0506
+     19.0089
     ],
-    "as_of": "2026-12-29T17:10:24+00:00",
+    "as_of": "2026-12-29T23:28:33+00:00",
     "source": "Yahoo Finance",
     "official": 19.0366
    },
@@ -171,8 +171,8 @@
     "key": "gbpzar",
     "label": "GBP/ZAR",
     "unit": "",
-    "value": 22.8144,
-    "change_pct": 0.7,
+    "value": 22.7678,
+    "change_pct": 0.49,
     "spark": [
      22.7166,
      22.6395,
@@ -194,9 +194,9 @@
      22.7646,
      22.6789,
      22.6562,
-     22.8144
+     22.7678
     ],
-    "as_of": "2026-12-29T17:10:24+00:00",
+    "as_of": "2026-12-29T23:28:31+00:00",
     "source": "Yahoo Finance",
     "official": 22.7917
    },
@@ -204,8 +204,8 @@
     "key": "cnyzar",
     "label": "CNY/ZAR",
     "unit": "",
-    "value": 2.6833,
-    "change_pct": 1.89,
+    "value": 2.6757,
+    "change_pct": 1.6,
     "spark": [
      2.6007,
      2.6046,
@@ -227,9 +227,9 @@
      2.652,
      2.6514,
      2.6335,
-     2.6833
+     2.6757
     ],
-    "as_of": "2026-12-29T17:09:45+00:00",
+    "as_of": "2026-12-29T22:53:41+00:00",
     "source": "Yahoo Finance"
    }
   ],
@@ -238,8 +238,8 @@
     "key": "gold",
     "label": "Gold",
     "unit": "$/oz",
-    "value": 3566.2,
-    "change_pct": -1.02,
+    "value": 3555.3,
+    "change_pct": -1.33,
     "spark": [
      3665.8,
      3627.7,
@@ -261,17 +261,17 @@
      3618.6,
      3646.7,
      3603.1,
-     3566.2
+     3555.3
     ],
-    "as_of": "2026-12-29T17:00:23+00:00",
+    "as_of": "2026-12-29T23:18:17+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "platinum",
     "label": "Platinum",
     "unit": "$/oz",
-    "value": 1399.4,
-    "change_pct": 2.33,
+    "value": 1381.6,
+    "change_pct": 1.03,
     "spark": [
      1300.1,
      1294.8,
@@ -293,17 +293,17 @@
      1343.9,
      1378.9,
      1367.5,
-     1399.4
+     1381.6
     ],
-    "as_of": "2026-12-29T17:00:15+00:00",
+    "as_of": "2026-12-29T23:17:12+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "palladium",
     "label": "Palladium",
     "unit": "$/oz",
-    "value": 927.5,
-    "change_pct": 1.87,
+    "value": 920.0,
+    "change_pct": 1.04,
     "spark": [
      875.8,
      882.8,
@@ -325,17 +325,17 @@
      907.6,
      920.6,
      910.5,
-     927.5
+     920.0
     ],
-    "as_of": "2026-12-29T17:00:00+00:00",
+    "as_of": "2026-12-29T23:10:01+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "brent",
     "label": "Brent crude",
     "unit": "$/bbl",
-    "value": 87.81,
-    "change_pct": -2.6,
+    "value": 86.9,
+    "change_pct": -3.61,
     "spark": [
      95.66,
      94.79,
@@ -357,17 +357,17 @@
      90.65,
      90.8,
      90.15,
-     87.81
+     86.9
     ],
-    "as_of": "2026-12-29T17:00:14+00:00",
+    "as_of": "2026-12-29T23:14:53+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "copper",
     "label": "Copper",
     "unit": "$/lb",
-    "value": 5.446,
-    "change_pct": 0.95,
+    "value": 5.434,
+    "change_pct": 0.72,
     "spark": [
      5.462,
      5.504,
@@ -389,9 +389,9 @@
      5.411,
      5.455,
      5.395,
-     5.446
+     5.434
     ],
-    "as_of": "2026-12-29T17:00:04+00:00",
+    "as_of": "2026-12-29T23:14:26+00:00",
     "source": "Yahoo Finance"
    },
    {
@@ -411,7 +411,7 @@
     "label": "JSE All Share",
     "unit": "",
     "value": 111025.27,
-    "change_pct": 0.22,
+    "change_pct": -0.61,
     "spark": [
      108831.2,
      109155.8,
@@ -431,8 +431,7 @@
      109810.7,
      110908.9,
      111711.5,
-     110782.8,
-     111025.27
+     110782.8
     ],
     "as_of": "2026-12-29T15:05:30+00:00",
     "source": "Yahoo Finance"
@@ -441,8 +440,8 @@
     "key": "sp500",
     "label": "S&P 500",
     "unit": "",
-    "value": 7388.87,
-    "change_pct": -0.41,
+    "value": 7393.4,
+    "change_pct": -0.34,
     "spark": [
      7344.73,
      7404.2,
@@ -464,17 +463,17 @@
      7378.44,
      7430.93,
      7418.97,
-     7388.87
+     7393.4
     ],
-    "as_of": "2026-12-29T17:10:24+00:00",
+    "as_of": "2026-12-29T21:36:57+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "msciem",
     "label": "EM stocks",
     "unit": "",
-    "value": 56.76,
-    "change_pct": -0.02,
+    "value": 56.73,
+    "change_pct": -0.07,
     "spark": [
      59.76,
      60.42,
@@ -496,17 +495,17 @@
      56.94,
      57.11,
      56.77,
-     56.76
+     56.73
     ],
-    "as_of": "2026-12-29T17:10:17+00:00",
+    "as_of": "2026-12-29T21:00:00+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "dxy",
     "label": "Dollar index",
     "unit": "",
-    "value": 106.712,
-    "change_pct": 0.29,
+    "value": 106.772,
+    "change_pct": 0.35,
     "spark": [
      104.39,
      104.72,
@@ -528,17 +527,17 @@
      106.37,
      106.06,
      106.4,
-     106.712
+     106.772
     ],
-    "as_of": "2026-12-29T17:00:23+00:00",
+    "as_of": "2026-12-29T23:04:59+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "ust10",
     "label": "US 10-yr",
     "unit": "%",
-    "value": 5.068,
-    "change_pct": 0.64,
+    "value": 5.064,
+    "change_pct": 0.56,
     "spark": [
      4.923,
      5.054,
@@ -560,9 +559,9 @@
      5.028,
      5.028,
      5.036,
-     5.068
+     5.064
     ],
-    "as_of": "2026-12-29T16:55:23+00:00",
+    "as_of": "2026-12-29T19:59:53+00:00",
     "source": "Yahoo Finance"
    }
   ]
@@ -570,41 +569,31 @@
  "news": {
   "local": [
    {
+    "title": "Rand hits record correlation with gold prices",
+    "summary": "Arkevium Capital's Maxence Visseau is cautious about the near-term outlook for both the rand and gold.",
+    "link": "https://www.moneyweb.co.za/news/south-africa/rand-hits-record-correlation-with-gold-prices/",
+    "source": "Moneyweb",
+    "published": "2026-12-29T18:27:53+00:00",
+    "score": 6.255,
+    "hot": false,
+    "new": true
+   },
+   {
     "title": "News24 | Greylisting review: Treasury gives grim rating of SA crime fighters",
     "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
     "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
     "source": "News24 Business",
-    "published": "2026-12-29T17:10:25.208531+00:00",
+    "published": "2026-12-29T23:28:37.822474+00:00",
     "score": 3.3,
     "hot": false,
     "new": false
-   },
-   {
-    "title": "Olive oil could become 15% cheaper if Vat exemption approved",
-    "summary": "SA Olive wants it added to the list of zero-rated basic foodstuffs ahead of the February 2027 Budget.",
-    "link": "https://www.citizen.co.za/business/olive-oil-could-become-15-cheaper-if-vat-exemption-approved/",
-    "source": "The Citizen",
-    "published": "2026-12-29T08:28:56+00:00",
-    "score": 2.999,
-    "hot": false,
-    "new": true
-   },
-   {
-    "title": "Olive oil could become 15% cheaper if Vat exemption is approved",
-    "summary": "SA Olive wants it added to the list of zero-rated basic foodstuffs ahead of the February 2027 Budget.",
-    "link": "https://www.moneyweb.co.za/mymoney/moneyweb-tax/olive-oil-could-become-15-cheaper-if-vat-exemption-approved/",
-    "source": "Moneyweb",
-    "published": "2026-12-29T01:05:30+00:00",
-    "score": 2.33,
-    "hot": false,
-    "new": true
    },
    {
     "title": "News24 | Araxi cuts dividend and jobs as bank clients eye payments shakeup",
     "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
     "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
     "source": "News24 Business",
-    "published": "2026-12-29T17:10:25.208531+00:00",
+    "published": "2026-12-29T23:28:37.822474+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -614,18 +603,28 @@
     "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
     "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
     "source": "News24 Business",
-    "published": "2026-12-29T17:10:25.208531+00:00",
+    "published": "2026-12-29T23:28:37.822474+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
    },
    {
-    "title": "Global equity markets hit $157.8 trillion with Wall Street leading the race",
-    "summary": "South Africa’s JSE remains Africa’s key exchange despite global market turbulence.",
-    "link": "https://iol.co.za/business-report/markets/2026-12-29-global-equity-markets-hit-1578-trillion-with-wall-street-leading-the-race/",
-    "source": "Business Report",
-    "published": "2026-12-29T06:43:36+00:00",
-    "score": 2.164,
+    "title": "Olive oil could become 15% cheaper if Vat exemption approved",
+    "summary": "SA Olive wants it added to the list of zero-rated basic foodstuffs ahead of the February 2027 Budget.",
+    "link": "https://www.citizen.co.za/business/olive-oil-could-become-15-cheaper-if-vat-exemption-approved/",
+    "source": "The Citizen",
+    "published": "2026-12-29T08:28:56+00:00",
+    "score": 2.07,
+    "hot": false,
+    "new": false
+   },
+   {
+    "title": "Olive oil could become 15% cheaper if Vat exemption is approved",
+    "summary": "SA Olive wants it added to the list of zero-rated basic foodstuffs ahead of the February 2027 Budget.",
+    "link": "https://www.moneyweb.co.za/mymoney/moneyweb-tax/olive-oil-could-become-15-cheaper-if-vat-exemption-approved/",
+    "source": "Moneyweb",
+    "published": "2026-12-29T01:05:30+00:00",
+    "score": 1.608,
     "hot": false,
     "new": false
    }
@@ -637,9 +636,9 @@
     "link": "https://www.ft.com/content/0b200d1e-268f-41bc-ac08-eb90c0356588?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-29T11:00:02+00:00",
-    "score": 4.173,
+    "score": 2.88,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "China has a trade advantage — but not because of subsidies",
@@ -647,7 +646,7 @@
     "link": "https://www.ft.com/content/784413d1-e8fd-468d-b311-1e4c989b4384?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-29T05:00:12+00:00",
-    "score": 1.76,
+    "score": 1.214,
     "hot": false,
     "new": false
    },
@@ -657,7 +656,7 @@
     "link": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-29T06:28:44+00:00",
-    "score": 1.279,
+    "score": 0.883,
     "hot": false,
     "new": false
    },
@@ -667,7 +666,7 @@
     "link": "https://www.npr.org/2026/12/28/nx-s1-6088814/a-look-at-the-u-s-economy-in-2026",
     "source": "NPR Economy",
     "published": "2026-12-28T09:49:46+00:00",
-    "score": 1.108,
+    "score": 0.764,
     "hot": false,
     "new": false
    },
@@ -677,7 +676,7 @@
     "link": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-28T05:00:02+00:00",
-    "score": 1.0,
+    "score": 0.69,
     "hot": false,
     "new": false
    },
@@ -687,7 +686,7 @@
     "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-28T08:29:23+00:00",
-    "score": 0.702,
+    "score": 0.484,
     "hot": false,
     "new": false
    }
@@ -723,9 +722,9 @@
  ],
  "highlights": [
   "Coal up 8.3%",
-  "Brent crude down 2.6%",
-  "Platinum up 2.3%",
-  "Rand weaker vs CNY (1.9%)"
+  "Brent crude down 3.6%",
+  "Rand weaker vs CNY (1.6%)",
+  "Gold down 1.3%"
  ],
  "status": {
   "sarb": "ok",

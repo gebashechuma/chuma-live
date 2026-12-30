@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T14:11:05+00:00",
+ "updated_at": "2026-12-30T21:16:26+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -105,8 +105,8 @@
     "key": "usdzar",
     "label": "USD/ZAR",
     "unit": "",
-    "value": 17.9281,
-    "change_pct": 0.55,
+    "value": 17.988,
+    "change_pct": 0.89,
     "spark": [
      17.3475,
      17.3581,
@@ -129,9 +129,9 @@
      17.78,
      17.7089,
      17.8302,
-     17.9281
+     17.988
     ],
-    "as_of": "2026-12-30T14:11:05+00:00",
+    "as_of": "2026-12-30T21:16:25+00:00",
     "source": "Yahoo Finance",
     "official": 17.949
    },
@@ -139,8 +139,8 @@
     "key": "eurzar",
     "label": "EUR/ZAR",
     "unit": "",
-    "value": 19.0231,
-    "change_pct": 0.02,
+    "value": 19.0627,
+    "change_pct": 0.23,
     "spark": [
      18.9497,
      18.8932,
@@ -163,9 +163,9 @@
      18.9845,
      18.9576,
      19.0185,
-     19.0231
+     19.0627
     ],
-    "as_of": "2026-12-30T14:11:06+00:00",
+    "as_of": "2026-12-30T21:16:24+00:00",
     "source": "Yahoo Finance",
     "official": 19.0439
    },
@@ -173,8 +173,8 @@
     "key": "gbpzar",
     "label": "GBP/ZAR",
     "unit": "",
-    "value": 22.7994,
-    "change_pct": 0.08,
+    "value": 22.8441,
+    "change_pct": 0.27,
     "spark": [
      22.7166,
      22.6395,
@@ -197,9 +197,9 @@
      22.6789,
      22.6562,
      22.7818,
-     22.7994
+     22.8441
     ],
-    "as_of": "2026-12-30T14:11:06+00:00",
+    "as_of": "2026-12-30T21:16:24+00:00",
     "source": "Yahoo Finance",
     "official": 22.8186
    },
@@ -207,8 +207,8 @@
     "key": "cnyzar",
     "label": "CNY/ZAR",
     "unit": "",
-    "value": 2.6887,
-    "change_pct": 1.12,
+    "value": 2.6993,
+    "change_pct": 1.52,
     "spark": [
      2.6007,
      2.6046,
@@ -231,9 +231,9 @@
      2.6514,
      2.6335,
      2.6589,
-     2.6887
+     2.6993
     ],
-    "as_of": "2026-12-30T14:09:45+00:00",
+    "as_of": "2026-12-30T20:33:43+00:00",
     "source": "Yahoo Finance"
    }
   ],
@@ -242,8 +242,8 @@
     "key": "gold",
     "label": "Gold",
     "unit": "$/oz",
-    "value": 3553.3,
-    "change_pct": -0.31,
+    "value": 3532.4,
+    "change_pct": -0.89,
     "spark": [
      3665.8,
      3627.7,
@@ -266,17 +266,17 @@
      3646.7,
      3603.1,
      3564.2,
-     3553.3
+     3532.4
     ],
-    "as_of": "2026-12-30T14:01:05+00:00",
+    "as_of": "2026-12-30T21:04:58+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "platinum",
     "label": "Platinum",
     "unit": "$/oz",
-    "value": 1376.3,
-    "change_pct": -1.12,
+    "value": 1371.7,
+    "change_pct": -1.45,
     "spark": [
      1300.1,
      1294.8,
@@ -299,17 +299,17 @@
      1378.9,
      1367.5,
      1391.9,
-     1376.3
+     1371.7
     ],
-    "as_of": "2026-12-30T14:01:04+00:00",
+    "as_of": "2026-12-30T21:04:37+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "palladium",
     "label": "Palladium",
     "unit": "$/oz",
-    "value": 903.0,
-    "change_pct": -1.1,
+    "value": 894.5,
+    "change_pct": -2.03,
     "spark": [
      875.8,
      882.8,
@@ -332,17 +332,17 @@
      920.6,
      910.5,
      913.0,
-     903.0
+     894.5
     ],
-    "as_of": "2026-12-30T14:00:32+00:00",
+    "as_of": "2026-12-30T21:01:35+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "brent",
     "label": "Brent crude",
     "unit": "$/bbl",
-    "value": 85.17,
-    "change_pct": -4.7,
+    "value": 85.1,
+    "change_pct": -4.78,
     "spark": [
      95.66,
      94.79,
@@ -365,17 +365,17 @@
      90.8,
      90.15,
      89.37,
-     85.17
+     85.1
     ],
-    "as_of": "2026-12-30T14:00:44+00:00",
+    "as_of": "2026-12-30T21:03:41+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "copper",
     "label": "Copper",
     "unit": "$/lb",
-    "value": 5.544,
-    "change_pct": 3.09,
+    "value": 5.482,
+    "change_pct": 1.93,
     "spark": [
      5.462,
      5.504,
@@ -398,9 +398,9 @@
      5.455,
      5.395,
      5.378,
-     5.544
+     5.482
     ],
-    "as_of": "2026-12-30T14:01:04+00:00",
+    "as_of": "2026-12-30T21:04:22+00:00",
     "source": "Yahoo Finance"
    },
    {
@@ -411,7 +411,8 @@
     "change_pct": 8.32,
     "spark": [],
     "as_of": "2025-02-06T09:12:41+00:00",
-    "source": "Yahoo Finance"
+    "source": "Yahoo Finance",
+    "stale": true
    }
   ],
   "equities": [
@@ -419,8 +420,8 @@
     "key": "jse",
     "label": "JSE All Share",
     "unit": "",
-    "value": 110793.79,
-    "change_pct": -0.21,
+    "value": 110765.13,
+    "change_pct": -0.23,
     "spark": [
      108831.2,
      109155.8,
@@ -442,17 +443,17 @@
      111711.5,
      110782.8,
      111025.3,
-     110793.79
+     110765.13
     ],
-    "as_of": "2026-12-30T13:56:05+00:00",
+    "as_of": "2026-12-30T15:01:00+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "sp500",
     "label": "S&P 500",
     "unit": "",
-    "value": 7393.4,
-    "change_pct": -0.34,
+    "value": 7331.44,
+    "change_pct": -0.84,
     "spark": [
      7344.73,
      7404.2,
@@ -474,17 +475,18 @@
      7378.44,
      7430.93,
      7418.97,
-     7393.4
+     7393.4,
+     7331.44
     ],
-    "as_of": "2026-12-29T21:36:57+00:00",
+    "as_of": "2026-12-30T21:16:25+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "msciem",
     "label": "EM stocks",
     "unit": "",
-    "value": 56.73,
-    "change_pct": -0.07,
+    "value": 56.37,
+    "change_pct": -0.63,
     "spark": [
      59.76,
      60.42,
@@ -506,17 +508,18 @@
      56.94,
      57.11,
      56.77,
-     56.73
+     56.73,
+     56.37
     ],
-    "as_of": "2026-12-29T21:00:00+00:00",
+    "as_of": "2026-12-30T21:00:00+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "dxy",
     "label": "Dollar index",
     "unit": "",
-    "value": 106.899,
-    "change_pct": 0.08,
+    "value": 106.977,
+    "change_pct": 0.16,
     "spark": [
      104.39,
      104.72,
@@ -539,17 +542,17 @@
      106.06,
      106.4,
      106.81,
-     106.899
+     106.977
     ],
-    "as_of": "2026-12-30T14:01:05+00:00",
+    "as_of": "2026-12-30T21:06:24+00:00",
     "source": "Yahoo Finance"
    },
    {
     "key": "ust10",
     "label": "US 10-yr",
     "unit": "%",
-    "value": 5.072,
-    "change_pct": 0.16,
+    "value": 5.056,
+    "change_pct": -0.16,
     "spark": [
      4.923,
      5.054,
@@ -572,9 +575,9 @@
      5.028,
      5.036,
      5.064,
-     5.072
+     5.056
     ],
-    "as_of": "2026-12-30T13:55:54+00:00",
+    "as_of": "2026-12-30T19:59:54+00:00",
     "source": "Yahoo Finance"
    }
   ]
@@ -582,24 +585,44 @@
  "news": {
   "local": [
    {
+    "title": "News24 | Greylisting review: Treasury gives grim rating of SA crime fighters",
+    "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
+    "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
+    "source": "News24 Business",
+    "published": "2026-12-30T21:16:27.586110+00:00",
+    "score": 3.3,
+    "hot": false,
+    "new": false
+   },
+   {
     "title": "Curiosity, concern, relief, anger: Moneyweb’s top stories of 2026",
     "summary": "Our readers and podcast listeners care deeply about the petrol price, immigrants, medical aid, cars, watching television, shopping, property, tax, finance and investment, naturally – and staying out of jail.",
     "link": "https://www.moneyweb.co.za/news/south-africa/curiosity-concern-relief-anger-moneywebs-top-stories-of-2026/",
     "source": "Moneyweb",
     "published": "2026-12-30T02:01:05+00:00",
-    "score": 3.52,
+    "score": 2.32,
     "hot": false,
     "new": false
    },
    {
-    "title": "News24 | Greylisting review: Treasury gives grim rating of SA crime fighters",
-    "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
-    "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
+    "title": "News24 | Araxi cuts dividend and jobs as bank clients eye payments shakeup",
+    "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
+    "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
     "source": "News24 Business",
-    "published": "2026-12-30T14:11:07.165655+00:00",
-    "score": 3.3,
+    "published": "2026-12-30T21:16:27.586110+00:00",
+    "score": 2.2,
     "hot": false,
     "new": false
+   },
+   {
+    "title": "News24 | Global chaos puts Glencore on track for one of its best years ever",
+    "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
+    "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
+    "source": "News24 Business",
+    "published": "2026-12-30T21:16:27.586110+00:00",
+    "score": 2.2,
+    "hot": false,
+    "new": true
    },
    {
     "title": "Reserve Bank confiscates R14.4m from bank accounts",
@@ -607,9 +630,9 @@
     "link": "https://www.moneyweb.co.za/news/companies-and-deals/reserve-bank-confiscates-r14-4m-from-bank-accounts/",
     "source": "Moneyweb",
     "published": "2026-12-30T07:03:39+00:00",
-    "score": 3.157,
+    "score": 2.08,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "Rand hits record correlation with gold prices",
@@ -617,27 +640,7 @@
     "link": "https://www.moneyweb.co.za/news/south-africa/rand-hits-record-correlation-with-gold-prices/",
     "source": "Moneyweb",
     "published": "2026-12-29T18:27:53+00:00",
-    "score": 2.633,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "POWER SUBSIDIES: Nersa weighs confidential Eskom deals as hundreds of jobs hang in balance",
-    "summary": "Eskom wants urgent approval for confidential, cut-price electricity deals to keep ArcelorMittal’s Vanderbijlpark plant and Transalloys alive. Nersa’s consultation paper reveals why ordinary power users – and rival steelmakers…",
-    "link": "https://www.dailymaverick.co.za/article/2026-12-30-nersa-weighs-confidential-eskom-deals-as-hundreds-of-jobs-hang-in-balance/",
-    "source": "Daily Maverick",
-    "published": "2026-12-30T10:24:24+00:00",
-    "score": 2.402,
-    "hot": false,
-    "new": true
-   },
-   {
-    "title": "News24 | Araxi cuts dividend and jobs as bank clients eye payments shakeup",
-    "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
-    "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
-    "source": "News24 Business",
-    "published": "2026-12-30T14:11:07.165655+00:00",
-    "score": 2.2,
+    "score": 1.735,
     "hot": false,
     "new": false
    }
@@ -649,7 +652,27 @@
     "link": "https://www.ft.com/content/2c473393-35fb-479d-8bba-236a1a98087c?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-30T13:50:52+00:00",
-    "score": 5.882,
+    "score": 3.876,
+    "hot": false,
+    "new": false
+   },
+   {
+    "title": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
+    "summary": "After nearly two years of tariffs, none of the stated goals of more manufacturing, jobs and tax revenue have come true.",
+    "link": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2026-12-30T14:26:40+00:00",
+    "score": 3.011,
+    "hot": false,
+    "new": true
+   },
+   {
+    "title": "US stocks slip after Fed minutes hint at further rate rises",
+    "summary": "Tech shares come under selling pressure as worries over high borrowing costs prevail in thin year-end trading",
+    "link": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-30T21:14:13+00:00",
+    "score": 2.395,
     "hot": false,
     "new": true
    },
@@ -659,19 +682,9 @@
     "link": "https://www.ft.com/content/618538c1-015b-42b5-af32-dd4cd960082d?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2026-12-30T05:00:13+00:00",
-    "score": 3.496,
+    "score": 2.304,
     "hot": false,
     "new": false
-   },
-   {
-    "title": "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report",
-    "summary": "Rising costs, inflation and the advance of AI mark 2027 as a challenging year for UK households and workers.",
-    "link": "https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-30T12:53:38+00:00",
-    "score": 3.337,
-    "hot": false,
-    "new": true
    },
    {
     "title": "2026 was a roller-coaster year for fuel prices. What's next for 2027?",
@@ -679,17 +692,7 @@
     "link": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
     "source": "NPR Economy",
     "published": "2026-12-30T10:00:00+00:00",
-    "score": 2.345,
-    "hot": false,
-    "new": true
-   },
-   {
-    "title": "How China’s illicit Nvidia chip trade intersects with its AI industry",
-    "summary": "Corporate ties reveal how companies selling smuggled Nvidia chips are building legitimate technology businesses",
-    "link": "https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-30T05:00:04+00:00",
-    "score": 2.097,
+    "score": 1.546,
     "hot": false,
     "new": false
    },
@@ -699,7 +702,7 @@
     "link": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2026-12-29T06:28:44+00:00",
-    "score": 0.372,
+    "score": 0.245,
     "hot": false,
     "new": false
    }
@@ -734,10 +737,10 @@
   }
  ],
  "highlights": [
-  "Coal up 8.3%",
-  "Brent crude down 4.7%",
-  "Copper up 3.1%",
-  "Rand weaker vs CNY (1.1%)"
+  "Brent crude down 4.8%",
+  "Palladium down 2.0%",
+  "Copper up 1.9%",
+  "Rand weaker vs CNY (1.5%)"
  ],
  "status": {
   "sarb": "ok",
@@ -750,7 +753,7 @@
   "mkt:palladium": "ok",
   "mkt:brent": "ok",
   "mkt:copper": "ok",
-  "mkt:coal": "ok",
+  "mkt:coal": "error: Yahoo/CNBC had no data for coal",
   "mkt:jse": "ok",
   "mkt:sp500": "ok",
   "mkt:msciem": "ok",
@@ -766,6 +769,6 @@
   "news:Al Jazeera": "ok",
   "news:Financial Times": "ok",
   "sarb_news": "ok",
-  "substack": "ok"
+  "substack": "error: 403 Client Error: Forbidden for url: https://chumagebashe.substack.com/feed"
  }
 }

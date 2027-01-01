@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T16:40:01+00:00",
+ "updated_at": "2027-01-01T22:40:33+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -105,10 +105,9 @@
     "key": "usdzar",
     "label": "USD/ZAR",
     "unit": "",
-    "value": 18.0255,
-    "change_pct": 0.8,
+    "value": 18.0398,
+    "change_pct": 0.37,
     "spark": [
-     17.3581,
      17.4128,
      17.3566,
      17.37,
@@ -129,9 +128,10 @@
      17.7089,
      17.8302,
      17.8818,
-     17.9729
+     17.9729,
+     18.0398
     ],
-    "as_of": "2026-12-31T23:18:56+00:00",
+    "as_of": "2027-01-01T21:59:37+00:00",
     "source": "Yahoo Finance",
     "official": 18.0266
    },
@@ -139,8 +139,8 @@
     "key": "eurzar",
     "label": "EUR/ZAR",
     "unit": "",
-    "value": 18.9991,
-    "change_pct": -0.27,
+    "value": 19.0141,
+    "change_pct": -0.19,
     "spark": [
      18.9153,
      18.8246,
@@ -163,9 +163,9 @@
      19.0185,
      19.012,
      19.0497,
-     18.9991
+     19.0141
     ],
-    "as_of": "2027-01-01T16:00:06+00:00",
+    "as_of": "2027-01-01T22:29:43+00:00",
     "source": "Yahoo Finance",
     "official": 19.0649
    },
@@ -173,10 +173,9 @@
     "key": "gbpzar",
     "label": "GBP/ZAR",
     "unit": "",
-    "value": 22.8096,
-    "change_pct": 0.15,
+    "value": 22.8345,
+    "change_pct": 0.02,
     "spark": [
-     22.6395,
      22.6723,
      22.5966,
      22.5321,
@@ -197,9 +196,10 @@
      22.6562,
      22.7818,
      22.7753,
-     22.8307
+     22.8307,
+     22.8345
     ],
-    "as_of": "2026-12-31T22:31:44+00:00",
+    "as_of": "2027-01-01T22:28:43+00:00",
     "source": "Yahoo Finance",
     "official": 22.8658
    },
@@ -207,10 +207,9 @@
     "key": "cnyzar",
     "label": "CNY/ZAR",
     "unit": "",
-    "value": 2.7044,
-    "change_pct": 2.4,
+    "value": 2.7053,
+    "change_pct": 0.94,
     "spark": [
-     2.6046,
      2.6131,
      2.6061,
      2.608,
@@ -231,9 +230,10 @@
      2.6335,
      2.6589,
      2.641,
-     2.6801
+     2.6801,
+     2.7053
     ],
-    "as_of": "2026-12-31T23:47:45+00:00",
+    "as_of": "2027-01-01T22:29:43+00:00",
     "source": "Yahoo Finance"
    }
   ],
@@ -590,7 +590,7 @@
     "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
     "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
     "source": "News24 Business",
-    "published": "2027-01-01T16:40:02.955037+00:00",
+    "published": "2027-01-01T22:40:34.690233+00:00",
     "score": 3.3,
     "hot": false,
     "new": false
@@ -600,7 +600,7 @@
     "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
     "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
     "source": "News24 Business",
-    "published": "2027-01-01T16:40:02.955037+00:00",
+    "published": "2027-01-01T22:40:34.690233+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -610,7 +610,7 @@
     "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
     "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
     "source": "News24 Business",
-    "published": "2027-01-01T16:40:02.955037+00:00",
+    "published": "2027-01-01T22:40:34.690233+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -621,7 +621,7 @@
     "link": "https://iol.co.za/business-report/companies/2027-01-01-five-south-african-industries-to-watch-for-investment-opportunities-in-2027/",
     "source": "Business Report",
     "published": "2027-01-01T05:00:00+00:00",
-    "score": 2.014,
+    "score": 1.414,
     "hot": false,
     "new": false
    },
@@ -631,7 +631,7 @@
     "link": "https://www.moneyweb.co.za/news/markets/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite/",
     "source": "Moneyweb",
     "published": "2026-12-31T09:18:00+00:00",
-    "score": 1.896,
+    "score": 1.331,
     "hot": false,
     "new": false
    },
@@ -641,19 +641,19 @@
     "link": "https://www.citizen.co.za/business/godongwana-bank-charges-are-hurting-households-but-says-theres-little-treasury-can-do/",
     "source": "The Citizen",
     "published": "2026-12-31T11:04:09+00:00",
-    "score": 1.227,
+    "score": 0.862,
     "hot": false,
     "new": false
    }
   ],
   "international": [
    {
-    "title": "The new year brings new wages, healthcare cuts and tariffs to the US",
-    "summary": "Millions of Americans are in line for higher wages and tax relief, while others face new healthcare restrictions.",
-    "link": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2027-01-01T13:22:14+00:00",
-    "score": 4.448,
+    "title": "Homebuilder sentiment about the housing market has reached a 15-year low",
+    "summary": "Homebuilders are feeling the most pessimistic about the housing market since the Great Recession. That includes those building custom luxury houses as well as the ones making smaller homes for rent.",
+    "link": "https://www.npr.org/2027/01/01/nx-s1-6082812/homebuilder-sentiment-about-the-housing-market-has-reached-a-15-year-low",
+    "source": "NPR Economy",
+    "published": "2027-01-01T21:52:35+00:00",
+    "score": 3.816,
     "hot": false,
     "new": true
    },
@@ -663,7 +663,7 @@
     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2027-01-01T04:10:27+00:00",
-    "score": 3.453,
+    "score": 2.425,
     "hot": false,
     "new": false
    },
@@ -673,19 +673,9 @@
     "link": "https://www.npr.org/2026/12/31/nx-s1-6095477/stocks-had-a-volatile-ride-in-2026-will-things-change-in-the-new-year",
     "source": "NPR Economy",
     "published": "2026-12-31T22:17:39+00:00",
-    "score": 3.393,
+    "score": 2.383,
     "hot": false,
     "new": false
-   },
-   {
-    "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
-    "summary": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada's struggling car plants.",
-    "link": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2027-01-01T14:16:47+00:00",
-    "score": 3.128,
-    "hot": false,
-    "new": true
    },
    {
     "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
@@ -693,17 +683,27 @@
     "link": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2027-01-01T11:00:09+00:00",
-    "score": 2.58,
+    "score": 1.812,
+    "hot": false,
+    "new": false
+   },
+   {
+    "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+    "summary": "US president’s decision draws rebuke from Mark Carney and threatens to inflame affordability crisis",
+    "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2027-01-01T03:19:36+00:00",
+    "score": 1.538,
     "hot": false,
     "new": true
    },
    {
-    "title": "Family rush to rescue coffin as floods sweep away funeral vehicle in Peru",
-    "summary": "Relatives and neighbours waded through waist-deep floodwaters in Tambogrande, northern Peru, to retrieve a coffin",
-    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2027-01-01T14:35:31+00:00",
-    "score": 2.39,
+    "title": "Copper surges after Trump imposes new tariff",
+    "summary": "15% levy on refined metal imports due to take effect from January 1",
+    "link": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2026-12-31T20:31:21+00:00",
+    "score": 1.288,
     "hot": false,
     "new": true
    }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T00:21:24+00:00",
+ "updated_at": "2027-01-01T08:06:50+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -165,7 +165,7 @@
      19.0497,
      18.9991
     ],
-    "as_of": "2027-01-01T00:05:30+00:00",
+    "as_of": "2027-01-01T08:00:01+00:00",
     "source": "Yahoo Finance",
     "official": 19.0649
    },
@@ -266,7 +266,7 @@
      3603.1,
      3564.2,
      3533.6,
-     3588.9
+     3596.7
     ],
     "as_of": "2026-12-31T21:59:55+00:00",
     "source": "Yahoo Finance"
@@ -299,7 +299,7 @@
      1367.5,
      1391.9,
      1379.2,
-     1450.9
+     1465.4
     ],
     "as_of": "2026-12-31T21:59:58+00:00",
     "source": "Yahoo Finance"
@@ -332,7 +332,7 @@
      910.5,
      913.0,
      885.3,
-     951.5
+     945.4
     ],
     "as_of": "2026-12-31T21:59:55+00:00",
     "source": "Yahoo Finance"
@@ -365,7 +365,7 @@
      90.15,
      89.37,
      87.03,
-     90.26
+     90.33
     ],
     "as_of": "2026-12-31T21:59:50+00:00",
     "source": "Yahoo Finance"
@@ -398,7 +398,7 @@
      5.395,
      5.378,
      5.4325,
-     6.026
+     5.9815
     ],
     "as_of": "2026-12-31T21:59:59+00:00",
     "source": "Yahoo Finance"
@@ -421,7 +421,7 @@
     "label": "JSE All Share",
     "unit": "",
     "value": 111013.65,
-    "change_pct": -0.01,
+    "change_pct": 0.22,
     "spark": [
      108831.2,
      109155.8,
@@ -443,7 +443,8 @@
      111711.5,
      110782.8,
      111025.3,
-     110765.1
+     110765.1,
+     111013.6
     ],
     "as_of": "2026-12-31T10:01:00+00:00",
     "source": "Yahoo Finance"
@@ -542,7 +543,7 @@
      106.4,
      106.81,
      107.0,
-     107.447
+     107.44
     ],
     "as_of": "2026-12-31T23:00:03+00:00",
     "source": "Yahoo Finance"
@@ -585,32 +586,32 @@
  "news": {
   "local": [
    {
-    "title": "Gold set for worst year since 2013 as war and rate hikes bite",
-    "summary": "Spot gold is down nearly 18% since January; the dollar, bond yields and inflation-fighting policy have reversed forces behind its multiyear rally.",
-    "link": "https://www.moneyweb.co.za/news/markets/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite/",
-    "source": "Moneyweb",
-    "published": "2026-12-31T09:18:00+00:00",
-    "score": 4.949,
+    "title": "Five South African industries to watch for investment opportunities in 2027",
+    "summary": "South Africa’s renewable energy, mining, tourism, agriculture, and logistics sectors offer potential investment opportunities as businesses respond to changing economic and infrastructure needs.",
+    "link": "https://iol.co.za/business-report/companies/2027-01-01-five-south-african-industries-to-watch-for-investment-opportunities-in-2027/",
+    "source": "Business Report",
+    "published": "2027-01-01T05:00:00+00:00",
+    "score": 3.33,
     "hot": false,
-    "new": false
+    "new": true
    },
    {
     "title": "News24 | Greylisting review: Treasury gives grim rating of SA crime fighters",
     "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
     "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
     "source": "News24 Business",
-    "published": "2027-01-01T00:21:25.931857+00:00",
+    "published": "2027-01-01T08:06:51.409274+00:00",
     "score": 3.3,
     "hot": false,
     "new": false
    },
    {
-    "title": "Godongwana: High bank charges are hurting households but says there’s little Treasury can do",
-    "summary": "National Treasury has had engagements with the banking sector.",
-    "link": "https://www.citizen.co.za/business/godongwana-bank-charges-are-hurting-households-but-says-theres-little-treasury-can-do/",
-    "source": "The Citizen",
-    "published": "2026-12-31T11:04:09+00:00",
-    "score": 3.204,
+    "title": "Gold set for worst year since 2013 as war and rate hikes bite",
+    "summary": "Spot gold is down nearly 18% since January; the dollar, bond yields and inflation-fighting policy have reversed forces behind its multiyear rally.",
+    "link": "https://www.moneyweb.co.za/news/markets/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite/",
+    "source": "Moneyweb",
+    "published": "2026-12-31T09:18:00+00:00",
+    "score": 3.136,
     "hot": false,
     "new": false
    },
@@ -619,7 +620,7 @@
     "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
     "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
     "source": "News24 Business",
-    "published": "2027-01-01T00:21:25.931857+00:00",
+    "published": "2027-01-01T08:06:51.409274+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -629,40 +630,40 @@
     "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
     "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
     "source": "News24 Business",
-    "published": "2027-01-01T00:21:25.931857+00:00",
+    "published": "2027-01-01T08:06:51.409274+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
    },
    {
-    "title": "Dollar strength drives down rand to R18 mark at year end",
-    "summary": "SA currency has weakened around 9% in 2026.",
-    "link": "https://www.moneyweb.co.za/news/south-africa/dollar-strength-drives-down-rand-to-r18-mark-at-year-end/",
-    "source": "Moneyweb",
-    "published": "2026-12-31T07:37:32+00:00",
-    "score": 1.794,
+    "title": "Godongwana: High bank charges are hurting households but says there’s little Treasury can do",
+    "summary": "National Treasury has had engagements with the banking sector.",
+    "link": "https://www.citizen.co.za/business/godongwana-bank-charges-are-hurting-households-but-says-theres-little-treasury-can-do/",
+    "source": "The Citizen",
+    "published": "2026-12-31T11:04:09+00:00",
+    "score": 2.03,
     "hot": false,
     "new": false
    }
   ],
   "international": [
    {
+    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2027-01-01T04:10:27+00:00",
+    "score": 5.711,
+    "hot": false,
+    "new": true
+   },
+   {
     "title": "Stocks had a volatile ride in 2026. Will things change in the new year?",
     "summary": "Stocks eked out modest gains for 2026, but it was a volatile -- and difficult -- year amid fears about AI, the Iran war with Iran and the Federal Reserve's rate hikes. So what's in store for 2027?",
     "link": "https://www.npr.org/2026/12/31/nx-s1-6095477/stocks-had-a-volatile-ride-in-2026-will-things-change-in-the-new-year",
     "source": "NPR Economy",
     "published": "2026-12-31T22:17:39+00:00",
-    "score": 8.857,
-    "hot": true,
-    "new": true
-   },
-   {
-    "title": "Copper surges after Trump imposes new tariff",
-    "summary": "15% levy on refined metal imports due to take effect from January 1",
-    "link": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2026-12-31T20:31:21+00:00",
-    "score": 4.788,
+    "score": 5.612,
     "hot": false,
     "new": false
    },
@@ -671,40 +672,40 @@
     "summary": "US president’s decision draws rebuke from Mark Carney and threatens to inflame an affordability crisis",
     "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
     "source": "Financial Times",
-    "published": "2026-12-31T23:41:46+00:00",
-    "score": 4.617,
+    "published": "2027-01-01T03:19:36+00:00",
+    "score": 3.622,
+    "hot": false,
+    "new": false
+   },
+   {
+    "title": "Trump announces 15 percent tariff on copper imports to US",
+    "summary": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
+    "link": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+    "source": "Al Jazeera",
+    "published": "2027-01-01T01:41:26+00:00",
+    "score": 3.084,
     "hot": false,
     "new": true
    },
    {
-    "title": "What horses, rubber and engineers taught China about supply chains",
-    "summary": "The Mongols, the British empire and the Soviet Union historically tried to weaponise exports to China with varying degrees of success",
-    "link": "https://www.ft.com/content/83cc0cec-54c9-4a33-9252-f51cd641ca6d?syn-25a6b1a6=1",
+    "title": "Copper surges after Trump imposes new tariff",
+    "summary": "15% levy on refined metal imports due to take effect from January 1",
+    "link": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
     "source": "Financial Times",
-    "published": "2026-12-31T13:00:07+00:00",
-    "score": 2.461,
+    "published": "2026-12-31T20:31:21+00:00",
+    "score": 3.034,
     "hot": false,
     "new": false
    },
    {
-    "title": "What’s next for the global economy in 2027?",
-    "summary": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
-    "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
-    "source": "Al Jazeera",
-    "published": "2026-12-31T17:00:00+00:00",
-    "score": 1.752,
+    "title": "Major economies set to withstand AI jobs disruption in 2027, FT poll finds",
+    "summary": "Survey shows economists believe younger workers are vulnerable, and AI over-investment and cyber attacks pose risks to global growth",
+    "link": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "published": "2027-01-01T05:00:19+00:00",
+    "score": 2.998,
     "hot": false,
-    "new": false
-   },
-   {
-    "title": "Trump signs legislation to ban Chinese cars from US market",
-    "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-    "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "published": "2026-12-31T07:20:23+00:00",
-    "score": 0.882,
-    "hot": false,
-    "new": false
+    "new": true
    }
   ]
  },
@@ -740,8 +741,7 @@
   "Copper up 10.9%",
   "Palladium up 7.5%",
   "Platinum up 5.2%",
-  "Brent crude up 3.7%",
-  "Breaking: Stocks had a volatile ride in 2026. Will things change in the new year?"
+  "Brent crude up 3.7%"
  ],
  "status": {
   "sarb": "ok",

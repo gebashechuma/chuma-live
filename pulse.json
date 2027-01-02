@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T03:22:34+00:00",
+ "updated_at": "2027-01-02T11:21:48+00:00",
  "indicators": {
   "cpi": {
    "key": "cpi",
@@ -139,10 +139,9 @@
     "key": "eurzar",
     "label": "EUR/ZAR",
     "unit": "",
-    "value": 19.0141,
-    "change_pct": 0.01,
+    "value": 18.9996,
+    "change_pct": -0.26,
     "spark": [
-     18.8932,
      18.9153,
      18.8246,
      18.7797,
@@ -163,9 +162,10 @@
      18.9576,
      19.0185,
      19.012,
-     19.0497
+     19.0497,
+     18.9996
     ],
-    "as_of": "2027-01-01T22:29:43+00:00",
+    "as_of": "2027-01-02T05:20:23+00:00",
     "source": "Yahoo Finance",
     "official": 19.0649
    },
@@ -586,31 +586,31 @@
  "news": {
   "local": [
    {
+    "title": "JSE dominates Africa's stock markets as Ghana leads 2026 performance rankings",
+    "summary": "Falling precious metal mining group prices drag down Johannesburg Stock Exchange equities, following lower commodity prices.",
+    "link": "https://iol.co.za/business/2027-01-02-jse-dominates-africas-stock-markets-as-ghana-leads-2026-performance-rankings/",
+    "source": "Business Report",
+    "published": "2027-01-02T09:35:38+00:00",
+    "score": 7.209,
+    "hot": true,
+    "new": true
+   },
+   {
     "title": "News24 | Greylisting review: Treasury gives grim rating of SA crime fighters",
     "summary": "Just over a year after SA was removed from the international greylist, a new government assessment has rated the impact of the country’s law enforcement agencies on reducing money laundering as “low”.",
     "link": "https://www.news24.com/business/economy/greylisting-review-treasury-gives-grim-rating-of-sa-crime-fighters-20261207-0861",
     "source": "News24 Business",
-    "published": "2027-01-02T03:22:35.653518+00:00",
+    "published": "2027-01-02T11:21:49.576197+00:00",
     "score": 3.3,
     "hot": false,
     "new": false
-   },
-   {
-    "title": "Trump considering more strikes on Iran and Cuba, say reports",
-    "summary": "The prospect of fresh fighting in the Middle East sent US stocks and Treasuries tumbling on Thursday. Crude oil prices climbed.",
-    "link": "https://www.moneyweb.co.za/news/international/trump-considering-more-strikes-on-iran-and-cuba-say-reports/",
-    "source": "Moneyweb",
-    "published": "2027-01-01T11:15:05+00:00",
-    "score": 2.324,
-    "hot": false,
-    "new": true
    },
    {
     "title": "News24 | Araxi cuts dividend and jobs as bank clients eye payments shakeup",
     "summary": "Fintech group Araxi has opted not to pay an interim dividend after a hefty recent acquisition of Pay@ and a slump in sales of point-of-sale devices.",
     "link": "https://www.news24.com/business/companies/araxi-cuts-dividend-and-jobs-as-bank-clients-eye-payments-shakeup-20261208-0735",
     "source": "News24 Business",
-    "published": "2027-01-02T03:22:35.653518+00:00",
+    "published": "2027-01-02T11:21:49.576197+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
@@ -620,10 +620,20 @@
     "summary": "Glencore says it now expects its commodity trading profits to exceed $5.5 billion this year, putting it on track for one of the best results in its history.",
     "link": "https://www.news24.com/business/companies/global-chaos-puts-glencore-on-track-for-one-of-its-best-years-ever-20261207-1062",
     "source": "News24 Business",
-    "published": "2027-01-02T03:22:35.653518+00:00",
+    "published": "2027-01-02T11:21:49.576197+00:00",
     "score": 2.2,
     "hot": false,
     "new": false
+   },
+   {
+    "title": "Trump considering more strikes on Iran and Cuba, say reports",
+    "summary": "The prospect of fresh fighting in the Middle East sent US stocks and Treasuries tumbling on Thursday. Crude oil prices climbed.",
+    "link": "https://www.moneyweb.co.za/news-fast-news/trump-considering-more-strikes-on-iran-and-cuba-say-reports/",
+    "source": "Moneyweb",
+    "published": "2027-01-01T11:15:05+00:00",
+    "score": 1.453,
+    "hot": false,
+    "new": true
    },
    {
     "title": "Five South African industries to watch for investment opportunities in 2027",
@@ -631,29 +641,29 @@
     "link": "https://iol.co.za/business-report/companies/2027-01-01-five-south-african-industries-to-watch-for-investment-opportunities-in-2027/",
     "source": "Business Report",
     "published": "2027-01-01T05:00:00+00:00",
-    "score": 1.073,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "Gold set for worst year since 2013 as war and rate hikes bite",
-    "summary": "Spot gold is down nearly 18% since January; the dollar, bond yields and inflation-fighting policy have reversed forces behind its multiyear rally.",
-    "link": "https://www.moneyweb.co.za/news/markets/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite/",
-    "source": "Moneyweb",
-    "published": "2026-12-31T09:18:00+00:00",
-    "score": 1.01,
+    "score": 0.67,
     "hot": false,
     "new": false
    }
   ],
   "international": [
    {
+    "title": "Middle East conflict could tip world closer to recession, economist warns",
+    "summary": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says",
+    "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "published": "2027-01-02T10:51:56+00:00",
+    "score": 3.496,
+    "hot": false,
+    "new": true
+   },
+   {
     "title": "Homebuilder sentiment about the housing market has reached a 15-year low",
     "summary": "Homebuilders are feeling the most pessimistic about the housing market since the Great Recession. That includes those building custom luxury houses as well as the ones making smaller homes for rent.",
     "link": "https://www.npr.org/2027/01/01/nx-s1-6082812/homebuilder-sentiment-about-the-housing-market-has-reached-a-15-year-low",
     "source": "NPR Economy",
     "published": "2027-01-01T21:52:35+00:00",
-    "score": 2.894,
+    "score": 1.809,
     "hot": false,
     "new": false
    },
@@ -663,9 +673,9 @@
     "link": "https://www.ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2027-01-01T23:02:04+00:00",
-    "score": 2.789,
+    "score": 1.743,
     "hot": false,
-    "new": true
+    "new": false
    },
    {
     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -673,7 +683,7 @@
     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "published": "2027-01-01T04:10:27+00:00",
-    "score": 1.839,
+    "score": 1.15,
     "hot": false,
     "new": false
    },
@@ -683,7 +693,7 @@
     "link": "https://www.npr.org/2026/12/31/nx-s1-6095477/stocks-had-a-volatile-ride-in-2026-will-things-change-in-the-new-year",
     "source": "NPR Economy",
     "published": "2026-12-31T22:17:39+00:00",
-    "score": 1.807,
+    "score": 1.13,
     "hot": false,
     "new": false
    },
@@ -693,17 +703,7 @@
     "link": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
     "source": "Financial Times",
     "published": "2027-01-01T11:00:09+00:00",
-    "score": 1.374,
-    "hot": false,
-    "new": false
-   },
-   {
-    "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
-    "summary": "US president’s decision draws rebuke from Mark Carney and threatens to inflame affordability crisis",
-    "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "published": "2027-01-01T03:19:36+00:00",
-    "score": 1.166,
+    "score": 0.859,
     "hot": false,
     "new": false
    }
@@ -741,7 +741,8 @@
   "Copper up 10.9%",
   "Palladium up 7.5%",
   "Platinum up 5.2%",
-  "Brent crude up 3.7%"
+  "Brent crude up 3.7%",
+  "Breaking: JSE dominates Africa's stock markets as Ghana leads 2026 performance rankings"
  ],
  "status": {
   "sarb": "ok",
